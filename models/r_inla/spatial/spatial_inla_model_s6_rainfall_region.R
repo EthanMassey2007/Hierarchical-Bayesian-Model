@@ -38,7 +38,7 @@ TEST_START_YEAR <- 2023
 TEST_END_YEAR <- 2023
 
 CASE_LAG_WEEKS <- 4
-WEATHER_LAG_WEEKS <- 12
+# Weather lag is loaded from config/manuscript_analysis.csv below.
 
 RUN_TRAIN_TEST_EVALUATION <- TRUE
 SAVE_OUTPUTS <- TRUE
@@ -93,6 +93,7 @@ if (nzchar(PROJECT_DIR_OVERRIDE)) {
   BASE_DIR <- matches[1]
 }
 DATA_DIR <- file.path(BASE_DIR, "data")
+source(file.path(BASE_DIR, "scripts", "analysis", "model_config.R"))
 OUTPUT_DIR <- file.path(BASE_DIR, "outputs")
 
 COMBINED_FILE <- file.path(DATA_DIR, "complete_combined_datasets.csv")
@@ -636,7 +637,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
   }
 
   rainfall[, `:=`(
-    relative_risk_mean = exp(mean),
+    relative_risk_at_mean_log_effect = exp(mean),
     relative_risk_q025 = exp(`0.025quant`),
     relative_risk_q975 = exp(`0.975quant`),
     interpretation = fifelse(
@@ -650,66 +651,8 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
 }
 
 summarize_region_rainfall_effects <- function(fit) {
-  fixed <- as.data.table(fit$summary.fixed, keep.rownames = "term")
-  rainfall <- fixed[term == "rainfall_lag_z"]
-  if (nrow(rainfall) != 1) {
-    stop("Could not find rainfall_lag_z in fixed effects.")
-  }
-
-  normal_interval <- function(mean_value, sd_value) {
-    if (!is.finite(sd_value) || sd_value < 0) {
-      stop("Cannot compute rainfall effect interval from invalid posterior SD.")
-    }
-    c(
-      q025 = mean_value - 1.96 * sd_value,
-      q975 = mean_value + 1.96 * sd_value
-    )
-  }
-
-  effects <- data.table(
-    region = RAINFALL_REGION_REFERENCE,
-    rainfall_effect_mean = rainfall$mean,
-    rainfall_effect_q025 = normal_interval(rainfall$mean, rainfall$sd)["q025"],
-    rainfall_effect_q975 = normal_interval(rainfall$mean, rainfall$sd)["q975"],
-    rainfall_relative_risk = exp(rainfall$mean),
-    rainfall_relative_risk_q025 = exp(normal_interval(rainfall$mean, rainfall$sd)["q025"]),
-    rainfall_relative_risk_q975 = exp(normal_interval(rainfall$mean, rainfall$sd)["q975"])
-  )
-
-  interaction_regions <- setdiff(REGION_LEVELS, RAINFALL_REGION_REFERENCE)
-  for (i in seq_along(interaction_regions)) {
-    region_name <- interaction_regions[i]
-    interaction_term <- REGION_INTERACTION_COVARIATES[i]
-    interaction <- fixed[term == interaction_term]
-    if (nrow(interaction) != 1) {
-      stop(sprintf("Could not find rainfall interaction term %s in fixed effects.", interaction_term))
-    }
-
-    mean_sum <- rainfall$mean + interaction$mean
-    # Approximate the uncertainty of beta_rainfall + beta_region_interaction.
-    # This avoids adding marginal quantiles, which is not a valid interval for
-    # a sum. The approximation is conservative for reporting unless strong
-    # posterior covariance is present.
-    sd_sum <- sqrt(rainfall$sd^2 + interaction$sd^2)
-    interval_sum <- normal_interval(mean_sum, sd_sum)
-
-    effects <- rbind(
-      effects,
-      data.table(
-        region = region_name,
-        rainfall_effect_mean = mean_sum,
-        rainfall_effect_q025 = interval_sum["q025"],
-        rainfall_effect_q975 = interval_sum["q975"],
-        rainfall_relative_risk = exp(mean_sum),
-        rainfall_relative_risk_q025 = exp(interval_sum["q025"]),
-        rainfall_relative_risk_q975 = exp(interval_sum["q975"])
-      ),
-      use.names = TRUE
-    )
-  }
-
-  setorder(effects, region)
-  effects
+  summarize_joint_regions(fit, "rainfall", RAINFALL_REGION_REFERENCE,
+                          REGION_LEVELS, REGION_INTERACTION_COVARIATES)
 }
 
 
@@ -718,6 +661,7 @@ summarize_region_rainfall_effects <- function(fit) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
 
   week_levels <- sort(unique(df$week))

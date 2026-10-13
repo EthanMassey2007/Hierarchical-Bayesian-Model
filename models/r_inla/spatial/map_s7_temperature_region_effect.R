@@ -63,6 +63,7 @@ MAP_PNG <- file.path(OUTPUT_DIR, "s7_temperature_region_effect_map.png")
 # =========================================================
 Sys.setenv(INLA_RUN_MODEL = "0")
 source(S7_SCRIPT)
+source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
 
 # Ensure path globals resolve to project-root data/ after sourcing.
 BASE_DIR <- PROJECT_DIR
@@ -161,7 +162,7 @@ plot_temperature_region_map <- function(effects, region_lookup) {
     labs(
       title = "S7 Region-Specific Temperature Effect",
       subtitle = "Relative change in expected dengue cases for a one-SD increase in lagged temperature",
-      caption = "Temperature-by-IBGE-intermediate-region interactions. Blue values below 1 indicate lower expected cases; white at RR = 1 indicates no change; red values above 1 indicate higher expected cases."
+      caption = paste(strwrap("Temperature-by-IBGE-intermediate-region interactions. Blue values below 1 indicate lower expected cases; white at RR = 1 indicates no change; red values above 1 indicate higher expected cases.", width = 110), collapse = "\n")
     ) +
     theme_minimal(base_size = 12) +
     theme(
@@ -195,4 +196,4 @@ main <- function() {
   print(effects)
 }
 
-main()
+if (Sys.getenv("INLA_MAP_RUN", "1") != "0") main()

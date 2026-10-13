@@ -142,35 +142,7 @@ predict_s9_mean <- function(fit, new_dt) {
 }
 
 summarize_municipality_temperature_effects <- function(fit, slope_lookup) {
-  fixed <- as.data.table(fit$summary.fixed, keep.rownames = "term")
-  temperature <- fixed[term == "temperature_lag_z"]
-  if (nrow(temperature) != 1) {
-    stop("Could not find temperature_lag_z in fixed effects.")
-  }
-
-  random <- as.data.table(fit$summary.random$temperature_slope_idx)
-  random[, temperature_slope_idx := as.integer(ID)]
-  effects <- merge(slope_lookup, random, by = "temperature_slope_idx", all.x = TRUE)
-
-  effects[, temperature_effect_mean := temperature$mean + mean]
-  effects[, temperature_effect_q025 := temperature$`0.025quant` + `0.025quant`]
-  effects[, temperature_effect_q975 := temperature$`0.975quant` + `0.975quant`]
-  effects[, temperature_relative_risk := exp(temperature_effect_mean)]
-  effects[, temperature_relative_risk_q025 := exp(temperature_effect_q025)]
-  effects[, temperature_relative_risk_q975 := exp(temperature_effect_q975)]
-
-  effects <- effects[, .(
-    municipio,
-    ibge_code,
-    temperature_effect_mean,
-    temperature_effect_q025,
-    temperature_effect_q975,
-    temperature_relative_risk,
-    temperature_relative_risk_q025,
-    temperature_relative_risk_q975
-  )]
-  setorder(effects, municipio)
-  effects
+  summarize_joint_slopes(fit, slope_lookup, "temperature", "temperature_slope_idx")
 }
 
 plot_temperature_municipality_map <- function(effects) {
@@ -257,6 +229,7 @@ prepare_s9_dataframe <- function(df) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
   prepared <- prepare_s9_dataframe(df)
   df <- prepared$df

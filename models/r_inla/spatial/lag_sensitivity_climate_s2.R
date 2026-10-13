@@ -19,17 +19,20 @@ suppressPackageStartupMessages({
 MODEL_ID <- "s2_climate_lag_sensitivity"
 CASE_LAG_FIXED_WEEKS <- 4L
 DEFAULT_CLIMATE_LAGS <- 4:20
-DEFAULT_VALIDATION_YEARS <- 2020:2023
+FINAL_EVALUATION_YEAR <- 2023L
+DEFAULT_VALIDATION_YEARS <- 2020:2022
 ENFORCE_COMMON_ROWS <- TRUE
 PRIMARY_SELECTION_METRIC <- "cv_wape"
-VALIDATION_POLICY <- "rolling_origin_one_step_ahead"
+VALIDATION_POLICY <- "annual_refit_weekly_conditioning"
 
 parse_lag_values <- function(x, default, label) {
   if (is.na(x) || !nzchar(trimws(x))) {
     return(default)
   }
-  values <- as.integer(trimws(unlist(strsplit(x, ","))))
-  values <- values[!is.na(values)]
+  tokens <- trimws(unlist(strsplit(x, ",")))
+  if (any(!grepl("^[0-9]+$", tokens))) stop(paste(label, "requires positive integers."))
+  values <- suppressWarnings(as.integer(tokens))
+  if (anyNA(values) || any(values < 1L)) stop(paste(label, "requires positive integers."))
   if (length(values) == 0) {
     stop(sprintf("%s did not contain any integer values.", label))
   }
@@ -60,7 +63,7 @@ if (length(script_file_arg) > 0) {
 }
 S2_SCRIPT <- file.path(SCRIPT_DIR, "spatial_inla_model_s2.R")
 if (!file.exists(S2_SCRIPT)) {
-  S2_SCRIPT <- file.path(SCRIPT_DIR, "models", "r_inla", "spatial", "spatial_inla_model_s2.R")
+  S2_SCRIPT <- file.path(Sys.getenv("HBM_PROJECT_DIR", getwd()), "models", "r_inla", "spatial", "spatial_inla_model_s2.R")
 }
 if (!file.exists(S2_SCRIPT)) {
   stop("Could not locate spatial_inla_model_s2.R.")
@@ -75,6 +78,16 @@ if (is.na(old_inla_run_model)) {
   Sys.setenv(INLA_RUN_MODEL = old_inla_run_model)
 }
 
+
+# Selection must never use the final evaluation year's responses, including
+# in the descriptive fits used to report DIC/WAIC for candidate lags.
+if (any(VALIDATION_YEARS >= FINAL_EVALUATION_YEAR) ||
+    any(VALIDATION_YEARS <= DATA_START_YEAR)) {
+  stop("VALIDATION_YEARS must follow the training start and precede 2023.")
+}
+DATA_END_YEAR <- FINAL_EVALUATION_YEAR - 1L
+# Preserve historical outputs that included 2023; new results live separately.
+OUTPUT_DIR <- file.path(OUTPUT_DIR, "lag_selection_pre2023")
 
 # =========================================================
 # Sensitivity helpers
@@ -102,7 +115,9 @@ build_common_row_keys <- function(climate_lags) {
     WEATHER_LAG_WEEKS <<- as.integer(lag_value)
     CASE_LAG_WEEKS <<- CASE_LAG_FIXED_WEEKS
     lag_dt <- build_model_dataframe()
-    unique(make_row_key(lag_dt))
+    keys <- make_row_key(lag_dt)
+    if (anyDuplicated(keys)) stop("Duplicate municipality-week rows in lag candidate.")
+    keys
   })
 
   common_keys <- Reduce(intersect, key_sets)
@@ -187,6 +202,28 @@ fit_validation_fold <- function(df, validation_year) {
   )
 }
 
+validate_fold_grid <- function(folds, climate_lags, validation_years) {
+  expected <- CJ(climate_lag_weeks = as.integer(climate_lags),
+                 validation_year = as.integer(validation_years))
+  if ("error" %in% names(folds) && any(!is.na(folds$error)))
+    stop("A lag candidate failed; incomplete comparisons cannot be ranked.")
+  keys <- c("climate_lag_weeks", "validation_year")
+  if (anyDuplicated(folds[, ..keys]) || nrow(folds) != nrow(expected) ||
+      nrow(fsetdiff(expected, folds[, ..keys])) > 0)
+    stop("Incomplete or duplicate lag-validation fold grid.")
+  for (field in c("test_rows", "test_cases_sum", "test_abs_error_sum", "test_sq_error_sum")) {
+    if (any(!is.finite(folds[[field]])) || any(folds[[field]] < 0))
+      stop(paste("Invalid fold metric:", field))
+  }
+  if (any(folds$test_rows == 0) || any(folds$train_year_end >= folds$validation_year))
+    stop("Empty test fold or training overlaps validation.")
+  for (field in c("train_rows", "test_rows", "test_cases_sum")) {
+    if (any(folds[, uniqueN(get(field)), by = validation_year]$V1 != 1L))
+      stop(paste("Candidates have inconsistent fold samples:", field))
+  }
+  invisible(TRUE)
+}
+
 summarize_validation_folds <- function(folds) {
   folds[, .(
     cv_folds = .N,
@@ -197,7 +234,7 @@ summarize_validation_folds <- function(folds) {
     cv_mae = sum(test_abs_error_sum) / sum(test_rows),
     cv_rmse = sqrt(sum(test_sq_error_sum) / sum(test_rows)),
     cv_wape = sum(test_abs_error_sum) / max(sum(test_cases_sum), 1e-9),
-    cv_r2 = weighted.mean(test_r2, test_rows)
+    cv_mean_fold_r2 = weighted.mean(test_r2, test_rows)
   )]
 }
 
@@ -303,6 +340,7 @@ main <- function() {
     fold_results[, error := NA_character_]
   }
 
+  validate_fold_grid(fold_results, CLIMATE_LAGS, VALIDATION_YEARS)
   successful <- results[is.na(error)]
   if (nrow(successful) > 0) {
     successful[, waic_rank := frank(waic, ties.method = "min")]
@@ -375,4 +413,4 @@ main <- function() {
   }
 }
 
-main()
+if (Sys.getenv("LAG_SENSITIVITY_RUN", "1") != "0") main()

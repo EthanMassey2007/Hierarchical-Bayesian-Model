@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{Retrospective forecasts across all 52 weeks of 2023, evaluated on 4,661 shared municipality-week observations. Lower WAPE, RMSE and MAE indicate smaller errors.}
+\label{tab:full_year_forecasts}
+\begin{tabular}{lrrrr}
+\hline
+Model & WAPE & RMSE & MAE & $R^2$ \\
+\hline
+S9 & 0.4212 & 37.5871 & 9.2389 & 0.8805 \\
+M5 & 0.4286 & 39.4796 & 9.4029 & 0.8682 \\
+S1 & 0.4289 & 39.5593 & 9.4081 & 0.8676 \\
+S8 & 0.4416 & 40.7203 & 9.6877 & 0.8597 \\
+Persistence4 & 0.4474 & 43.1027 & 9.8151 & 0.8429 \\
+S7 & 0.4504 & 40.5811 & 9.8803 & 0.8607 \\
+S6 & 0.4542 & 42.7134 & 9.9635 & 0.8457 \\
+S2 & 0.4648 & 46.1038 & 10.1975 & 0.8202 \\
+S4 & 0.4657 & 46.3631 & 10.2163 & 0.8182 \\
+S3 & 0.4664 & 42.3934 & 10.2316 & 0.8480 \\
+S11 & 0.5472 & 59.6455 & 12.0043 & 0.6991 \\
+S10 & 0.7994 & 113.0724 & 17.5369 & -0.0815 \\
+M2 & 0.8566 & 95.6133 & 18.7916 & 0.2267 \\
+M0 & 0.8574 & 95.0818 & 18.8086 & 0.2353 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+Forecasts cover the coming week and assume a 14-day reporting delay after source weeks end. Parameters are fixed before the first forecast; lagged inputs update weekly. Persistence4 uses the count observed four weeks earlier. M1, M3 and M4 require contemporaneous weather; S5 lacks verified air-data release dates. These models are excluded from forecast ranking. Retrospective data revisions and historical availability are unverified. DIC/WAIC belong to a separate descriptive analysis.
+\end{minipage}
+\end{table}

@@ -1,0 +1,2 @@
+protocol,target_start,target_end,issue_offset_days,case_reporting_delay_days,weather_reporting_delay_days,training_policy,case_lag_weeks,weather_lag_weeks
+weekly_2023_frozen_fit_v1,2023-01-02,2023-12-25,0,14,14,frozen_before_first_issue,4,8

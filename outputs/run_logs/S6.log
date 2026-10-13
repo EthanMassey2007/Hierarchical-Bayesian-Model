@@ -14,15 +14,15 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 M5/S6 rainfall-region dataframe built
 Original rows: 76544 
-Model rows: 30302 
-Dropped missing S6 covariates: 3186 
+Model rows: 30761 
+Dropped missing S6 covariates: 2727 
 Municipios: 92 
 Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
 Rainfall-region reference: Rio de Janeiro 
 Rainfall-region interaction columns: rainfall_lag_region_Campos.dos.Goytacazes, rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, rainfall_lag_region_Petrópolis, rainfall_lag_region_Volta.Redonda...Barra.Mansa 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
-Rows with at least one neighbor lag value: 28635 
-INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpDVkec0/rj_municipality_inla.graph 
+Rows with at least one neighbor lag value: 29069 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpIjov8A/rj_municipality_inla.graph 
 Connected graph nodes: 87 
 Connected graph edges: 511 
 Isolated municipalities: 5 
@@ -893,89 +893,412 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9303
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=10658
 
 S6 full-data fixed effects:
-                                                               mean         sd
-(Intercept)                                            -0.237524439 0.15908234
-rainfall_lag_z                                          0.030518214 0.03183040
-humidity_lag_z                                         -0.044826701 0.01423231
-temperature_lag_z                                       0.022758411 0.02039304
-idhm_z                                                  0.528199328 0.08794768
-log_cases_lag_z                                         0.917476319 0.01054246
-neighbor_log_cases_lag_z                                0.285095888 0.02052511
-rainfall_lag_region_Campos.dos.Goytacazes               0.249827991 0.02868833
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.002572948 0.03496835
-rainfall_lag_region_Petrópolis                          0.061768995 0.02833821
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.100347443 0.02559311
-                                                        0.025quant     0.5quant
-(Intercept)                                            -0.55297564 -0.237497743
-rainfall_lag_z                                         -0.03218347  0.030629001
-humidity_lag_z                                         -0.07273972 -0.044825117
-temperature_lag_z                                      -0.01726137  0.022769055
-idhm_z                                                  0.35468534  0.528413443
-log_cases_lag_z                                         0.89680305  0.917476399
-neighbor_log_cases_lag_z                                0.24487864  0.285084897
-rainfall_lag_region_Campos.dos.Goytacazes               0.19357609  0.249826634
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.07114198 -0.002573465
-rainfall_lag_region_Petrópolis                          0.00621411  0.061764025
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.05016891  0.100344764
-                                                        0.975quant         mode
-(Intercept)                                             0.07780798 -0.237517584
-rainfall_lag_z                                          0.09260847  0.030634660
-humidity_lag_z                                         -0.01692269 -0.044825107
-temperature_lag_z                                       0.06271771  0.022769141
-idhm_z                                                  0.70050054  0.528417191
-log_cases_lag_z                                         0.93814914  0.917476402
-neighbor_log_cases_lag_z                                0.32537510  0.285084666
-rainfall_lag_region_Campos.dos.Goytacazes               0.30608762  0.249826628
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.06599904 -0.002573464
-rainfall_lag_region_Petrópolis                          0.11735218  0.061764002
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.15054122  0.100344751
+                                                              mean         sd
+(Intercept)                                            -0.24302869 0.14922477
+rainfall_lag_z                                          0.08030605 0.03276757
+humidity_lag_z                                         -0.04689275 0.01442997
+temperature_lag_z                                       0.04564486 0.02068682
+idhm_z                                                  0.52519396 0.09088249
+log_cases_lag_z                                         0.92694874 0.01046491
+neighbor_log_cases_lag_z                                0.27542176 0.02014377
+rainfall_lag_region_Campos.dos.Goytacazes               0.25380056 0.02883133
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.06425137 0.03526915
+rainfall_lag_region_Petrópolis                          0.10384920 0.02883038
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.14501788 0.02584097
+                                                         0.025quant    0.5quant
+(Intercept)                                            -0.536149989 -0.24342711
+rainfall_lag_z                                          0.015379098  0.08048028
+humidity_lag_z                                         -0.075212217 -0.04688481
+temperature_lag_z                                       0.004958124  0.04568314
+idhm_z                                                  0.346330943  0.52532964
+log_cases_lag_z                                         0.906428383  0.92694855
+neighbor_log_cases_lag_z                                0.235914393  0.27542435
+rainfall_lag_region_Campos.dos.Goytacazes               0.197267221  0.25379963
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.133408720 -0.06425234
+rainfall_lag_region_Petrópolis                          0.047330995  0.10384336
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.094363612  0.14501119
+                                                         0.975quant        mode
+(Intercept)                                             0.052358400 -0.24345237
+rainfall_lag_z                                          0.144226046  0.08047316
+humidity_lag_z                                         -0.018618735 -0.04688484
+temperature_lag_z                                       0.086111007  0.04568252
+idhm_z                                                  0.703378483  0.52535153
+log_cases_lag_z                                         0.947470220  0.92694855
+neighbor_log_cases_lag_z                                0.314914335  0.27542437
+rainfall_lag_region_Campos.dos.Goytacazes               0.310339146  0.25379963
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.004911472 -0.06425235
+rainfall_lag_region_Petrópolis                          0.160400837  0.10384337
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.195710320  0.14501120
                                                                 kld
-(Intercept)                                            3.953106e-09
-rainfall_lag_z                                         3.285951e-09
-humidity_lag_z                                         4.891214e-11
-temperature_lag_z                                      1.109776e-10
-idhm_z                                                 1.423454e-08
-log_cases_lag_z                                        4.380511e-11
-neighbor_log_cases_lag_z                               1.182431e-10
-rainfall_lag_region_Campos.dos.Goytacazes              4.575764e-11
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.437109e-11
-rainfall_lag_region_Petrópolis                         5.518538e-11
-rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.925850e-11
+(Intercept)                                            6.442459e-06
+rainfall_lag_z                                         1.478226e-08
+humidity_lag_z                                         1.115897e-10
+temperature_lag_z                                      9.446020e-10
+idhm_z                                                 6.772131e-09
+log_cases_lag_z                                        4.600861e-11
+neighbor_log_cases_lag_z                               5.916102e-11
+rainfall_lag_region_Campos.dos.Goytacazes              4.799650e-11
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.711323e-11
+rainfall_lag_region_Petrópolis                         4.900655e-11
+rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.970185e-11
 
 S6 full-data model criteria:
-    model     dic     waic
-   <char>   <num>    <num>
-1:     S6 91062.4 91226.19
+    model      dic     waic
+   <char>    <num>    <num>
+1:     S6 92912.36 93076.59
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_model_criteria.csv 
 Fixed effects: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_fixed_effects.csv 
 Average rainfall effect: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_average_rainfall_effect.csv 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
 
 S6 full-data region-specific rainfall effects:
-                               region rainfall_effect_mean rainfall_effect_q025
-                               <char>                <num>                <num>
-1:              Campos dos Goytacazes           0.28034621          0.196358558
-2: Macaé - Rio das Ostras - Cabo Frio           0.02794527         -0.064735162
-3:                         Petrópolis           0.09228721          0.008757434
-4:                     Rio de Janeiro           0.03051821         -0.031869361
-5:        Volta Redonda - Barra Mansa           0.13086566          0.050812642
-   rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
-                  <num>                  <num>                       <num>
-1:           0.36433385               1.323588                   1.2169632
-2:           0.12062570               1.028339                   0.9373157
-3:           0.17581698               1.096680                   1.0087959
-4:           0.09290579               1.030989                   0.9686331
-5:           0.21091867               1.139815                   1.0521258
-   rainfall_relative_risk_q975
-                         <num>
-1:                    1.439555
-2:                    1.128203
-3:                    1.192220
-4:                    1.097358
-5:                    1.234812
+                               region rainfall_effect_mean rainfall_effect_sd
+                               <char>                <num>              <num>
+1:              Campos dos Goytacazes           0.33410661         0.03524007
+2: Macaé - Rio das Ostras - Cabo Frio           0.01605468         0.04369061
+3:                         Petrópolis           0.18415526         0.03022872
+4:                     Rio de Janeiro           0.08030605         0.03249396
+5:        Volta Redonda - Barra Mansa           0.22532393         0.02736010
+   rainfall_effect_q025 rainfall_effect_q975 rainfall_relative_risk
+                  <num>                <num>                  <num>
+1:           0.26458544            0.4026495               1.396692
+2:          -0.06920640            0.1017409               1.016184
+3:           0.12551067            0.2454467               1.202202
+4:           0.01665743            0.1447236               1.083619
+5:           0.17159844            0.2798619               1.252728
+   rainfall_relative_risk_q025 rainfall_relative_risk_q975
+                         <num>                       <num>
+1:                   1.3028907                    1.495783
+2:                   0.9331341                    1.107097
+3:                   1.1337273                    1.278192
+4:                   1.0167969                    1.155720
+5:                   1.1872010                    1.322947
 Full-data fitted predictions: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_full_predictions.csv 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -1844,8 +2167,6 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9342
- *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -2713,13 +3034,16 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=6512
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9643
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 25644 
-Test rows: 365 
-Dropped test rows with own/neighbor lagged cases inside test period: 4293 
+Train rows: 26100 
+Test rows: 364 
+Dropped test rows with own/neighbor lagged cases inside test period: 4297 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test own-case and neighbor-case lags must come from before test start.
 
@@ -2727,98 +3051,491 @@ S6 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:     S6  train 2.955256 17.72464 0.6521854 0.7351150
-2:     S6   test 3.917727 10.13927 0.4535269 0.8800156
+1:     S6  train 3.024800 18.42544 0.6558881 0.7113050
+2:     S6   test 4.170382 11.37111 0.4816050 0.8494755
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          25644   2017-03-27 2022-12-26
-2: model_eligible_not_cross_model            365   2023-01-02 2023-01-23
+1:                   training_fit          26100   2017-02-27 2022-12-26
+2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
                    sample_signature
                              <char>
-1: 5c97f3bd668c3a5290a95f97af5a1888
-2: 9fe0b6127a3135ce3e25d8318581900f
+1: b4fa1b87e8b78ccb472eab22a9fc5d0e
+2: ff4218f100ee16c444fb76d928e075f7
 
 S6 train-fit fixed effects:
-                                                               mean         sd
-(Intercept)                                            -0.595829935 0.14213747
-rainfall_lag_z                                          0.005269757 0.03651783
-humidity_lag_z                                         -0.019763769 0.01737448
-temperature_lag_z                                       0.070485743 0.02437181
-idhm_z                                                  0.578814313 0.09883157
-log_cases_lag_z                                         0.848514587 0.01160808
-neighbor_log_cases_lag_z                                0.253328807 0.02172284
-rainfall_lag_region_Campos.dos.Goytacazes               0.222230126 0.03462863
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.019679209 0.04131060
-rainfall_lag_region_Petrópolis                          0.073987241 0.03474711
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.120338666 0.02999772
-                                                         0.025quant
-(Intercept)                                            -0.875187378
-rainfall_lag_z                                         -0.066811967
-humidity_lag_z                                         -0.053845727
-temperature_lag_z                                       0.022631303
-idhm_z                                                  0.384916527
-log_cases_lag_z                                         0.825755656
-neighbor_log_cases_lag_z                                0.210743382
-rainfall_lag_region_Campos.dos.Goytacazes               0.154329111
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.061324870
-rainfall_lag_region_Petrópolis                          0.005870243
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.061526039
-                                                           0.5quant 0.975quant
-(Intercept)                                            -0.596484291 -0.3128681
-rainfall_lag_z                                          0.005442348  0.0763880
-humidity_lag_z                                         -0.019759660  0.0142948
-temperature_lag_z                                       0.070507566  0.1182160
-idhm_z                                                  0.578646015  0.7736700
-log_cases_lag_z                                         0.848513242  0.8712812
-neighbor_log_cases_lag_z                                0.253324973  0.2959360
-rainfall_lag_region_Campos.dos.Goytacazes               0.222228946  0.2901379
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.019678042  0.1006899
-rainfall_lag_region_Petrópolis                          0.073980340  0.1421435
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.120334826  0.1791732
-                                                               mode
-(Intercept)                                            -0.596518856
-rainfall_lag_z                                          0.005447978
-humidity_lag_z                                         -0.019759640
-temperature_lag_z                                       0.070507705
-idhm_z                                                  0.578647232
-log_cases_lag_z                                         0.848513231
-neighbor_log_cases_lag_z                                0.253324950
-rainfall_lag_region_Campos.dos.Goytacazes               0.222228941
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.019678037
-rainfall_lag_region_Petrópolis                          0.073980307
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.120334807
+                                                              mean         sd
+(Intercept)                                            -0.61252075 0.13767692
+rainfall_lag_z                                          0.07946594 0.03782609
+humidity_lag_z                                         -0.06829882 0.01786059
+temperature_lag_z                                       0.06175200 0.02477173
+idhm_z                                                  0.59439756 0.09219654
+log_cases_lag_z                                         0.85867297 0.01150703
+neighbor_log_cases_lag_z                                0.24862777 0.02131846
+rainfall_lag_region_Campos.dos.Goytacazes               0.23593796 0.03463923
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.03444709 0.04159283
+rainfall_lag_region_Petrópolis                          0.14620378 0.03496018
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.18607164 0.02994426
+                                                         0.025quant    0.5quant
+(Intercept)                                            -0.883767684 -0.61322088
+rainfall_lag_z                                          0.004445915  0.07983035
+humidity_lag_z                                         -0.103377670 -0.06827901
+temperature_lag_z                                       0.012964994  0.06183052
+idhm_z                                                  0.413473423  0.59420299
+log_cases_lag_z                                         0.836110551  0.85867223
+neighbor_log_cases_lag_z                                0.206852626  0.24861768
+rainfall_lag_region_Campos.dos.Goytacazes               0.168015586  0.23593700
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.116005136 -0.03444805
+rainfall_lag_region_Petrópolis                          0.077678284  0.14619381
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.127375407  0.18606408
+                                                        0.975quant        mode
+(Intercept)                                            -0.33744821 -0.61324260
+rainfall_lag_z                                          0.15248308  0.07985391
+humidity_lag_z                                         -0.03333233 -0.06827880
+temperature_lag_z                                       0.11009550  0.06183184
+idhm_z                                                  0.77648843  0.59421840
+log_cases_lag_z                                         0.88123952  0.85867222
+neighbor_log_cases_lag_z                                0.29046025  0.24861760
+rainfall_lag_region_Campos.dos.Goytacazes               0.30386583  0.23593700
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.04711644 -0.03444806
+rainfall_lag_region_Petrópolis                          0.21478595  0.14619373
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.24481088  0.18606403
                                                                 kld
-(Intercept)                                            1.205917e-06
-rainfall_lag_z                                         5.581260e-09
-humidity_lag_z                                         5.669427e-11
-temperature_lag_z                                      2.379739e-10
-idhm_z                                                 1.536978e-08
-log_cases_lag_z                                        4.442674e-11
-neighbor_log_cases_lag_z                               6.305954e-11
-rainfall_lag_region_Campos.dos.Goytacazes              4.430150e-11
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.302995e-11
-rainfall_lag_region_Petrópolis                         5.487705e-11
-rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.730709e-11
+(Intercept)                                            3.864648e-07
+rainfall_lag_z                                         2.814481e-08
+humidity_lag_z                                         3.708352e-10
+temperature_lag_z                                      2.781679e-09
+idhm_z                                                 2.803303e-08
+log_cases_lag_z                                        4.534930e-11
+neighbor_log_cases_lag_z                               1.056758e-10
+rainfall_lag_region_Campos.dos.Goytacazes              4.467054e-11
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.342458e-11
+rainfall_lag_region_Petrópolis                         7.171432e-11
+rainfall_lag_region_Volta.Redonda...Barra.Mansa        7.050947e-11
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
 
 S6 train-fit region-specific rainfall effects:
-                               region rainfall_effect_mean rainfall_effect_q025
-                               <char>                <num>                <num>
-1:              Campos dos Goytacazes          0.227499883           0.12886116
-2: Macaé - Rio das Ostras - Cabo Frio          0.024948967          -0.08312007
-3:                         Petrópolis          0.079256999          -0.01954166
-4:                     Rio de Janeiro          0.005269757          -0.06630520
-5:        Volta Redonda - Barra Mansa          0.125608424           0.03298074
-   rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
-                  <num>                  <num>                       <num>
-1:           0.32613861               1.255457                   1.1375322
-2:           0.13301800               1.025263                   0.9202407
-3:           0.17805566               1.082482                   0.9806480
-4:           0.07684471               1.005284                   0.9358452
-5:           0.21823611               1.133838                   1.0335306
-   rainfall_relative_risk_q975
-                         <num>
-1:                    1.385607
-2:                    1.142271
-3:                    1.194892
-4:                    1.079874
-5:                    1.243881
+                               region rainfall_effect_mean rainfall_effect_sd
+                               <char>                <num>              <num>
+1:              Campos dos Goytacazes           0.31540390         0.04170667
+2: Macaé - Rio das Ostras - Cabo Frio           0.04501885         0.05122742
+3:                         Petrópolis           0.22566972         0.03614484
+4:                     Rio de Janeiro           0.07946594         0.03768112
+5:        Volta Redonda - Barra Mansa           0.26553758         0.03206499
+   rainfall_effect_q025 rainfall_effect_q975 rainfall_relative_risk
+                  <num>                <num>                  <num>
+1:          0.234556473            0.3984276               1.370813
+2:         -0.057322282            0.1404668               1.046048
+3:          0.153711206            0.2965813               1.253162
+4:          0.002770094            0.1526231               1.082709
+5:          0.199530223            0.3268307               1.304132
+   rainfall_relative_risk_q025 rainfall_relative_risk_q975
+                         <num>                       <num>
+1:                   1.2643479                    1.489481
+2:                   0.9442897                    1.150811
+3:                   1.1661541                    1.345252
+4:                   1.0027739                    1.164886
+5:                   1.2208291                    1.386567

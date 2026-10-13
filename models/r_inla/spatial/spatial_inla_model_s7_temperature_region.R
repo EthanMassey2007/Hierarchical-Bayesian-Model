@@ -38,7 +38,7 @@ TEST_START_YEAR <- 2023
 TEST_END_YEAR <- 2023
 
 CASE_LAG_WEEKS <- 4
-WEATHER_LAG_WEEKS <- 12
+# Weather lag is loaded from config/manuscript_analysis.csv below.
 
 RUN_TRAIN_TEST_EVALUATION <- TRUE
 SAVE_OUTPUTS <- TRUE
@@ -93,6 +93,7 @@ if (nzchar(PROJECT_DIR_OVERRIDE)) {
   BASE_DIR <- matches[1]
 }
 DATA_DIR <- file.path(BASE_DIR, "data")
+source(file.path(BASE_DIR, "scripts", "analysis", "model_config.R"))
 OUTPUT_DIR <- file.path(BASE_DIR, "outputs")
 
 COMBINED_FILE <- file.path(DATA_DIR, "complete_combined_datasets.csv")
@@ -621,66 +622,8 @@ predict_inla_mean <- function(fit, new_dt) {
 }
 
 summarize_region_temperature_effects <- function(fit) {
-  fixed <- as.data.table(fit$summary.fixed, keep.rownames = "term")
-  temperature <- fixed[term == "temperature_lag_z"]
-  if (nrow(temperature) != 1) {
-    stop("Could not find temperature_lag_z in fixed effects.")
-  }
-
-  normal_interval <- function(mean_value, sd_value) {
-    if (!is.finite(sd_value) || sd_value < 0) {
-      stop("Cannot compute temperature effect interval from invalid posterior SD.")
-    }
-    c(
-      q025 = mean_value - 1.96 * sd_value,
-      q975 = mean_value + 1.96 * sd_value
-    )
-  }
-
-  effects <- data.table(
-    region = TEMPERATURE_REGION_REFERENCE,
-    temperature_effect_mean = temperature$mean,
-    temperature_effect_q025 = normal_interval(temperature$mean, temperature$sd)["q025"],
-    temperature_effect_q975 = normal_interval(temperature$mean, temperature$sd)["q975"],
-    temperature_relative_risk = exp(temperature$mean),
-    temperature_relative_risk_q025 = exp(normal_interval(temperature$mean, temperature$sd)["q025"]),
-    temperature_relative_risk_q975 = exp(normal_interval(temperature$mean, temperature$sd)["q975"])
-  )
-
-  interaction_regions <- setdiff(REGION_LEVELS, TEMPERATURE_REGION_REFERENCE)
-  for (i in seq_along(interaction_regions)) {
-    region_name <- interaction_regions[i]
-    interaction_term <- REGION_INTERACTION_COVARIATES[i]
-    interaction <- fixed[term == interaction_term]
-    if (nrow(interaction) != 1) {
-      stop(sprintf("Could not find temperature interaction term %s in fixed effects.", interaction_term))
-    }
-
-    mean_sum <- temperature$mean + interaction$mean
-    # Approximate the uncertainty of beta_temperature + beta_region_interaction.
-    # This avoids adding marginal quantiles, which is not a valid interval for
-    # a sum. The approximation is conservative for reporting unless strong
-    # posterior covariance is present.
-    sd_sum <- sqrt(temperature$sd^2 + interaction$sd^2)
-    interval_sum <- normal_interval(mean_sum, sd_sum)
-
-    effects <- rbind(
-      effects,
-      data.table(
-        region = region_name,
-        temperature_effect_mean = mean_sum,
-        temperature_effect_q025 = interval_sum["q025"],
-        temperature_effect_q975 = interval_sum["q975"],
-        temperature_relative_risk = exp(mean_sum),
-        temperature_relative_risk_q025 = exp(interval_sum["q025"]),
-        temperature_relative_risk_q975 = exp(interval_sum["q975"])
-      ),
-      use.names = TRUE
-    )
-  }
-
-  setorder(effects, region)
-  effects
+  summarize_joint_regions(fit, "temperature", TEMPERATURE_REGION_REFERENCE,
+                          REGION_LEVELS, REGION_INTERACTION_COVARIATES)
 }
 
 
@@ -689,6 +632,7 @@ summarize_region_temperature_effects <- function(fit) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
 
   week_levels <- sort(unique(df$week))

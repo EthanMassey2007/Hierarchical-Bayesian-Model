@@ -1,0 +1,2 @@
+model,run_id,protocol,configured_weather_lag_weeks,train_start_year,train_end_year,train_n,train_signature,fit_n,fit_signature,fit_start,fit_end,eligible_test_n,eligible_signature,prediction_md5,dic,waic,source_run_id
+R_M3,20261013T125407_72383,common_observations_2023_january_v1,8,2017,2022,27339,b10bd026e2a977207efe15574e605244,32111,fbce99723666f2b4c64b8e25ee3576b4,2017-01-02,2023-12-25,324,9621dfb7dc9a4a451dbee246ecd8a2b6,985e5831f6a239a02910607a5d90a343,105301.667270634,105394.968037108,20261013T121847_98174

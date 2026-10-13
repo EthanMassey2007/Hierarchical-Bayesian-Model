@@ -1,4 +1,4 @@
 variable,morans_i,expected_random,permuted_sd,permutation_p_value,permutations,interpretation
-municipality_aggregated_pearson_residual,0.109206343316548,-0.0103754209311735,0.0361128002692104,0.01,999,Primary diagnostic: Moran's I on municipality-aggregated Pearson residuals from the negative-binomial S2 model.
-municipality_mean_pearson_residual,0.168045519724205,-0.0122859575033424,0.0367693548977554,0.001,999,Sensitivity diagnostic: Moran's I on municipality mean Pearson residuals.
-municipality_mean_deviance_residual,0.0254033717393606,-0.00865133863562871,0.0362189555471109,0.5,999,Sensitivity diagnostic: Moran's I on municipality mean deviance residuals.
+municipality_aggregated_pearson_residual,0.108231628846705,-0.0102826888255532,0.036232336469185,0.01,999,Primary diagnostic: Moran's I on municipality-aggregated Pearson residuals from the negative-binomial S2 model.
+municipality_mean_pearson_residual,0.177150891435813,-0.0122660604724631,0.0369003656667832,0.001,999,Sensitivity diagnostic: Moran's I on municipality mean Pearson residuals.
+municipality_mean_deviance_residual,0.0121812449008852,-0.00878765152967845,0.0362556032990217,0.756,999,Sensitivity diagnostic: Moran's I on municipality mean deviance residuals.

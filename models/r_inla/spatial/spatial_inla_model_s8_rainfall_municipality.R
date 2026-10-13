@@ -156,7 +156,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
   }
 
   rainfall[, `:=`(
-    relative_risk_mean = exp(mean),
+    relative_risk_at_mean_log_effect = exp(mean),
     relative_risk_q025 = exp(`0.025quant`),
     relative_risk_q975 = exp(`0.975quant`),
     interpretation = fifelse(
@@ -170,35 +170,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
 }
 
 summarize_municipality_rainfall_effects <- function(fit, slope_lookup) {
-  fixed <- as.data.table(fit$summary.fixed, keep.rownames = "term")
-  rainfall <- fixed[term == "rainfall_lag_z"]
-  if (nrow(rainfall) != 1) {
-    stop("Could not find rainfall_lag_z in fixed effects.")
-  }
-
-  random <- as.data.table(fit$summary.random$rainfall_slope_idx)
-  random[, rainfall_slope_idx := as.integer(ID)]
-  effects <- merge(slope_lookup, random, by = "rainfall_slope_idx", all.x = TRUE)
-
-  effects[, rainfall_effect_mean := rainfall$mean + mean]
-  effects[, rainfall_effect_q025 := rainfall$`0.025quant` + `0.025quant`]
-  effects[, rainfall_effect_q975 := rainfall$`0.975quant` + `0.975quant`]
-  effects[, rainfall_relative_risk := exp(rainfall_effect_mean)]
-  effects[, rainfall_relative_risk_q025 := exp(rainfall_effect_q025)]
-  effects[, rainfall_relative_risk_q975 := exp(rainfall_effect_q975)]
-
-  effects <- effects[, .(
-    municipio,
-    ibge_code,
-    rainfall_effect_mean,
-    rainfall_effect_q025,
-    rainfall_effect_q975,
-    rainfall_relative_risk,
-    rainfall_relative_risk_q025,
-    rainfall_relative_risk_q975
-  )]
-  setorder(effects, municipio)
-  effects
+  summarize_joint_slopes(fit, slope_lookup, "rainfall", "rainfall_slope_idx")
 }
 
 plot_rainfall_municipality_map <- function(effects) {
@@ -285,6 +257,7 @@ prepare_s8_dataframe <- function(df) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
   prepared <- prepare_s8_dataframe(df)
   df <- prepared$df

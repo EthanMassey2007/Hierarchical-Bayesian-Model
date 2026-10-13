@@ -1,0 +1,1 @@
+This provisional run was stopped before completion to add deterministic R RNG seeding to joint posterior interval sampling. It is not a publishable comparison run. A subsequent complete run supersedes it.

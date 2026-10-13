@@ -2,7 +2,7 @@
 # R-M2: non-spatial lagged-weather covariate model using R-INLA
 # =========================================================
 # Converted from base_model_lag_weather.py.
-# Uses twelve-week lagged rainfall, humidity, temperature, and IDHM.
+# Uses the configured shared climate lag for rainfall, humidity and temperature, plus IDHM.
 
 suppressPackageStartupMessages({
   library(INLA)
@@ -10,7 +10,7 @@ suppressPackageStartupMessages({
 })
 
 MODEL_ID <- "R_M2"
-MODEL_DESCRIPTION <- "base + 12-week lagged weather covariates"
+MODEL_DESCRIPTION <- "base + lagged weather covariates"
 
 DATA_START_YEAR <- 2017
 DATA_END_YEAR <- 2023
@@ -20,7 +20,7 @@ TEST_START_YEAR <- 2023
 TEST_END_YEAR <- 2023
 
 CASE_LAG_WEEKS <- 4
-WEATHER_LAG_WEEKS <- 12
+# Weather lag is loaded from config/manuscript_analysis.csv below.
 INLA_NUM_THREADS <- "4:1"
 inla.setOption(num.threads = INLA_NUM_THREADS)
 
@@ -57,6 +57,7 @@ if (nzchar(PROJECT_DIR_OVERRIDE)) {
 }
 
 DATA_DIR <- file.path(BASE_DIR, "data")
+source(file.path(BASE_DIR, "scripts", "analysis", "model_config.R"))
 OUTPUT_DIR <- file.path(BASE_DIR, "outputs")
 dir.create(OUTPUT_DIR, showWarnings = FALSE, recursive = TRUE)
 

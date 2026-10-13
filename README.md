@@ -2,17 +2,45 @@
 
 M5 is the main non-spatial benchmark. S2 is the main fixed-rainfall spatial model. S6 and S8 test spatial rainfall variation, while S10 and S11 extend the rainfall effect across time and space-time.
 
+## Full-year forecast evaluation (current predictive analysis)
+
+Use `make forecast-2023` (also `make all-results`) for the full-year comparison.
+Use `make forecast-check` for the adversarial leakage checks and
+`make forecast-audit` to independently verify a completed run.
+`make manuscript-report` writes its replacement table and minimal manuscript edits.
+The authoritative forecast run is named in `outputs/forecast_2023/CURRENT`; its
+folder contains `report.md`, `forecast_table.tex`, `manuscript_changes.md`, model
+predictions, coverage, quarterly metrics, and source/data fingerprints.
+
+This compares 13 eligible R-INLA models and a four-week persistence benchmark on
+common observations spanning all 52 weeks of 2023. Parameters are frozen before
+the first weekly forecast, with a declared 14-day reporting-delay assumption.
+M1/M3/M4 use contemporaneous weather and S5 lacks verified air-data release dates;
+these models are retained only in the separate retrospective association analysis.
+See [the precise protocol and limitations](scripts/forecast/PROTOCOL.md).
+
+**Do not describe this as verified zero-leakage real-time forecasting.** The input
+panel was downloaded after 2023 and has no historical release vintages. Calendar
+availability and response masking are tested; provider revisions, original week
+conventions, and historical static-covariate availability remain unverified.
+See [publication readiness](PUBLICATION_READINESS.md).
+
+The January-only metrics and figures described later in this README are historical.
+They are superseded for predictive claims by the full-year run above. Full-data
+coefficient maps and DIC/WAIC remain a separate descriptive analysis;
+`make descriptive-results` retains the old full-data/January workflow explicitly.
+
 ## Project Status
 
 The models are organized into 3 layers:
 
-1. **M0-M6:** non-spatial hierarchical Bayesian models fit in Python/PyMC.
+1. **M0–M5:** manuscript non-spatial baselines fit in R-INLA. The Python/PyMC scripts are historical prototypes and are not part of the verified comparison.
 2. **S1-S5:** spatial and mobility extensions fit in R-INLA.
 3. **S6-S11:** spatial, temporal, and spatiotemporal climate-effect models fit in R-INLA.
 
 Current interpretation:
 
-- **M5** strongest non-spatial model because lagged cases add a major predictive signal.
+- **M5** is the main non-spatial benchmark; use the verified comparison report for current predictive rankings.
 - **S2** cleanest main spatial model because it adds BYM2 spatial structure and adjacency-based neighboring lagged cases.
 - **S6** tests whether rainfall effects differ by region.
 - **S8** tests whether rainfall effects differ by municipality.
@@ -209,8 +237,8 @@ The final fast baseline ladder can be run in R-INLA:
 | --- | --- | --- |
 | `base_model_r_m0.R` | R-M0 | Baseline with municipality, week, and year random effects; no fixed covariates. |
 | `base_model_r_m1_covariates.R` | R-M1 | Adds same-week rainfall, humidity, temperature, and IDHM. |
-| `base_model_r_m2_lag_weather.R` | R-M2 | Adds 12-week lagged rainfall, humidity, temperature, and IDHM. |
-| `base_model_r_m3_interpolation.R` | R-M3 | Adds leakage-free humidity and temperature interpolation to the same-week covariate model. |
+| `base_model_r_m2_lag_weather.R` | R-M2 | Adds lagged rainfall, humidity, temperature, and IDHM using the shared manuscript configuration. |
+| `base_model_r_m3_interpolation.R` | R-M3 | Adds retrospective humidity and temperature interpolation to the same-week covariate model. |
 | `base_model_r_m4_lag_cases.R` | R-M4 | Adds four-week log lagged cases to the same-week covariate model. |
 | `base_model_r_m5_lag_weather_cases.R` | R-M5 | Main non-spatial benchmark with lagged weather and log lagged cases. |
 
@@ -243,7 +271,7 @@ The Python scripts live in `base_model/`. They were used to build and validate t
 | `base_model/base_model.py` | M0 | True baseline; no covariates. |
 | `base_model/base_model_covariates.py` | M1 | Adds same-week rainfall, humidity, temperature, and IDHM. |
 | `base_model/base_model_lag_weather.py` | M2 | Uses lagged weather instead of same-week weather. |
-| `base_model/base_model_interpolation.py` | M3 | Adds leakage-free interpolation for humidity and temperature. |
+| `base_model/base_model_interpolation.py` | M3 | Adds retrospective interpolation for humidity and temperature. |
 | `base_model/base_model_lag_cases.py` | M4 | Adds lagged log cases. |
 | `base_model/base_model_lag_cases_weather.py` | M5 | Main non-spatial model. |
 | `base_model/base_model_lag_cases_weather_interpolation.py` | M6 | M5 plus interpolation. |
@@ -283,21 +311,21 @@ log(mu_it) =
 
 ### R-INLA Spatial Layer
 
-The R scripts live in `spatial_R/`. They add spatial structure on top of the M5-style model.
+The R scripts live in `models/r_inla/spatial/`. They add spatial structure on top of the M5-style model.
 
 | File | Model | What it does |
 | --- | --- | --- |
-| `spatial_R/spatial_inla_model_s1.R` | S1 | Adds BYM2 spatial random effects. |
-| `spatial_R/spatial_inla_model_s2.R` | S2 | Main spatial model; adds adjacency-based lagged neighboring cases. |
-| `spatial_R/spatial_inla_model_s3.R` | S3 | Tests distance-weighted neighboring cases. |
-| `spatial_R/spatial_inla_model_s4_road.R` | S4 | Tests road/fluvial mobility. |
-| `spatial_R/spatial_inla_model_s5_air.R` | S5 | Tests lagged air passenger mobility. |
-| `spatial_R/spatial_inla_model_s6_rainfall_region.R` | S6 | Tests rainfall effects by region. |
-| `spatial_R/spatial_inla_model_s7_temperature_region.R` | S7 | Tests temperature effects by region. |
-| `spatial_R/spatial_inla_model_s8_rainfall_municipality.R` | S8 | Exploratory municipality-level rainfall random slopes. |
-| `spatial_R/spatial_inla_model_s9_temperature_municipality.R` | S9 | Exploratory municipality-level temperature random slopes. |
-| `spatial_R/spatial_inla_model_s10_rainfall_time.R` | S10 | Tests time-varying rainfall random slopes. |
-| `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | S11 | Tests additive municipality-plus-time rainfall random slopes. |
+| `models/r_inla/spatial/spatial_inla_model_s1.R` | S1 | Adds BYM2 spatial random effects. |
+| `models/r_inla/spatial/spatial_inla_model_s2.R` | S2 | Main spatial model; adds adjacency-based lagged neighboring cases. |
+| `models/r_inla/spatial/spatial_inla_model_s3.R` | S3 | Tests distance-weighted neighboring cases. |
+| `models/r_inla/spatial/spatial_inla_model_s4_road.R` | S4 | Tests road/fluvial mobility. |
+| `models/r_inla/spatial/spatial_inla_model_s5_air.R` | S5 | Tests lagged air passenger mobility. |
+| `models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R` | S6 | Tests rainfall effects by region. |
+| `models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R` | S7 | Tests temperature effects by region. |
+| `models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R` | S8 | Exploratory municipality-level rainfall random slopes. |
+| `models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R` | S9 | Exploratory municipality-level temperature random slopes. |
+| `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | S10 | Tests time-varying rainfall random slopes. |
+| `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | S11 | Tests additive municipality-plus-time rainfall random slopes. |
 
 Main S2 model terms:
 
@@ -354,11 +382,11 @@ These scripts turn fitted spatial models into maps and diagnostics.
 
 | File | Depends on | Output | Purpose |
 | --- | --- | --- | --- |
-| `spatial_R/map_s2_unexplained_effects.R` | S2 | `outputs/s2_unexplained_spatial_effects.csv`, `outputs/s2_unexplained_spatial_relative_risk_map.png` | Maps unexplained spatial relative risk. |
-| `spatial_R/s2_morans_i_diagnostic.R` | S2 | `outputs/s2_morans_i_diagnostic.csv`, `outputs/s2_standardized_residuals_by_municipio.csv` | Runs Moran's I on standardized negative-binomial residuals. |
-| `spatial_R/map_s6_rainfall_region_effect.R` | S6 | `outputs/s6_rainfall_region_effects.csv`, `outputs/s6_rainfall_region_effect_map.png` | Maps rainfall relative risk by region. |
-| `spatial_R/map_s7_temperature_region_effect.R` | S7 | `outputs/s7_temperature_region_effects.csv`, `outputs/s7_temperature_region_effect_map.png` | Maps temperature relative risk by region. |
-| `spatial_R/map_s2_spacetime_weather_residual_animations.R` | S2 | `outputs/s2_spacetime_*_animation_2023.gif`, `outputs/s2_spacetime_weather_residuals_by_municipio_week.csv` | Animates 2023 lagged rainfall, lagged temperature, and S2 residuals. |
+| `models/r_inla/spatial/map_s2_unexplained_effects.R` | S2 | `outputs/s2_unexplained_spatial_effects.csv`, `outputs/s2_unexplained_spatial_relative_risk_map.png` | Maps unexplained spatial relative risk. |
+| `models/r_inla/spatial/s2_morans_i_diagnostic.R` | S2 | `outputs/s2_morans_i_diagnostic.csv`, `outputs/s2_standardized_residuals_by_municipio.csv` | Runs Moran's I on standardized negative-binomial residuals. |
+| `models/r_inla/spatial/map_s6_rainfall_region_effect.R` | S6 | `outputs/s6_rainfall_region_effects.csv`, `outputs/s6_rainfall_region_effect_map.png` | Maps rainfall relative risk by region. |
+| `models/r_inla/spatial/map_s7_temperature_region_effect.R` | S7 | `outputs/s7_temperature_region_effects.csv`, `outputs/s7_temperature_region_effect_map.png` | Maps temperature relative risk by region. |
+| `models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R` | S2 | `outputs/s2_spacetime_*_animation_2023.gif`, `outputs/s2_spacetime_weather_residuals_by_municipio_week.csv` | Animates 2023 lagged rainfall, lagged temperature, and S2 residuals. |
 
 Some R helper scripts source S2 with:
 
@@ -413,26 +441,26 @@ How to think about the models:
 | M0 | `base_model/base_model.py` | Null hierarchical model with no covariates. | True baseline. |
 | M1 | `base_model/base_model_covariates.py` | M0 + same-week rainfall, humidity, temperature, and IDHM. | Tests whether basic covariates help before adding lags. |
 | M2 | `base_model/base_model_lag_weather.py` | M0 + lagged rainfall, humidity, temperature, and IDHM. | Tests delayed weather effects. |
-| M3 | `base_model/base_model_interpolation.py` | M1 + leakage-free interpolation for humidity and temperature. | Tests whether filling missing climate values helps. |
+| M3 | `base_model/base_model_interpolation.py` | M1 + retrospective interpolation for humidity and temperature. | Tests whether filling missing climate values helps. |
 | M4 | `base_model/base_model_lag_cases.py` | M1 + lagged log cases. | Tests temporal persistence in dengue cases. |
 | M5 | `base_model/base_model_lag_cases_weather.py` | M0 + lagged weather + IDHM + lagged log cases. | Main non-spatial model. |
-| M6 | `base_model/base_model_lag_cases_weather_interpolation.py` | M5 + leakage-free interpolation. | Tests interpolation after adding temporal structure. |
+| M6 | `base_model/base_model_lag_cases_weather_interpolation.py` | M5 + retrospective interpolation. | Tests interpolation after adding temporal structure. |
 
 ### Spatial and Mobility Models
 
 | Model | Script | Model definition | Main purpose |
 | --- | --- | --- | --- |
-| S1 | `spatial_R/spatial_inla_model_s1.R` | M5 + BYM2 spatial random effect. | Tests unexplained spatial risk. |
-| S2 | `spatial_R/spatial_inla_model_s2.R` | S1 + adjacency-based neighboring lagged cases. | Main spatial model. |
-| S3 | `spatial_R/spatial_inla_model_s3.R` | S1 + distance-weighted neighboring lagged cases. | Sensitivity test for distance-based spread. |
-| S4 | `spatial_R/spatial_inla_model_s4_road.R` | S2 + road connectivity. | Tests road mobility. |
-| S5 | `spatial_R/spatial_inla_model_s5_air.R` | S2 + previous-month air passenger mobility. | Tests air mobility without future leakage. |
-| S6 | `spatial_R/spatial_inla_model_s6_rainfall_region.R` | S2 + rainfall-by-IBGE-mesoregion interaction. | Main rainfall heterogeneity model. |
-| S7 | `spatial_R/spatial_inla_model_s7_temperature_region.R` | S2 + temperature-by-IBGE-mesoregion interaction. | Climate sensitivity model for temperature. |
-| S8 | `spatial_R/spatial_inla_model_s8_rainfall_municipality.R` | S2 + municipality-level rainfall random slope. | Exploratory fine-scale rainfall heterogeneity map. |
-| S9 | `spatial_R/spatial_inla_model_s9_temperature_municipality.R` | S2 + municipality-level temperature random slope. | Exploratory fine-scale temperature heterogeneity map. |
-| S10 | `spatial_R/spatial_inla_model_s10_rainfall_time.R` | S2 + RW1 time-varying rainfall random slope. | Tests whether rainfall sensitivity changes across ordered weeks. |
-| S11 | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | S2 + municipality rainfall random slope + RW1 time-varying rainfall random slope. | Tests additive spatiotemporal rainfall heterogeneity. |
+| S1 | `models/r_inla/spatial/spatial_inla_model_s1.R` | M5 + BYM2 spatial random effect. | Tests unexplained spatial risk. |
+| S2 | `models/r_inla/spatial/spatial_inla_model_s2.R` | S1 + adjacency-based neighboring lagged cases. | Main spatial model. |
+| S3 | `models/r_inla/spatial/spatial_inla_model_s3.R` | S1 + distance-weighted neighboring lagged cases. | Sensitivity test for distance-based spread. |
+| S4 | `models/r_inla/spatial/spatial_inla_model_s4_road.R` | S2 + road connectivity. | Tests road mobility. |
+| S5 | `models/r_inla/spatial/spatial_inla_model_s5_air.R` | S2 + previous-month air passenger mobility. | Tests air mobility without future leakage. |
+| S6 | `models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R` | S2 + rainfall-by-IBGE-mesoregion interaction. | Main rainfall heterogeneity model. |
+| S7 | `models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R` | S2 + temperature-by-IBGE-mesoregion interaction. | Climate sensitivity model for temperature. |
+| S8 | `models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R` | S2 + municipality-level rainfall random slope. | Exploratory fine-scale rainfall heterogeneity map. |
+| S9 | `models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R` | S2 + municipality-level temperature random slope. | Exploratory fine-scale temperature heterogeneity map. |
+| S10 | `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | S2 + RW1 time-varying rainfall random slope. | Tests whether rainfall sensitivity changes across ordered weeks. |
+| S11 | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | S2 + municipality rainfall random slope + RW1 time-varying rainfall random slope. | Tests additive spatiotemporal rainfall heterogeneity. |
 
 ### Model Comparison
 
@@ -482,60 +510,24 @@ Run `make check` for syntax and evaluation regression checks (Python requires Nu
 `make collect-results` only re-scores a previously completed run whose code and
 data checksums still match; it cannot mix legacy outputs from separate runs.
 
-### Main S2 Fixed Effects
+### Effect estimates and diagnostics
 
-S2 is the clean main spatial model
+Use the regenerated CSV outputs rather than historical numeric tables in this
+README. S6 and S7 use the five IBGE intermediate geographic regions in
+`data/rj_ibge_intermediate_regions.csv`. S8–S11 use municipal and/or temporal
+varying slopes.
 
-| Term | Posterior mean | Interpretation |
-| --- | ---: | --- |
-| `rainfall_lag_z` | 0.2085 | Positive rainfall association after a weather lag. |
-| `humidity_lag_z` | -0.0213 | Very small negative association. |
-| `temperature_lag_z` | 0.0833 | Positive but smaller than rainfall. |
-| `idhm_z` | 0.5238 | Higher IDHM municipalities have higher expected reported cases in this model. |
-| `log_cases_lag_z` | 0.9368 | Strong temporal persistence; strongest predictor. |
-| `neighbor_log_cases_lag_z` | 0.2772 | Neighboring recent cases add spatial transmission pressure. |
+Climate-effect intervals in S6–S11 now use sums within 4,000 joint INLA
+posterior draws (seed 271828), retaining posterior dependence between the
+fixed coefficient and varying or interaction terms. The point estimate is
+`exp(posterior mean log effect)`; it is not the posterior mean of the exponentiated
+coefficient. Interval endpoints are exponentiated joint-sum quantiles. These
+are parameter credible intervals, not predictive intervals for case counts.
+The posterior-sampling implementation follows the
+[INLA documentation](https://www.r-inla.org/learnmore/docs/reference/posterior.sample.html).
 
-### S6 Rainfall-by-Region Effects
-
-S6 estimates one rainfall effect for each official IBGE mesoregion.
-Region-specific intervals use an approximate normal interval for the main climate effect plus the region interaction. This avoids adding marginal quantiles directly.
-
-| Region | Rainfall effect | Rainfall relative risk | 95% RR interval | Interpretation |
-| --- | ---: | ---: | --- | --- |
-| Baixadas | -0.103 | 0.902 | 0.818 to 0.996 | Slight negative rainfall association under the approximate interval. |
-| Centro Fluminense | 0.258 | 1.294 | 1.186 to 1.412 | Clear positive rainfall association. |
-| Metropolitana do Rio de Janeiro | 0.146 | 1.157 | 1.087 to 1.232 | Positive reference-region rainfall effect. |
-| Noroeste Fluminense | 0.284 | 1.329 | 1.219 to 1.448 | Strongest rainfall association. |
-| Norte Fluminense | 0.176 | 1.192 | 1.073 to 1.325 | Positive rainfall association. |
-| Sul Fluminense | 0.154 | 1.166 | 1.077 to 1.264 | Positive rainfall association. |
-
-### S7 Temperature-by-Region Effects
-
-S7 repeats the region-interaction logic for temperature.
-Region-specific intervals use the same approximate normal interval logic as S6.
-
-| Region | Temperature effect | Temperature relative risk | 95% RR interval | Interpretation |
-| --- | ---: | ---: | --- | --- |
-| Baixadas | 0.005 | 1.005 | 0.926 to 1.091 | Essentially neutral. |
-| Centro Fluminense | 0.213 | 1.237 | 1.140 to 1.343 | Positive temperature association. |
-| Metropolitana do Rio de Janeiro | 0.010 | 1.010 | 0.963 to 1.058 | Essentially neutral reference effect. |
-| Noroeste Fluminense | 0.273 | 1.314 | 1.214 to 1.423 | Strongest temperature association. |
-| Norte Fluminense | 0.111 | 1.118 | 1.028 to 1.216 | Positive temperature association. |
-| Sul Fluminense | 0.107 | 1.113 | 1.040 to 1.191 | Positive temperature association. |
-
-S7 is not the central model; it is included as a sensitivity model.
-
-### Spatial Diagnostic Results
-
-S2 residual spatial autocorrelation was evaluated with Moran's I on municipality-level standardized residuals from the negative-binomial model
-
-| Variable | Moran's I | Permutation p-value | Interpretation |
-| --- | ---: | ---: | --- |
-| `municipality_aggregated_pearson_residual` | 0.1092 | 0.010 | Primary diagnostic; suggests modest remaining positive residual spatial autocorrelation. |
-| `municipality_mean_pearson_residual` | 0.1680 | 0.001 | Sensitivity check; also suggests remaining positive residual spatial autocorrelation. |
-| `municipality_mean_deviance_residual` | 0.0254 | 0.500 | Sensitivity check; no significant residual spatial autocorrelation detected. |
-
-The Pearson-residual diagnostics suggest that S2 improves the spatial structure but does not remove every spatial pattern in the residuals. The deviance-residual sensitivity check is not significant, so the evidence is not one-dimensional.
+Regenerate residual diagnostics with `make diagnostics` after changing model
+settings. Read `outputs/s2_morans_i_diagnostic.csv` for current results.
 
 ## Methodology
 
@@ -595,7 +587,7 @@ neighbor_log_cases_lag[i,t] =
 
 ```text
 CASE_LAG_WEEKS = 4
-WEATHER_LAG_WEEKS = 12
+WEATHER_LAG_WEEKS = configured value in config/manuscript_analysis.csv
 ```
 
 Lagged cases:
@@ -641,33 +633,33 @@ Key checks:
 
 | Output | Created by | Meaning |
 | --- | --- | --- |
-| `outputs/s2_unexplained_spatial_effects.csv` | `spatial_R/map_s2_unexplained_effects.R` | Municipality-level BYM2 residual spatial effects and relative risks. |
-| `outputs/s2_unexplained_spatial_relative_risk_map.png` | `spatial_R/map_s2_unexplained_effects.R` | Map of unexplained residual spatial relative risk. |
-| `outputs/s2_morans_i_diagnostic.csv` | `spatial_R/s2_morans_i_diagnostic.R` | Moran's I diagnostic using standardized negative-binomial residuals. |
-| `outputs/s2_standardized_residuals_by_municipio.csv` | `spatial_R/s2_morans_i_diagnostic.R` | Municipality-level Pearson and deviance residual summaries used for Moran's I. |
-| `outputs/s6_rainfall_region_effects.csv` | `spatial_R/map_s6_rainfall_region_effect.R` | Region-specific rainfall effects and relative risks. |
-| `outputs/s6_rainfall_region_effect_map.png` | `spatial_R/map_s6_rainfall_region_effect.R` | Map of rainfall relative risk by IBGE mesoregion. |
-| `outputs/s7_temperature_region_effects.csv` | `spatial_R/map_s7_temperature_region_effect.R` | Region-specific temperature effects and relative risks. |
-| `outputs/s7_temperature_region_effect_map.png` | `spatial_R/map_s7_temperature_region_effect.R` | Map of temperature relative risk by IBGE mesoregion. |
-| `outputs/s8_rainfall_municipality_effects.csv` | `spatial_R/spatial_inla_model_s8_rainfall_municipality.R` | Municipality-specific rainfall random-slope summaries. |
-| `outputs/s8_rainfall_municipality_effect_map.png` | `spatial_R/spatial_inla_model_s8_rainfall_municipality.R` | Exploratory municipality-level rainfall relative-risk map. |
-| `outputs/s9_temperature_municipality_effects.csv` | `spatial_R/spatial_inla_model_s9_temperature_municipality.R` | Municipality-specific temperature random-slope summaries. |
-| `outputs/s9_temperature_municipality_effect_map.png` | `spatial_R/spatial_inla_model_s9_temperature_municipality.R` | Exploratory municipality-level temperature relative-risk map. |
-| `outputs/s2_spacetime_weather_residuals_by_municipio_week.csv` | `spatial_R/map_s2_spacetime_weather_residual_animations.R` | Weekly S2 fitted means and standardized Pearson residuals. |
-| `outputs/s2_spacetime_rainfall_lag_animation_2023.gif` | `spatial_R/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of lagged rainfall used by S2. |
-| `outputs/s2_spacetime_temperature_lag_animation_2023.gif` | `spatial_R/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of lagged temperature used by S2. |
-| `outputs/s2_spacetime_residual_animation_2023.gif` | `spatial_R/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of full-data S2 standardized Pearson residuals. |
-| `outputs/s10_rainfall_time_effects.csv` | `spatial_R/spatial_inla_model_s10_rainfall_time.R` | Time-varying rainfall effect summaries. |
-| `outputs/s10_rainfall_time_effect_plot.png` | `spatial_R/spatial_inla_model_s10_rainfall_time.R` | Plot of the RW1 rainfall time effect. |
-| `outputs/s10_rainfall_time_model_criteria.csv` | `spatial_R/spatial_inla_model_s10_rainfall_time.R` | DIC and WAIC for S10. |
-| `outputs/s10_rainfall_time_train_test_metrics.csv` | `spatial_R/spatial_inla_model_s10_rainfall_time.R` | Train/test metrics for S10. |
-| `outputs/s11_rainfall_spacetime_municipality_effects.csv` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Municipality-level rainfall random-slope summaries from S11. |
-| `outputs/s11_rainfall_spacetime_time_effects.csv` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Time-varying rainfall random-slope summaries from S11. |
-| `outputs/s11_rainfall_spacetime_combined_effects.csv` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Additive municipality-by-time rainfall-effect summaries. |
-| `outputs/s11_rainfall_spacetime_municipality_effect_map.png` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Map of S11 municipality rainfall effects. |
-| `outputs/s11_rainfall_spacetime_time_effect_plot.png` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Plot of the S11 rainfall time effect. |
-| `outputs/s11_rainfall_spacetime_model_criteria.csv` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | DIC and WAIC for S11. |
-| `outputs/s11_rainfall_spacetime_train_test_metrics.csv` | `spatial_R/spatial_inla_model_s11_rainfall_spacetime.R` | Train/test metrics for S11. |
+| `outputs/s2_unexplained_spatial_effects.csv` | `models/r_inla/spatial/map_s2_unexplained_effects.R` | Municipality-level BYM2 residual spatial effects and relative risks. |
+| `outputs/s2_unexplained_spatial_relative_risk_map.png` | `models/r_inla/spatial/map_s2_unexplained_effects.R` | Map of unexplained residual spatial relative risk. |
+| `outputs/s2_morans_i_diagnostic.csv` | `models/r_inla/spatial/s2_morans_i_diagnostic.R` | Moran's I diagnostic using standardized negative-binomial residuals. |
+| `outputs/s2_standardized_residuals_by_municipio.csv` | `models/r_inla/spatial/s2_morans_i_diagnostic.R` | Municipality-level Pearson and deviance residual summaries used for Moran's I. |
+| `outputs/s6_rainfall_region_effects.csv` | `models/r_inla/spatial/map_s6_rainfall_region_effect.R` | Region-specific rainfall effects and relative risks. |
+| `outputs/s6_rainfall_region_effect_map.png` | `models/r_inla/spatial/map_s6_rainfall_region_effect.R` | Map of rainfall relative risk by IBGE mesoregion. |
+| `outputs/s7_temperature_region_effects.csv` | `models/r_inla/spatial/map_s7_temperature_region_effect.R` | Region-specific temperature effects and relative risks. |
+| `outputs/s7_temperature_region_effect_map.png` | `models/r_inla/spatial/map_s7_temperature_region_effect.R` | Map of temperature relative risk by IBGE mesoregion. |
+| `outputs/s8_rainfall_municipality_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R` | Municipality-specific rainfall random-slope summaries. |
+| `outputs/s8_rainfall_municipality_effect_map.png` | `models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R` | Exploratory municipality-level rainfall relative-risk map. |
+| `outputs/s9_temperature_municipality_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R` | Municipality-specific temperature random-slope summaries. |
+| `outputs/s9_temperature_municipality_effect_map.png` | `models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R` | Exploratory municipality-level temperature relative-risk map. |
+| `outputs/s2_spacetime_weather_residuals_by_municipio_week.csv` | `models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R` | Weekly S2 fitted means and standardized Pearson residuals. |
+| `outputs/s2_spacetime_rainfall_lag_animation_2023.gif` | `models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of lagged rainfall used by S2. |
+| `outputs/s2_spacetime_temperature_lag_animation_2023.gif` | `models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of lagged temperature used by S2. |
+| `outputs/s2_spacetime_residual_animation_2023.gif` | `models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R` | Animated 2023 map of full-data S2 standardized Pearson residuals. |
+| `outputs/s10_rainfall_time_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | Time-varying rainfall effect summaries. |
+| `outputs/s10_rainfall_time_effect_plot.png` | `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | Plot of the RW1 rainfall time effect. |
+| `outputs/s10_rainfall_time_model_criteria.csv` | `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | DIC and WAIC for S10. |
+| `outputs/s10_rainfall_time_train_test_metrics.csv` | `models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R` | Train/test metrics for S10. |
+| `outputs/s11_rainfall_spacetime_municipality_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Municipality-level rainfall random-slope summaries from S11. |
+| `outputs/s11_rainfall_spacetime_time_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Time-varying rainfall random-slope summaries from S11. |
+| `outputs/s11_rainfall_spacetime_combined_effects.csv` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Additive municipality-by-time rainfall-effect summaries. |
+| `outputs/s11_rainfall_spacetime_municipality_effect_map.png` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Map of S11 municipality rainfall effects. |
+| `outputs/s11_rainfall_spacetime_time_effect_plot.png` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Plot of the S11 rainfall time effect. |
+| `outputs/s11_rainfall_spacetime_model_criteria.csv` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | DIC and WAIC for S11. |
+| `outputs/s11_rainfall_spacetime_train_test_metrics.csv` | `models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R` | Train/test metrics for S11. |
 | `outputs/all_model_criteria.csv` | `run_all_models_collect_results.R` | Combined DIC, WAIC, LPML, and related criteria from all R-INLA models. |
 | `outputs/all_model_train_test_metrics.csv` | `run_all_models_collect_results.R` | Common-sample held-out MAE, RMSE, WAPE, and R2 for all R-INLA models, with sample metadata. |
 | `outputs/all_model_results_table.csv` | `run_all_models_collect_results.R` | Compact model-comparison table combining WAIC/DIC with held-out test metrics and ranks. |
@@ -699,72 +691,72 @@ python base_model/base_model_lag_cases_weather.py
 Run the main spatial model:
 
 ```bash
-Rscript spatial_R/spatial_inla_model_s2.R
+Rscript models/r_inla/spatial/spatial_inla_model_s2.R
 ```
 
 Run the rainfall-by-region model:
 
 ```bash
-Rscript spatial_R/spatial_inla_model_s6_rainfall_region.R
+Rscript models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R
 ```
 
 Create the rainfall region map:
 
 ```bash
-Rscript spatial_R/map_s6_rainfall_region_effect.R
+Rscript models/r_inla/spatial/map_s6_rainfall_region_effect.R
 ```
 
 Run the temperature-by-region sensitivity model:
 
 ```bash
-Rscript spatial_R/spatial_inla_model_s7_temperature_region.R
+Rscript models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R
 ```
 
 Create the temperature region map:
 
 ```bash
-Rscript spatial_R/map_s7_temperature_region_effect.R
+Rscript models/r_inla/spatial/map_s7_temperature_region_effect.R
 ```
 
 Run the S2 residual spatial diagnostic:
 
 ```bash
-Rscript spatial_R/s2_morans_i_diagnostic.R
+Rscript models/r_inla/spatial/s2_morans_i_diagnostic.R
 ```
 
 Create the weekly rainfall, temperature, and unexplained-residual GIFs:
 
 ```bash
-Rscript spatial_R/map_s2_spacetime_weather_residual_animations.R
+Rscript models/r_inla/spatial/map_s2_spacetime_weather_residual_animations.R
 ```
 
 Run the exploratory municipality-level climate-effect maps:
 
 ```bash
-Rscript spatial_R/spatial_inla_model_s8_rainfall_municipality.R
-Rscript spatial_R/spatial_inla_model_s9_temperature_municipality.R
+Rscript models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R
+Rscript models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R
 ```
 
 Run the time-varying and spatiotemporal rainfall-effect models:
 
 ```bash
-Rscript spatial_R/spatial_inla_model_s10_rainfall_time.R
-Rscript spatial_R/spatial_inla_model_s11_rainfall_spacetime.R
+Rscript models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R
+Rscript models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R
 ```
 
 Run the fast R-INLA non-spatial baseline ladder:
 
 ```bash
-Rscript base_model_r_m0.R
-Rscript base_model_r_m1_covariates.R
-Rscript base_model_r_m4_lag_cases.R
-Rscript base_model_r_m5_lag_weather_cases.R
+Rscript models/r_inla/baseline/base_model_r_m0.R
+Rscript models/r_inla/baseline/base_model_r_m1_covariates.R
+Rscript models/r_inla/baseline/base_model_r_m4_lag_cases.R
+Rscript models/r_inla/baseline/base_model_r_m5_lag_weather_cases.R
 ```
 
 Create the final-model covariate correlation matrix:
 
 ```bash
-python correlation_matrix.py
+python scripts/analysis/correlation_matrix.py
 ```
 
 Run lightweight syntax checks:
@@ -776,8 +768,8 @@ make check
 Convenience Make targets are available for the most common scripts:
 
 ```bash
-make m0
-make m5
+make m0  # R-INLA manuscript M0
+make m5  # R-INLA manuscript M5
 make s1
 make s2
 make s6
@@ -788,7 +780,7 @@ make maps
 
 ## Configuration
 
-Common settings are near the top of the scripts.
+The manuscript weather and case lags are shared through `config/manuscript_analysis.csv`. Other model settings are near the top of the scripts.
 
 | Setting | Meaning |
 | --- | --- |
@@ -847,3 +839,55 @@ Suggested tables and figures:
 - Several scripts default to `SAVE_OUTPUTS = FALSE`, so not every run leaves a CSV behind.
 - Before journal submission or public archival, confirm the redistribution status of all files under `data/`; `DATA_AVAILABILITY.md` currently flags `data/RJ.json` as still needing confirmed provenance.
 - Use `references.bib` for source citations and add a repository-level software citation or DOI if the code is archived on Zenodo, OSF, or another preservation service.
+
+### Climate lag selection and manuscript outputs
+
+`make lag-sensitivity` now restricts candidate selection to validation years
+2020–2022 and all candidate fitting data to 2017–2022. It rejects overrides
+that include 2023 and refuses to rank incomplete candidate/fold grids.
+The policy is annual refitting with weekly conditioning on observed lagged
+cases, not a fixed-origin forecast of the entire validation year.
+New sensitivity outputs go to `outputs/lag_selection_pre2023/`; historical
+outputs that included 2023 are preserved and must not justify an independent
+2023 evaluation.
+
+The fresh 17-candidate sensitivity run selected **8 weeks** by pooled WAPE
+(0.753961); this candidate also had the lowest pooled RMSE (7.419798).
+The four-week case lag remains fixed. All manuscript R-INLA models read the
+shared lag settings from `config/manuscript_analysis.csv`.
+`historical_fold_reanalysis.csv` is retained only as a preliminary diagnostic;
+the authoritative fresh results are `s2_climate_lag_sensitivity.csv` and its
+fold file in `outputs/lag_selection_pre2023/`.
+
+After a complete model run, `make manuscript-report` verifies lag selection,
+independently recalculates all model metrics from saved predictions, and writes:
+
+- `outputs/common_evaluation_report.md`: verified metrics and fit-comparison groups.
+- `outputs/manuscript_changes.md`: the affected manuscript claims and replacement wording.
+- `outputs/manuscript_replacement_tables.tex`: replacement table fragments using the supplied manuscript labels.
+- `outputs/completed_results_audit.json`: independent numerical audit results.
+
+The manuscript figure scripts reject changed model inputs, modified recorded
+outputs, and a lag configuration that disagrees with completed selection.
+Original generated outputs are preserved locally in
+`outputs/archives/before_pre2023_correction_20261013.tar.gz`.
+R and Python version records are stored in `outputs/analysis_R_session.txt`
+and `outputs/analysis_python_versions.json`.
+Because 2023 results have already been inspected, describe this correction
+transparently; excluding 2023 now does not make it a never-inspected test set.
+
+### Calendar time and selective reruns
+
+S10 and S11 retain an explicit weekly latent grid across gaps in observed data.
+Their date indices measure elapsed calendar weeks, rather than row positions.
+
+For an explicitly selected subset of models, `REUSE_EVALUATION_RUN=<completed_run>`
+and `RERUN_MODELS=S10,S11` allow a new collector run to reuse verified, unchanged
+bundles. The collector checks changed fitting inputs and refuses to omit affected
+models; shared data/configuration changes require all models to be refit. S2
+changes also invalidate S8–S11, which source its helpers. Reuse is recorded in
+`reused_models.csv` and each reused manifest's `source_run_id`.
+
+`RECOLLECT_EVALUATION_RUN=<run>` can recover collection after all fits/reuses
+succeeded, only when fitting inputs remain unchanged. Original input fingerprints
+are retained as `input_fingerprints_at_fit.csv` if collection code changed.

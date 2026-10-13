@@ -1,0 +1,24 @@
+{
+  "run_id": "20261013T125407_72383",
+  "models_checked": 17,
+  "metrics_checked": 68,
+  "common_observations": 324,
+  "municipalities": 81,
+  "dates": [
+    "2023-01-02",
+    "2023-01-09",
+    "2023-01-16",
+    "2023-01-23"
+  ],
+  "interval_files_checked": [
+    "spatial_inla_s7_temperature_region_full_effects.csv",
+    "s11_rainfall_spacetime_combined_effects.csv",
+    "s10_rainfall_time_effects.csv",
+    "spatial_inla_s6_rainfall_region_full_effects.csv",
+    "s11_rainfall_spacetime_time_effects.csv",
+    "s8_rainfall_municipality_effects.csv",
+    "s11_rainfall_spacetime_municipality_effects.csv",
+    "s9_temperature_municipality_effects.csv"
+  ],
+  "result": "passed"
+}

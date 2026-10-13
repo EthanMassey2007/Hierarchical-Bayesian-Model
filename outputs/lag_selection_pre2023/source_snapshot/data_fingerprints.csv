@@ -1,0 +1,9 @@
+path,md5
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/RJ.json,2ca3cf4b4fb0da0519da37d808afde71
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/adjacency_matrix_correct.parquet,d066ba9624c2bd27ba3f7e5b50ecf525
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/aero_anac_2017_2023.parquet,b3c228a85775a486f7c3bb9c4ec7566e
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/complete_combined_datasets.csv,1940ecc1b1b08b78f82fa18cb64936bc
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/fluvi_road_ibge.parquet,e0aa8541a868fa2d76e29519b4ced56e
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/hub_pop_density.csv,e17404122305116456da9cd966573bc1
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/municipios.csv,143fad612ed5b5abd2b4a8c53ac1b5fa
+/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/data/rj_ibge_intermediate_regions.csv,4c5f02366a0407b677c7f953331b7b8d

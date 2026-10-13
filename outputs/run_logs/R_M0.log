@@ -71,16 +71,17 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=18263
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=3921
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
  *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 
 R_M0 full-data fixed effects:
-          term      mean        sd 0.025quant    0.5quant 0.975quant       mode
-        <char>     <num>     <num>      <num>       <num>      <num>      <num>
-1: (Intercept) -0.065561 0.3829984 -0.8260146 -0.06550819  0.6945983 -0.0655085
-            kld
-          <num>
-1: 1.624579e-10
+          term        mean        sd 0.025quant    0.5quant 0.975quant
+        <char>       <num>     <num>      <num>       <num>      <num>
+1: (Intercept) -0.06544188 0.3753839 -0.8107019 -0.06538535  0.6794851
+         mode          kld
+        <num>        <num>
+1: -0.0653882 4.292788e-08
 
 R_M0 full-data criteria:
     model description      dic     waic      lpml mean_log_cpo
@@ -143,69 +144,65 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=2396
- *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=14332
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=7468
  *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
 
 Train/test evaluation split:
 Train rows: 28704 
@@ -217,8 +214,8 @@ R_M0 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:   R_M0  train 3.989122 22.09675 0.8840555 0.5516109
-2:   R_M0   test 6.150441 16.00295 0.7173890 0.6988356
+1:   R_M0  train 3.989133 22.09683 0.8840581 0.5516075
+2:   R_M0   test 6.152416 16.02534 0.7176194 0.6979922
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
 1:                   training_fit          28704   2017-01-02 2022-12-26

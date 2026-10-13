@@ -212,7 +212,7 @@ plot_spatial_effect_map <- function(effects) {
     labs(
       title = "S2 Residual Spatial Relative Risk",
       subtitle = "exp(posterior mean BYM2 spatial effect); adjusted for lagged weather, IDHM, own-case lag, and neighboring-case lag",
-      caption = "Blue values below 1 indicate lower unexplained spatial dengue risk; white at RR = 1 indicates no change; red values above 1 indicate higher unexplained spatial risk."
+      caption = paste(strwrap("Blue values below 1 indicate lower unexplained spatial dengue risk; white at RR = 1 indicates no change; red values above 1 indicate higher unexplained spatial risk.", width = 110), collapse = "\n")
     ) +
     theme_minimal(base_size = 12) +
     theme(
@@ -247,4 +247,4 @@ main <- function() {
   print(head(effects[order(residual_spatial_rr)], 10))
 }
 
-main()
+if (Sys.getenv("INLA_MAP_RUN", "1") != "0") main()

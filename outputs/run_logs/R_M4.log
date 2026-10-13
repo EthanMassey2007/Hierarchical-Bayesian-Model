@@ -71,30 +71,29 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=26858
 
 R_M4 full-data fixed effects:
               term        mean         sd   0.025quant    0.5quant 0.975quant
             <char>       <num>      <num>        <num>       <num>      <num>
-1:     (Intercept) -0.18662976 0.19338827 -0.571049584 -0.18655223 0.19736150
-2:      rainfall_z  0.08026398 0.02314325  0.034841134  0.08027684 0.12561370
-3:      humidity_z  0.03553299 0.01381558  0.008433946  0.03553573 0.06261649
-4:   temperature_z  0.17070999 0.01894645  0.133528564  0.17072023 0.20783330
-5:          idhm_z  0.51826413 0.08524851  0.350992441  0.51816219 0.68611657
-6: log_cases_lag_z  0.96146275 0.01032933  0.941209706  0.96146203 0.98171986
+1:     (Intercept) -0.18661752 0.19317260 -0.570606411 -0.18653992 0.19694068
+2:      rainfall_z  0.08026069 0.02314387  0.034836655  0.08027354 0.12561164
+3:      humidity_z  0.03552970 0.01381542  0.008430995  0.03553242 0.06261292
+4:   temperature_z  0.17070146 0.01894634  0.133520398  0.17071164 0.20782470
+5:          idhm_z  0.51825533 0.08521086  0.351058068  0.51815344 0.68603332
+6: log_cases_lag_z  0.96146753 0.01032916  0.941214778  0.96146683 0.98172429
           mode          kld
          <num>        <num>
-1: -0.18655256 8.981274e-09
-2:  0.08027691 8.393778e-11
-3:  0.03553575 5.765809e-11
-4:  0.17072032 1.248928e-10
-5:  0.51816249 1.095708e-08
-6:  0.96146203 4.611174e-11
+1: -0.18654049 1.154655e-08
+2:  0.08027361 8.385540e-11
+3:  0.03553244 5.757862e-11
+4:  0.17071173 1.241940e-10
+5:  0.51815382 1.097122e-08
+6:  0.96146682 4.562027e-11
 
 R_M4 full-data criteria:
     model                                    description      dic     waic
    <char>                                         <char>    <num>    <num>
-1:   R_M4 base + same-week covariates + log lagged cases 95277.21 95469.46
+1:   R_M4 base + same-week covariates + log lagged cases 95277.21 95469.54
         lpml mean_log_cpo
        <num>        <num>
 1: -47694.49    -1.531467
@@ -155,7 +154,9 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=20567
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=4540
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -213,11 +214,6 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=4726
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 
 Train/test evaluation split:
 Train rows: 26464 
@@ -230,8 +226,8 @@ R_M4 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:   R_M4  train 3.189794 22.75810 0.6830442 0.5568639
-2:   R_M4   test 4.558969 12.42845 0.4894320 0.8382750
+1:   R_M4  train 3.191118 22.77057 0.6833279 0.5563779
+2:   R_M4   test 4.561373 12.43681 0.4896901 0.8380572
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
 1:                   training_fit          26464   2017-01-30 2022-12-26

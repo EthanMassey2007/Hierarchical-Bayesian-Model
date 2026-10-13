@@ -94,7 +94,10 @@ add_spacetime_slope_indices <- function(df) {
 
   time_lookup <- unique(df[, .(date, year, week)])
   setorder(time_lookup, date)
-  time_lookup[, rainfall_time_idx := .I]
+  # Preserve real weekly spacing, including weeks missing from the analytic data.
+  elapsed_days <- as.integer(time_lookup$date - min(time_lookup$date))
+  if (any(elapsed_days %% 7L != 0L)) stop("Time-effect dates must lie on a weekly calendar.")
+  time_lookup[, rainfall_time_idx := elapsed_days %/% 7L + 1L]
 
   df <- merge(df, time_lookup, by = c("date", "year", "week"), all.x = TRUE)
   setorder(df, municipio, date)
@@ -108,7 +111,7 @@ build_s11_formula <- function(graph_file) {
     "cases ~ 1 +",
     paste(z_covariates, collapse = " + "),
     "+ f(rainfall_municipality_slope_idx, rainfall_lag_z, model = 'iid')",
-    "+ f(rainfall_time_idx, rainfall_lag_z, model = 'rw1', scale.model = TRUE, constr = TRUE)",
+    "+ f(rainfall_time_idx, rainfall_lag_z, model = 'rw1', values = seq_len(max(rainfall_time_idx)), scale.model = TRUE, constr = TRUE)",
     "+ f(week_idx, model = 'iid')",
     "+ f(year_idx, model = 'iid')",
     "+ f(spatial_idx, model = 'bym2', graph = graph_file, scale.model = TRUE)",
@@ -180,7 +183,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
   }
 
   rainfall[, `:=`(
-    relative_risk_mean = exp(mean),
+    relative_risk_at_mean_log_effect = exp(mean),
     relative_risk_q025 = exp(`0.025quant`),
     relative_risk_q975 = exp(`0.975quant`),
     interpretation = fifelse(
@@ -194,120 +197,20 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
 }
 
 summarize_municipality_rainfall_effects <- function(fit, municipality_lookup) {
-  rainfall <- extract_rainfall_fixed(fit)
-
-  random <- as.data.table(fit$summary.random$rainfall_municipality_slope_idx)
-  random[, rainfall_municipality_slope_idx := as.integer(ID)]
-  effects <- merge(municipality_lookup, random, by = "rainfall_municipality_slope_idx", all.x = TRUE)
-
-  effects[, rainfall_effect_mean := rainfall$mean + mean]
-  effects[, rainfall_effect_sd := sqrt(rainfall$sd^2 + sd^2)]
-  effects[, rainfall_effect_q025 := rainfall_effect_mean - 1.96 * rainfall_effect_sd]
-  effects[, rainfall_effect_q975 := rainfall_effect_mean + 1.96 * rainfall_effect_sd]
-  effects[, rainfall_relative_risk := exp(rainfall_effect_mean)]
-  effects[, rainfall_relative_risk_q025 := exp(rainfall_effect_q025)]
-  effects[, rainfall_relative_risk_q975 := exp(rainfall_effect_q975)]
-
-  effects <- effects[, .(
-    municipio,
-    ibge_code,
-    rainfall_municipality_slope_idx,
-    rainfall_effect_mean,
-    rainfall_effect_sd,
-    rainfall_effect_q025,
-    rainfall_effect_q975,
-    rainfall_relative_risk,
-    rainfall_relative_risk_q025,
-    rainfall_relative_risk_q975
-  )]
-  setorder(effects, municipio)
-  effects
+  summarize_joint_slopes(fit, municipality_lookup, "rainfall", "rainfall_municipality_slope_idx")
 }
 
 summarize_time_rainfall_effects <- function(fit, time_lookup) {
-  rainfall <- extract_rainfall_fixed(fit)
-
-  random <- as.data.table(fit$summary.random$rainfall_time_idx)
-  random[, rainfall_time_idx := as.integer(ID)]
-  effects <- merge(time_lookup, random, by = "rainfall_time_idx", all.x = TRUE)
-
-  effects[, rainfall_effect_mean := rainfall$mean + mean]
-  effects[, rainfall_effect_sd := sqrt(rainfall$sd^2 + sd^2)]
-  effects[, rainfall_effect_q025 := rainfall_effect_mean - 1.96 * rainfall_effect_sd]
-  effects[, rainfall_effect_q975 := rainfall_effect_mean + 1.96 * rainfall_effect_sd]
-  effects[, rainfall_relative_risk := exp(rainfall_effect_mean)]
-  effects[, rainfall_relative_risk_q025 := exp(rainfall_effect_q025)]
-  effects[, rainfall_relative_risk_q975 := exp(rainfall_effect_q975)]
-
-  effects <- effects[, .(
-    date,
-    year,
-    week,
-    rainfall_time_idx,
-    rainfall_effect_mean,
-    rainfall_effect_sd,
-    rainfall_effect_q025,
-    rainfall_effect_q975,
-    rainfall_relative_risk,
-    rainfall_relative_risk_q025,
-    rainfall_relative_risk_q975
-  )]
-  setorder(effects, date)
-  effects
+  summarize_joint_slopes(fit, time_lookup, "rainfall", "rainfall_time_idx")
 }
 
 summarize_combined_spacetime_effects <- function(fit, municipality_lookup, time_lookup) {
-  rainfall <- extract_rainfall_fixed(fit)
-
-  municipality_random <- as.data.table(fit$summary.random$rainfall_municipality_slope_idx)
-  municipality_random[, rainfall_municipality_slope_idx := as.integer(ID)]
-  municipality_random <- merge(
-    municipality_lookup,
-    municipality_random[, .(rainfall_municipality_slope_idx, municipality_mean = mean, municipality_sd = sd)],
-    by = "rainfall_municipality_slope_idx",
-    all.x = TRUE
-  )
-
-  time_random <- as.data.table(fit$summary.random$rainfall_time_idx)
-  time_random[, rainfall_time_idx := as.integer(ID)]
-  time_random <- merge(
-    time_lookup,
-    time_random[, .(rainfall_time_idx, time_mean = mean, time_sd = sd)],
-    by = "rainfall_time_idx",
-    all.x = TRUE
-  )
-
-  combined <- CJ(
-    rainfall_municipality_slope_idx = municipality_random$rainfall_municipality_slope_idx,
-    rainfall_time_idx = time_random$rainfall_time_idx
-  )
-  combined <- merge(combined, municipality_random, by = "rainfall_municipality_slope_idx", all.x = TRUE)
-  combined <- merge(combined, time_random, by = "rainfall_time_idx", all.x = TRUE)
-
-  combined[, rainfall_effect_mean := rainfall$mean + municipality_mean + time_mean]
-  combined[, rainfall_effect_sd := sqrt(rainfall$sd^2 + municipality_sd^2 + time_sd^2)]
-  combined[, rainfall_effect_q025 := rainfall_effect_mean - 1.96 * rainfall_effect_sd]
-  combined[, rainfall_effect_q975 := rainfall_effect_mean + 1.96 * rainfall_effect_sd]
-  combined[, rainfall_relative_risk := exp(rainfall_effect_mean)]
-  combined[, rainfall_relative_risk_q025 := exp(rainfall_effect_q025)]
-  combined[, rainfall_relative_risk_q975 := exp(rainfall_effect_q975)]
-
-  combined <- combined[, .(
-    municipio,
-    ibge_code,
-    date,
-    year,
-    week,
-    rainfall_effect_mean,
-    rainfall_effect_sd,
-    rainfall_effect_q025,
-    rainfall_effect_q975,
-    rainfall_relative_risk,
-    rainfall_relative_risk_q025,
-    rainfall_relative_risk_q975
-  )]
-  setorder(combined, municipio, date)
-  combined
+  lookup <- CJ(rainfall_municipality_slope_idx = municipality_lookup$rainfall_municipality_slope_idx,
+               rainfall_time_idx = time_lookup$rainfall_time_idx)
+  lookup <- merge(lookup, municipality_lookup, by = "rainfall_municipality_slope_idx")
+  lookup <- merge(lookup, time_lookup, by = "rainfall_time_idx")
+  summarize_joint_slopes(fit, lookup, "rainfall",
+                         c("rainfall_municipality_slope_idx", "rainfall_time_idx"))
 }
 
 plot_rainfall_municipality_map <- function(effects) {
@@ -421,6 +324,7 @@ prepare_s11_dataframe <- function(df) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
   prepared <- prepare_s11_dataframe(df)
   df <- prepared$df
@@ -449,6 +353,8 @@ main <- function() {
   print(criteria)
   fwrite(criteria, CRITERIA_CSV)
 
+  full_fit$.effect_draws <- draw_effect_components(full_fit,
+    c("rainfall_lag_z", "rainfall_municipality_slope_idx", "rainfall_time_idx"))
   municipality_effects <- summarize_municipality_rainfall_effects(full_fit, municipality_lookup)
   time_effects <- summarize_time_rainfall_effects(full_fit, time_lookup)
   combined_effects <- summarize_combined_spacetime_effects(full_fit, municipality_lookup, time_lookup)

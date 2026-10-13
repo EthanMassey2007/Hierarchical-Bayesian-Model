@@ -1,0 +1,2 @@
+weather_lag_weeks,case_lag_weeks,validation_years,selection_metric,cv_wape,cv_rmse,status,summary_md5,folds_md5
+8,4,"2020,2021,2022",cv_wape,0.753961048006415,7.41979785846003,complete,b981a271a046cd874c5c9cae6ee9239d,dca1482ec4901800aa1e2898e190757f

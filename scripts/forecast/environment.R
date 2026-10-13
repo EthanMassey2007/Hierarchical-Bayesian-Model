@@ -1,0 +1,10 @@
+# Record the installed environment without changing or installing dependencies.
+root <- normalizePath(Sys.getenv('HBM_PROJECT_DIR', getwd()))
+run <- readLines(file.path(root,'outputs/forecast_2023/CURRENT'),warn=FALSE)
+stopifnot(length(run)==1L,grepl('^[0-9T_]+$',run))
+folder <- file.path(root,'outputs/forecast_2023',run)
+stopifnot(readLines(file.path(folder,'STATUS'))=='complete')
+packages <- c('INLA','data.table','arrow','Matrix','stringi','sf','ggplot2')
+versions <- data.frame(package=packages,version=vapply(packages,function(p) as.character(packageVersion(p)),character(1)))
+write.csv(versions,file.path(folder,'R_package_versions.csv'),row.names=FALSE)
+writeLines(c(R.version.string,paste('Platform:',R.version$platform)),file.path(folder,'R_platform.txt'))

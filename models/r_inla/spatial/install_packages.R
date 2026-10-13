@@ -5,7 +5,8 @@ cran_packages <- c(
   "data.table",
   "ggplot2",
   "Matrix",
-  "sf"
+  "sf",
+  "stringi"
 )
 
 missing_cran <- cran_packages[!vapply(cran_packages, requireNamespace, logical(1), quietly = TRUE)]

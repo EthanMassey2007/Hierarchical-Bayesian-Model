@@ -12,3 +12,6 @@ outputs/.plot-cache/
 outputs/**/.plot-cache/
 outputs/misc/cache/
 outputs/**/*.tiff
+
+# Local recoverable snapshots of superseded generated outputs.
+outputs/archives/

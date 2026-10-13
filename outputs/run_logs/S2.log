@@ -14,12 +14,12 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 M5/S2 dataframe built
 Original rows: 76544 
-Model rows: 30302 
-Dropped missing S2 covariates: 3186 
+Model rows: 30761 
+Dropped missing S2 covariates: 2727 
 Municipios: 92 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
-Rows with at least one neighbor lag value: 28635 
-INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp2i6hkN/rj_municipality_inla.graph 
+Rows with at least one neighbor lag value: 29069 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmplxr1yN/rj_municipality_inla.graph 
 Connected graph nodes: 87 
 Connected graph edges: 511 
 Isolated municipalities: 5 
@@ -890,31 +890,32 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=6583
- *** WARNING *** GMRFLib_2order_approx: reset counter for 8 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=402
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 7 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 7 NAN/INF values in logl
 
 S2 full-data fixed effects:
-                                mean         sd  0.025quant    0.5quant
-(Intercept)              -0.24358543 0.15149166 -0.54249862 -0.24396472
-rainfall_lag_z            0.13002251 0.02422592  0.08232202  0.13009265
-humidity_lag_z           -0.04808109 0.01422264 -0.07597409 -0.04807987
-temperature_lag_z         0.01001682 0.02030505 -0.02982372  0.01002509
-idhm_z                    0.52617235 0.08764421  0.35302315  0.52648807
-log_cases_lag_z           0.92013627 0.01053890  0.89947217  0.92013558
-neighbor_log_cases_lag_z  0.29173295 0.02052515  0.25149770  0.29172848
+                                mean         sd   0.025quant    0.5quant
+(Intercept)              -0.25787490 0.14911344 -0.552656658 -0.25828917
+rainfall_lag_z            0.22222922 0.02443630  0.173886919  0.22241542
+humidity_lag_z           -0.04780522 0.01436532 -0.075998684 -0.04779656
+temperature_lag_z         0.03768319 0.02043717 -0.002504555  0.03772510
+idhm_z                    0.53082560 0.08559356  0.361348676  0.53123407
+log_cases_lag_z           0.93176740 0.01048541  0.911207284  0.93176704
+neighbor_log_cases_lag_z  0.27600318 0.02013470  0.236550615  0.27599264
                           0.975quant        mode          kld
-(Intercept)               0.05694748 -0.24405822 9.582430e-07
-rainfall_lag_z            0.17732813  0.13009408 2.168652e-09
-humidity_lag_z           -0.02019503 -0.04807986 4.810936e-11
-temperature_lag_z         0.04981033  0.01002514 8.310941e-11
-idhm_z                    0.69760144  0.52650345 1.311060e-08
-log_cases_lag_z           0.94080430  0.92013557 4.493665e-11
-neighbor_log_cases_lag_z  0.33199353  0.29172842 6.612713e-11
+(Intercept)               0.03897808 -0.25835259 3.686224e-07
+rainfall_lag_z            0.26954164  0.22242601 1.905000e-08
+humidity_lag_z           -0.01966091 -0.04779647 1.496357e-10
+temperature_lag_z         0.07763467  0.03772595 1.233029e-09
+idhm_z                    0.69804625  0.53124822 1.980032e-08
+log_cases_lag_z           0.95232953  0.93176704 4.536993e-11
+neighbor_log_cases_lag_z  0.31551550  0.27599250 1.199998e-10
 
 S2 full-data model criteria:
     model      dic     waic
    <char>    <num>    <num>
-1:     S2 91142.08 91303.99
+1:     S2 93026.61 93191.32
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s2_model_criteria.csv 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -1783,8 +1784,6 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9665
- *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -2652,13 +2651,13 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=7805
- *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=1612
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 25644 
-Test rows: 365 
-Dropped test rows with own/neighbor lagged cases inside test period: 4293 
+Train rows: 26100 
+Test rows: 364 
+Dropped test rows with own/neighbor lagged cases inside test period: 4297 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test own-case and neighbor-case lags must come from before test start.
 
@@ -2666,31 +2665,31 @@ S2 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:     S2  train 3.026300 19.17404 0.6678638 0.6900230
-2:     S2   test 3.979507 10.40753 0.4606788 0.8735826
+1:     S2  train 3.090646 19.78672 0.6701658 0.6670714
+2:     S2   test 4.132236 11.25928 0.4771999 0.8524215
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          25644   2017-03-27 2022-12-26
-2: model_eligible_not_cross_model            365   2023-01-02 2023-01-23
+1:                   training_fit          26100   2017-02-27 2022-12-26
+2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
                    sample_signature
                              <char>
-1: 5c97f3bd668c3a5290a95f97af5a1888
-2: 9fe0b6127a3135ce3e25d8318581900f
+1: b4fa1b87e8b78ccb472eab22a9fc5d0e
+2: ff4218f100ee16c444fb76d928e075f7
 
 S2 train-fit fixed effects:
                                 mean         sd   0.025quant    0.5quant
-(Intercept)              -0.59893100 0.14591411 -0.886191768 -0.59940823
-rainfall_lag_z            0.11006803 0.02809126  0.054492605  0.11024439
-humidity_lag_z           -0.02660495 0.01732822 -0.060594989 -0.02660127
-temperature_lag_z         0.05341101 0.02413231  0.006032136  0.05343066
-idhm_z                    0.57772017 0.09936459  0.382695332  0.57759175
-log_cases_lag_z           0.84946583 0.01159959  0.826722532  0.84946482
-neighbor_log_cases_lag_z  0.25905401 0.02163740  0.216651917  0.25904426
-                           0.975quant        mode          kld
-(Intercept)              -0.309099553 -0.59949464 3.726852e-08
-rainfall_lag_z            0.164662894  0.11025105 9.497933e-09
-humidity_lag_z            0.007364136 -0.02660126 5.367425e-11
-temperature_lag_z         0.100678038  0.05343075 2.001562e-10
-idhm_z                    0.773492480  0.57759524 1.581228e-08
-log_cases_lag_z           0.872214915  0.84946483 4.079779e-11
-neighbor_log_cases_lag_z  0.301511674  0.25904423 8.989728e-11
+(Intercept)              -0.61808302 0.13304904 -0.879036487 -0.61912279
+rainfall_lag_z            0.24700709 0.02634493  0.194394473  0.24734484
+humidity_lag_z           -0.07356400 0.01761449 -0.108155526 -0.07354635
+temperature_lag_z         0.04942534 0.02384078  0.002454597  0.04950215
+idhm_z                    0.58835115 0.09165589  0.408289831  0.58825177
+log_cases_lag_z           0.86221409 0.01150746  0.839652750  0.86221265
+neighbor_log_cases_lag_z  0.25459573 0.02117316  0.213100319  0.25458720
+                          0.975quant        mode          kld
+(Intercept)              -0.35075282 -0.61905954 1.916751e-06
+rainfall_lag_z            0.29772219  0.24735259 4.037747e-08
+humidity_lag_z           -0.03907293 -0.07354625 2.937458e-10
+temperature_lag_z         0.09595951  0.04950270 2.667902e-09
+idhm_z                    0.76898706  0.58825520 2.123841e-08
+log_cases_lag_z           0.88478360  0.86221264 4.587137e-11
+neighbor_log_cases_lag_z  0.29613957  0.25458712 7.828611e-11

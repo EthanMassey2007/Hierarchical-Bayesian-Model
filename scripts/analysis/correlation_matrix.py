@@ -30,8 +30,8 @@ import pandas as pd
 
 DEFAULT_START_YEAR = 2017
 DEFAULT_END_YEAR = 2023
-DEFAULT_WEATHER_LAG_WEEKS = 12
-DEFAULT_CASE_LAG_WEEKS = 4
+DEFAULT_WEATHER_LAG_WEEKS = None
+DEFAULT_CASE_LAG_WEEKS = None
 
 CORRELATION_VARIABLES = [
     "rainfall_lag",
@@ -132,6 +132,12 @@ def add_basic_lags(df: pd.DataFrame, weather_lag_weeks: int, case_lag_weeks: int
 def build_correlation_dataframe(args: argparse.Namespace) -> pd.DataFrame:
     project_dir = find_project_dir(args.project_dir)
     data_dir = project_dir / "data"
+    config = pd.read_csv(project_dir / "config/manuscript_analysis.csv").iloc[0]
+    if args.weather_lag_weeks is None:
+        args.weather_lag_weeks = int(config["weather_lag_weeks"])
+    if args.case_lag_weeks is None:
+        args.case_lag_weeks = int(config["case_lag_weeks"])
+
 
     df = load_combined_data(data_dir, args.start_year, args.end_year)
     df = add_basic_lags(df, args.weather_lag_weeks, args.case_lag_weeks)
@@ -139,6 +145,10 @@ def build_correlation_dataframe(args: argparse.Namespace) -> pd.DataFrame:
 
 
 def save_heatmap(corr: pd.DataFrame, output_path: Path, title: str) -> None:
+    cache = output_path.parent / ".plot-cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    os.environ.setdefault("MPLCONFIGDIR", str(cache / "matplotlib"))
+    os.environ.setdefault("XDG_CACHE_HOME", str(cache))
     import matplotlib
 
     matplotlib.use("Agg")

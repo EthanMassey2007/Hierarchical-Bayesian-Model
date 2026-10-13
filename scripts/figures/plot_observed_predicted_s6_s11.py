@@ -402,6 +402,9 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     project_dir = find_project_dir(args.project_dir)
+    import runpy
+    verifier = runpy.run_path(str(project_dir / "scripts/analysis/verify_evaluation.py"))
+    verifier["verify_evaluation"](project_dir, ['spatial_inla_s6_rainfall_region_full_predictions.csv', 's11_rainfall_spacetime_full_predictions.csv'])
     output_dir = (
         Path(args.output_dir).expanduser().resolve()
         if args.output_dir

@@ -77,7 +77,10 @@ GRAPH_FILE <- file.path(tempdir(), "rj_municipality_inla_s10.graph")
 add_time_slope_index <- function(df) {
   slope_lookup <- unique(df[, .(date, year, week)])
   setorder(slope_lookup, date)
-  slope_lookup[, rainfall_time_idx := .I]
+  # Preserve real weekly spacing, including weeks missing from the analytic data.
+  elapsed_days <- as.integer(slope_lookup$date - min(slope_lookup$date))
+  if (any(elapsed_days %% 7L != 0L)) stop("Time-effect dates must lie on a weekly calendar.")
+  slope_lookup[, rainfall_time_idx := elapsed_days %/% 7L + 1L]
 
   df <- merge(df, slope_lookup, by = c("date", "year", "week"), all.x = TRUE)
   setorder(df, municipio, date)
@@ -90,7 +93,7 @@ build_s10_formula <- function(graph_file) {
   formula <- as.formula(paste(
     "cases ~ 1 +",
     paste(z_covariates, collapse = " + "),
-    "+ f(rainfall_time_idx, rainfall_lag_z, model = 'rw1', scale.model = TRUE, constr = TRUE)",
+    "+ f(rainfall_time_idx, rainfall_lag_z, model = 'rw1', values = seq_len(max(rainfall_time_idx)), scale.model = TRUE, constr = TRUE)",
     "+ f(week_idx, model = 'iid')",
     "+ f(year_idx, model = 'iid')",
     "+ f(spatial_idx, model = 'bym2', graph = graph_file, scale.model = TRUE)",
@@ -153,7 +156,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
   }
 
   rainfall[, `:=`(
-    relative_risk_mean = exp(mean),
+    relative_risk_at_mean_log_effect = exp(mean),
     relative_risk_q025 = exp(`0.025quant`),
     relative_risk_q975 = exp(`0.975quant`),
     interpretation = fifelse(
@@ -167,39 +170,7 @@ save_fixed_effect_outputs <- function(fit, model_id, fixed_csv, rainfall_csv) {
 }
 
 summarize_time_rainfall_effects <- function(fit, slope_lookup) {
-  fixed <- as.data.table(fit$summary.fixed, keep.rownames = "term")
-  rainfall <- fixed[term == "rainfall_lag_z"]
-  if (nrow(rainfall) != 1) {
-    stop("Could not find rainfall_lag_z in fixed effects.")
-  }
-
-  random <- as.data.table(fit$summary.random$rainfall_time_idx)
-  random[, rainfall_time_idx := as.integer(ID)]
-  effects <- merge(slope_lookup, random, by = "rainfall_time_idx", all.x = TRUE)
-
-  effects[, rainfall_effect_mean := rainfall$mean + mean]
-  effects[, rainfall_effect_sd := sqrt(rainfall$sd^2 + sd^2)]
-  effects[, rainfall_effect_q025 := rainfall_effect_mean - 1.96 * rainfall_effect_sd]
-  effects[, rainfall_effect_q975 := rainfall_effect_mean + 1.96 * rainfall_effect_sd]
-  effects[, rainfall_relative_risk := exp(rainfall_effect_mean)]
-  effects[, rainfall_relative_risk_q025 := exp(rainfall_effect_q025)]
-  effects[, rainfall_relative_risk_q975 := exp(rainfall_effect_q975)]
-
-  effects <- effects[, .(
-    date,
-    year,
-    week,
-    rainfall_time_idx,
-    rainfall_effect_mean,
-    rainfall_effect_sd,
-    rainfall_effect_q025,
-    rainfall_effect_q975,
-    rainfall_relative_risk,
-    rainfall_relative_risk_q025,
-    rainfall_relative_risk_q975
-  )]
-  setorder(effects, date)
-  effects
+  summarize_joint_slopes(fit, slope_lookup, "rainfall", "rainfall_time_idx")
 }
 
 plot_rainfall_time_effect <- function(effects) {
@@ -269,6 +240,7 @@ prepare_s10_dataframe <- function(df) {
 # =========================================================
 main <- function() {
   source(file.path(BASE_DIR, "scripts", "analysis", "common_evaluation.R"))
+  source(file.path(BASE_DIR, "scripts", "analysis", "posterior_effects.R"))
   df <- build_model_dataframe()
   prepared <- prepare_s10_dataframe(df)
   df <- prepared$df

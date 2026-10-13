@@ -33,7 +33,7 @@ TEST_START_YEAR <- 2023
 TEST_END_YEAR <- 2023
 
 CASE_LAG_WEEKS <- 4
-WEATHER_LAG_WEEKS <- 12
+# Weather lag is loaded from config/manuscript_analysis.csv below.
 
 RUN_TRAIN_TEST_EVALUATION <- TRUE
 SAVE_OUTPUTS <- TRUE
@@ -81,6 +81,7 @@ if (nzchar(PROJECT_DIR_OVERRIDE)) {
   BASE_DIR <- matches[1]
 }
 DATA_DIR <- file.path(BASE_DIR, "data")
+source(file.path(BASE_DIR, "scripts", "analysis", "model_config.R"))
 OUTPUT_DIR <- file.path(BASE_DIR, "outputs")
 
 COMBINED_FILE <- file.path(DATA_DIR, "complete_combined_datasets.csv")

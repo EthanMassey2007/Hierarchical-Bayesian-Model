@@ -4,7 +4,7 @@ Create the main rainfall-effect heterogeneity figure from the final S11 model.
 
 The figure contains:
   (a) time-averaged municipality-level rainfall relative risk (RR)
-  (b) temporal rainfall RR with an approximate 95% credible interval
+  (b) rainfall RR at zero municipal deviation, with joint-posterior 95% credible interval
   (c) municipality-by-time rainfall RR heatmap ordered by IBGE intermediate region
   (d) four representative periods showing how spatial rainfall sensitivity changes
 
@@ -33,7 +33,7 @@ import pandas as pd
 
 
 DEFAULT_OUTPUT_NAME = "s11_rainfall_effect_heterogeneity"
-SPACED_OUTPUT_NAME = "s11_rainfall_effect_heterogeneity_2024_spaced"
+SPACED_OUTPUT_NAME = "s11_rainfall_effect_heterogeneity_spaced"
 REGION_FIELD = "regiao_intermediaria_nome"
 
 
@@ -199,8 +199,6 @@ def prepare_effect_tables(
         combined.groupby(["ibge_code", "municipio", REGION_FIELD], as_index=False)
         .agg(
             rainfall_relative_risk=("rainfall_relative_risk", "mean"),
-            rainfall_relative_risk_q025=("rainfall_relative_risk_q025", "mean"),
-            rainfall_relative_risk_q975=("rainfall_relative_risk_q975", "mean"),
         )
         .sort_values("rainfall_relative_risk", ascending=False)
     )
@@ -375,21 +373,26 @@ def plot_figure(
             strict=True,
         )
     )
-    map_collection = add_map(ax_map, geojson, map_values, norm, cmap, "(a) Time-averaged rainfall RR")
+    map_collection = add_map(ax_map, geojson, map_values, norm, cmap, "(a) Mean rainfall RR")
     cbar = fig.colorbar(map_collection, ax=ax_map, fraction=0.035, pad=0.015)
     style_rr_colorbar(cbar, "Rainfall RR\nper 1-SD increase")
 
+    # Do not draw uncertainty bands across weeks absent from the exported
+    # effects. The fitted RW1 preserves these calendar gaps internally.
+    temporal_plot = time_effects.set_index("date").reindex(
+        pd.date_range(time_effects["date"].min(), time_effects["date"].max(), freq="7D")
+    ).rename_axis("date").reset_index()
     ax_time.fill_between(
-        time_effects["date"],
-        time_effects["rainfall_relative_risk_q025"],
-        time_effects["rainfall_relative_risk_q975"],
+        temporal_plot["date"],
+        temporal_plot["rainfall_relative_risk_q025"],
+        temporal_plot["rainfall_relative_risk_q975"],
         color="#b8c7d9",
         alpha=0.7,
         linewidth=0,
     )
-    ax_time.plot(time_effects["date"], time_effects["rainfall_relative_risk"], color="#2b5c7c", linewidth=1.35)
+    ax_time.plot(temporal_plot["date"], temporal_plot["rainfall_relative_risk"], color="#2b5c7c", linewidth=1.35)
     ax_time.axhline(1, color="#4a4a4a", linewidth=0.85, linestyle="--")
-    ax_time.set_title("(b) Temporal rainfall RR", loc="left", pad=5)
+    ax_time.set_title("(b) Temporal rainfall RR (municipal deviation = 0)", loc="left", pad=5)
     ax_time.set_ylabel("RR per 1-SD rainfall increase")
     ax_time.set_xlabel("Year")
     time_axis_end = time_effects["date"].max()
@@ -405,6 +408,10 @@ def plot_figure(
         heatmap.pivot_table(index="municipality_order", columns="date", values="rainfall_relative_risk", aggfunc="mean")
         .sort_index()
     )
+    # imshow spaces columns uniformly: insert missing weeks so its x-axis
+    # represents real calendar time, rather than compressed observed dates.
+    heat_matrix = heat_matrix.reindex(columns=pd.date_range(
+        heat_matrix.columns.min(), heat_matrix.columns.max(), freq="7D"))
     heat_dates = pd.to_datetime(heat_matrix.columns)
     display_matrix = heat_matrix.to_numpy()
     region_ranges = (
@@ -433,8 +440,8 @@ def plot_figure(
         display_matrix = np.vstack(display_blocks)
 
     extent = [
-        mdates.date2num(heat_dates.min()),
-        mdates.date2num(heat_dates.max()),
+        mdates.date2num(heat_dates.min() - pd.Timedelta(days=3.5)),
+        mdates.date2num(heat_dates.max() + pd.Timedelta(days=3.5)),
         display_matrix.shape[0] - 0.5,
         -0.5,
     ]
@@ -516,6 +523,9 @@ def plot_figure(
         top=0.965,
         bottom=0.055,
     )
+    fig.text(0.19 if spacious_panel_c else 0.13, 0.01,
+             "Panel (a): mean across observed weeks. Blank temporal gaps mark weeks absent from the analytic sample.",
+             ha="left", fontsize=7)
     save_all_formats(fig, output_dir / output_name)
     plt.close(fig)
 
@@ -533,6 +543,9 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     project_dir = find_project_dir(args.project_dir)
+    import runpy
+    verifier = runpy.run_path(str(project_dir / "scripts/analysis/verify_evaluation.py"))
+    verifier["verify_evaluation"](project_dir, ['s11_rainfall_spacetime_combined_effects.csv', 's11_rainfall_spacetime_time_effects.csv'])
     output_dir = (
         Path(args.output_dir).expanduser().resolve()
         if args.output_dir
@@ -573,7 +586,7 @@ def main() -> None:
     print(f"Weeks plotted: {time_effects['date'].nunique():,}")
     print(f"Municipality-week effects plotted: {len(heatmap):,}")
     print(f"Wrote original figure to: {output_dir / DEFAULT_OUTPUT_NAME}")
-    print(f"Wrote 2024/spaced variant to: {output_dir / SPACED_OUTPUT_NAME}")
+    print(f"Wrote spaced variant to: {output_dir / SPACED_OUTPUT_NAME}")
 
 
 if __name__ == "__main__":

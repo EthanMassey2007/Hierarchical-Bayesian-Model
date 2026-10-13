@@ -59,6 +59,7 @@ write_evaluation_bundle <- function(model_id, train_dt, test_dt, predictions,
   fwrite(pred, prediction_file)
   manifest <- data.table(
     model = model_id, run_id = run_id, protocol = EVALUATION_PROTOCOL,
+    configured_weather_lag_weeks = get0("WEATHER_LAG_WEEKS", ifnotfound = NA_integer_),
     train_start_year = train_start_year, train_end_year = train_end_year,
     train_n = nrow(train_dt), train_signature = observation_signature(train_dt),
     fit_n = nrow(full_dt), fit_signature = observation_signature(full_dt),

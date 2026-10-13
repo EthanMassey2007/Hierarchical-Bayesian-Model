@@ -44,3 +44,12 @@ came from and add the source here.
 ## References
 
 BibTeX entries for the data sources are provided in `references.bib`.
+
+## Forecasting provenance limits
+
+The panel is a retrospective download and does not contain archived weekly
+publication vintages or revision histories. The full-year forecasting protocol
+assumes a 14-day delay after each source week ends; this is not a verified release
+schedule. Source week definitions and the original extraction/merge process must
+also be confirmed: the model code currently interprets year/week as ISO Mondays.
+See `PUBLICATION_READINESS.md` for the remaining author-supplied provenance items.

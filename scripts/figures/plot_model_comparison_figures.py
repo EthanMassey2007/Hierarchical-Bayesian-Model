@@ -289,12 +289,11 @@ def plot_primary(df: pd.DataFrame, output_dir: Path, show_title: bool) -> None:
     plot_line_metric(axes[0], df, "rmse", "Held-out RMSE", higher_is_better=False)
     axes[0].set_xlabel("")
     axes[0].set_xticklabels([])
-    for text in list(axes[0].texts):
-        text.remove()
-    add_stage_guides(axes[0], df["model_label"].tolist(), y_text=-0.24, y_line=-0.13)
 
     plot_line_metric(axes[1], df, "wape_percent", "Held-out WAPE (%)", higher_is_better=False)
     fig.subplots_adjust(left=0.09, right=0.98, top=0.95, bottom=0.24, hspace=0.65)
+    fig.text(0.5, 0.05, f"Common sample: n={int(df['test_n'].iloc[0])}; "
+             f"{df['test_start'].iloc[0]} to {df['test_end'].iloc[0]}", ha="center", fontsize=8)
     save_all_formats(fig, output_dir / "model_comparison_primary")
     plt.close(fig)
 
@@ -352,6 +351,9 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     project_dir = find_project_dir(args.project_dir)
+    import runpy
+    verifier = runpy.run_path(str(project_dir / "scripts/analysis/verify_evaluation.py"))
+    verifier["verify_evaluation"](project_dir, ['all_model_results_table.csv'])
     results_file = (
         Path(args.results_file).expanduser().resolve()
         if args.results_file

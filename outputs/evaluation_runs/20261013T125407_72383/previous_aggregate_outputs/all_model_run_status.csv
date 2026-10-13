@@ -1,0 +1,18 @@
+model,script,status,exit_status,started_at,finished_at,log_path
+R_M0,models/r_inla/baseline/base_model_r_m0.R,ok,0,2026-10-13 12:18:47.282152,2026-10-13 12:19:21.140351,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M0.log
+R_M1,models/r_inla/baseline/base_model_r_m1_covariates.R,ok,0,2026-10-13 12:19:21.141212,2026-10-13 12:19:57.622901,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M1.log
+R_M2,models/r_inla/baseline/base_model_r_m2_lag_weather.R,ok,0,2026-10-13 12:19:57.623846,2026-10-13 12:20:34.726354,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M2.log
+R_M3,models/r_inla/baseline/base_model_r_m3_interpolation.R,ok,0,2026-10-13 12:20:34.727687,2026-10-13 12:21:12.039582,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M3.log
+R_M4,models/r_inla/baseline/base_model_r_m4_lag_cases.R,ok,0,2026-10-13 12:21:12.040828,2026-10-13 12:21:47.187762,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M4.log
+R_M5,models/r_inla/baseline/base_model_r_m5_lag_weather_cases.R,ok,0,2026-10-13 12:21:47.188472,2026-10-13 12:22:16.868795,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M5.log
+S1,models/r_inla/spatial/spatial_inla_model_s1.R,ok,0,2026-10-13 12:22:16.869537,2026-10-13 12:24:12.93053,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S1.log
+S2,models/r_inla/spatial/spatial_inla_model_s2.R,ok,0,2026-10-13 12:24:12.931131,2026-10-13 12:25:57.666746,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S2.log
+S3,models/r_inla/spatial/spatial_inla_model_s3.R,ok,0,2026-10-13 12:25:57.667455,2026-10-13 12:27:44.261439,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S3.log
+S4,models/r_inla/spatial/spatial_inla_model_s4_road.R,ok,0,2026-10-13 12:27:44.261998,2026-10-13 12:29:46.319696,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S4.log
+S5,models/r_inla/spatial/spatial_inla_model_s5_air.R,ok,0,2026-10-13 12:29:46.326505,2026-10-13 12:31:33.822218,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S5.log
+S6,models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R,ok,0,2026-10-13 12:31:33.822801,2026-10-13 12:34:45.606372,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S6.log
+S7,models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R,ok,0,2026-10-13 12:34:45.607277,2026-10-13 12:37:55.373601,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S7.log
+S8,models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R,ok,0,2026-10-13 12:37:55.37423,2026-10-13 12:41:23.654294,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S8.log
+S9,models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R,ok,0,2026-10-13 12:41:23.655342,2026-10-13 12:44:52.510536,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S9.log
+S10,models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R,ok,0,2026-10-13 12:44:52.511321,2026-10-13 12:48:02.715335,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S10.log
+S11,models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R,ok,0,2026-10-13 12:48:02.716388,2026-10-13 12:51:41.840521,/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S11.log

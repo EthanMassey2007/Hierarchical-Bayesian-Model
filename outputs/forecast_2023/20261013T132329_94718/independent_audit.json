@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "run_id": "20261013T132329_94718",
+  "models": 13,
+  "benchmarks": 1,
+  "weeks": 52,
+  "common_observations": 4661,
+  "metric_values_recomputed": 84,
+  "real_time_vintages_verified": false,
+  "scope": "Calendar availability under assumed 14-day delay; final revised input data"
+}

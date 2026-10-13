@@ -14,12 +14,12 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 M5/S2 dataframe built
 Original rows: 76544 
-Model rows: 30302 
-Dropped missing S2 covariates: 3186 
+Model rows: 30761 
+Dropped missing S2 covariates: 2727 
 Municipios: 92 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
-Rows with at least one neighbor lag value: 28635 
-INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmplOqVZW/rj_municipality_inla_s11.graph 
+Rows with at least one neighbor lag value: 29069 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpEW3OLr/rj_municipality_inla_s11.graph 
 Connected graph nodes: 87 
 Connected graph edges: 511 
 Isolated municipalities: 5 
@@ -893,32 +893,436 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=3917
- *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=2476
  *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
 
 S11 full-data fixed effects:
-                                mean         sd  0.025quant    0.5quant
-(Intercept)              -0.17834343 0.15932682 -0.49264687 -0.17875250
-rainfall_lag_z            0.31525966 0.04864680  0.21916016  0.31548188
-humidity_lag_z           -0.05230116 0.01615191 -0.08399890 -0.05229259
-temperature_lag_z         0.01524809 0.02379509 -0.03145449  0.01526214
-idhm_z                    0.54777866 0.09169456  0.36718101  0.54789482
-log_cases_lag_z           0.91963661 0.01059604  0.89886202  0.91963537
-neighbor_log_cases_lag_z  0.25773937 0.02337205  0.21192123  0.25773455
+                                mean         sd   0.025quant    0.5quant
+(Intercept)              -0.15963651 0.19590189 -0.547597815 -0.15961040
+rainfall_lag_z            0.37856600 0.04169741  0.296291332  0.37871675
+humidity_lag_z           -0.02206423 0.01573739 -0.052922249 -0.02206508
+temperature_lag_z         0.05408969 0.02255846  0.009798578  0.05410835
+idhm_z                    0.54668396 0.09128469  0.366607797  0.54690234
+log_cases_lag_z           0.90533693 0.01049272  0.884762854  0.90533644
+neighbor_log_cases_lag_z  0.20293350 0.02293038  0.157967079  0.20293432
                           0.975quant        mode          kld
-(Intercept)               0.13790123 -0.17883153 3.312366e-06
-rainfall_lag_z            0.41009745  0.31548309 6.061069e-09
-humidity_lag_z           -0.02065219 -0.05229255 1.051747e-10
-temperature_lag_z         0.06187069  0.01526221 1.089688e-10
-idhm_z                    0.72775680  0.54790297 1.254688e-08
-log_cases_lag_z           0.94041823  0.91963537 4.693947e-11
-neighbor_log_cases_lag_z  0.30358510  0.25773456 4.495003e-11
+(Intercept)              0.229454914 -0.15949605 5.088968e-06
+rainfall_lag_z           0.459976742  0.37871527 4.860599e-09
+humidity_lag_z           0.008798674 -0.02206507 3.435682e-11
+temperature_lag_z        0.098274828  0.05410850 1.884083e-10
+idhm_z                   0.725477945  0.54689665 1.300113e-08
+log_cases_lag_z          0.925913803  0.90533643 4.551771e-11
+neighbor_log_cases_lag_z 0.247894929  0.20293426 5.932317e-11
 
 S11 full-data model criteria:
     model                           rainfall_specification      dic     waic
    <char>                                           <char>    <num>    <num>
-1:    S11 additive municipality + RW1 time rainfall slopes 89767.41 90154.32
+1:    S11 additive municipality + RW1 time rainfall slopes 91791.88 92009.39
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
 
 S11 spatiotemporal rainfall outputs written:
 Municipality CSV: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_municipality_effects.csv 
@@ -1800,8 +2204,8 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=917
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=3890
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -2672,13 +3076,15 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=6386
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=15612
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
  *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 25644 
-Test rows: 365 
-Dropped test rows with own/neighbor lagged cases inside test period: 4293 
+Train rows: 26100 
+Test rows: 364 
+Dropped test rows with own/neighbor lagged cases inside test period: 4297 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test own-case and neighbor-case lags must come from before test start.
 
@@ -2686,21 +3092,21 @@ S11 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:    S11  train 2.712269 14.93308 0.5985614 0.8119813
-2:    S11   test 4.281230 11.37866 0.4956070 0.8488898
+1:    S11  train 2.962444 19.36458 0.6423669 0.6811258
+2:    S11   test 4.163833 10.75054 0.4808488 0.8654566
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          25644   2017-03-27 2022-12-26
-2: model_eligible_not_cross_model            365   2023-01-02 2023-01-23
+1:                   training_fit          26100   2017-02-27 2022-12-26
+2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
                    sample_signature
                              <char>
-1: 5c97f3bd668c3a5290a95f97af5a1888
-2: 9fe0b6127a3135ce3e25d8318581900f
+1: b4fa1b87e8b78ccb472eab22a9fc5d0e
+2: ff4218f100ee16c444fb76d928e075f7
 Metrics: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_train_test_metrics.csv 
 Test predictions: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_test_predictions.csv 
 
 S11 spatiotemporal rainfall effects:
-Key: <rainfall_municipality_slope_idx>
+Key: <municipio, ibge_code>
                         municipio ibge_code rainfall_municipality_slope_idx
                            <char>     <int>                           <int>
  1:                angra dos reis   3300100                               1
@@ -2799,342 +3205,341 @@ Key: <rainfall_municipality_slope_idx>
                            <char>     <int>                           <int>
     rainfall_effect_mean rainfall_effect_sd rainfall_effect_q025
                    <num>              <num>                <num>
- 1:         0.2655836713         0.07689124          0.114876841
- 2:         0.5351788699         0.11144191          0.316752723
- 3:        -0.1553606258         0.11529352         -0.381335920
- 4:         0.3692858261         0.14518212          0.084728866
- 5:         0.3630397145         0.14957990          0.069863120
- 6:         0.1991210472         0.12409020         -0.044095739
- 7:         0.3956540401         0.08469390          0.229653999
- 8:         0.3940135717         0.08328171          0.230781414
- 9:        -0.0215160822         0.10338254         -0.224145854
-10:         0.4220466023         0.14024180          0.147172684
-11:         0.3301830543         0.09657200          0.140901925
-12:         0.2190263341         0.11655486         -0.009421184
-13:         0.2367232399         0.09813845          0.044371881
-14:         0.8262992504         0.13966142          0.552562871
-15:         0.0381848009         0.10442846         -0.166494987
-16:         0.3755388141         0.13005932          0.120622543
-17:         0.7390517555         0.13973273          0.465175595
-18:         0.3880534771         0.12967543          0.133889627
-19:         0.3135333198         0.10381703          0.110051934
-20:         0.0706395658         0.09117473         -0.108062907
-21:        -0.1674140810         0.16567179         -0.492130799
-22:         0.8598058733         0.14387778          0.577805425
-23:         0.4551717738         0.10352708          0.252258689
-24:         0.7220168310         0.18285349          0.363623992
-25:         0.0120812380         0.08334363         -0.151272273
-26:         0.5237875471         0.11520488          0.297985988
-27:         0.2367419008         0.09872923          0.043232617
-28:         0.0001100606         0.10959385         -0.214693879
-29:         0.1209037522         0.09880578         -0.072755580
-30:         0.1776576739         0.09674371         -0.011959993
-31:         0.1305027194         0.10558502         -0.076443929
-32:         0.6420031228         0.10864118          0.429066418
-33:        -0.0559632127         0.08654629         -0.225593935
-34:         0.1086017285         0.07778798         -0.043862706
-35:         0.4799074463         0.10623079          0.271695097
-36:         0.4595440021         0.13195985          0.200902695
-37:         0.0865936090         0.08821055         -0.086299075
-38:         0.7329415490         0.13312272          0.472021014
-39:         0.1590770348         0.09296718         -0.023138636
-40:         0.2143079817         0.09026717          0.037384331
-41:         0.1218245885         0.10858677         -0.091005484
-42:         0.9007722924         0.15266437          0.601550132
-43:         0.1677773743         0.27851046         -0.378103132
-44:         0.6364014223         0.11214735          0.416592615
-45:         0.6503009625         0.10254482          0.449313109
-46:         0.2803134540         0.09079976          0.102345925
-47:         0.2239240892         0.15527800         -0.080420787
-48:         0.1428313795         0.10372076         -0.060461310
-49:         0.0449583300         0.07219696         -0.096547721
-50:        -0.0157368435         0.08819983         -0.188608515
-51:         0.0975572583         0.11571635         -0.129246780
-52:         0.5128865480         0.11420908          0.289036757
-53:         0.2609681213         0.07665562          0.110723112
-54:         0.5112223028         0.09994439          0.315331300
-55:         0.1105255828         0.07909039         -0.044491581
-56:         0.4504536695         0.09513252          0.263993924
-57:         0.0345775666         0.08402758         -0.130116494
-58:         0.2091510990         0.08834921          0.035986653
-59:         0.1367112102         0.09124313         -0.042125329
-60:         0.3150995338         0.09207341          0.134635642
-61:         0.6866093877         0.13519512          0.421626958
-62:         0.0848495591         0.13789879         -0.185432062
-63:         0.0429809561         0.07147395         -0.097107981
-64:         0.1375017123         0.11696891         -0.091757344
-65:         0.1851636905         0.14613090         -0.101252879
-66:         0.5939861435         0.14485129          0.310077613
-67:         0.1112285467         0.09414856         -0.073302622
-68:         0.0532385820         0.09003099         -0.123222153
-69:         0.4985580020         0.22780175          0.052066575
-70:         0.4235019072         0.09249202          0.242217543
-71:         0.8071375529         0.13773101          0.537184776
-72:         0.6002848349         0.13867659          0.328478715
-73:         0.0487854468         0.10387355         -0.154806705
-74:         0.7442253952         0.18621133          0.379251179
-75:         0.2604210317         0.09869320          0.066982355
-76:         0.1535875341         0.11093882         -0.063852555
-77:         0.3540305634         0.16038064          0.039684505
-78:         0.3903856951         0.12613100          0.143168929
-79:        -0.0832729309         0.18427066         -0.444443418
-80:         0.3955162317         0.09334037          0.212569101
-81:        -0.1302562855         0.10069416         -0.327616835
-82:         0.4501069419         0.10675348          0.240870117
-83:         0.4010821863         0.18122214          0.045886791
-84:         0.5564480163         0.10938232          0.342058675
-85:         0.9292016464         0.14735550          0.640384871
-86:         0.2565149018         0.09864297          0.063174690
-87:         0.1824709639         0.17651402         -0.163496508
-88:        -0.1079235992         0.08788366         -0.280175575
-89:         0.3983739492         0.16958646          0.065984497
-90:         0.9985079616         0.12376273          0.755933003
-91:         0.2877001139         0.09052087          0.110279205
-92:         0.2218097009         0.07883991          0.067283486
+ 1:         0.3144893499         0.05917475          0.197208250
+ 2:         0.7356853151         0.10559705          0.528472837
+ 3:         0.1876374205         0.11076141         -0.036330370
+ 4:         0.5570416705         0.12846541          0.301038504
+ 5:         0.1257933478         0.15155997         -0.175022729
+ 6:         0.0741250918         0.11795027         -0.163212440
+ 7:         0.5580808855         0.06695931          0.429819574
+ 8:         0.5135923232         0.06374905          0.387255109
+ 9:         0.0822695923         0.08911083         -0.089115538
+10:         0.5608292651         0.13122469          0.307520737
+11:         0.4874066441         0.08144471          0.335313851
+12:         0.2343886556         0.10704086          0.026774532
+13:         0.2682056390         0.09009469          0.093279695
+14:         0.8383194952         0.12970640          0.581245552
+15:         0.1357778210         0.08940551         -0.038672506
+16:         0.3084924890         0.12589218          0.064393471
+17:         0.8052909787         0.13289141          0.541780975
+18:         0.1595824007         0.12452763         -0.082655405
+19:         0.1662892312         0.09561025         -0.021034711
+20:         0.2030426949         0.07772473          0.056654512
+21:         0.0654207695         0.15294157         -0.233483601
+22:         0.5247603737         0.13129306          0.270602000
+23:         0.5017868300         0.09165081          0.322445630
+24:         0.4700505842         0.16750971          0.145720886
+25:         0.1003502959         0.06716480         -0.037267252
+26:         0.4164740420         0.10886298          0.203051142
+27:         0.2295811462         0.08565803          0.063751181
+28:        -0.0003405852         0.10252715         -0.204485765
+29:         0.3868272673         0.08226399          0.225304561
+30:         0.2410906086         0.08658759          0.073425348
+31:         0.1302362564         0.09362311         -0.056499447
+32:         0.7109194510         0.09560199          0.528044282
+33:         0.1498909543         0.06708748          0.021005141
+34:         0.1654665725         0.05718785          0.054703395
+35:         0.3652105870         0.09142135          0.183476740
+36:         0.4103938100         0.12082583          0.172511279
+37:         0.0993936423         0.07248746         -0.038309330
+38:         0.7369000411         0.11365905          0.517860959
+39:         0.1793762733         0.07886464          0.029909189
+40:         0.4255713207         0.07712111          0.274292815
+41:         0.2661917184         0.09858813          0.070445806
+42:         0.8492591638         0.14258615          0.560189035
+43:         0.2593558243         0.26427261         -0.247020070
+44:         0.7076773997         0.10114197          0.508484087
+45:         0.5555048369         0.09352805          0.366771199
+46:         0.1667131022         0.08142316          0.008583321
+47:         0.3154622832         0.13938051          0.044988938
+48:         0.5022859015         0.08635595          0.331112730
+49:         0.1666334648         0.05030309          0.068333790
+50:         0.2164650236         0.07436712          0.074150751
+51:         0.3691200083         0.10174803          0.175794854
+52:         0.8272554318         0.10148526          0.627725337
+53:         0.2719265039         0.06019472          0.152229805
+54:         0.5274941669         0.08483967          0.359571302
+55:         0.2316689713         0.06171914          0.113633687
+56:         0.6117009185         0.08197379          0.453015645
+57:         0.1466557549         0.06562203          0.016414011
+58:         0.3513256439         0.06869853          0.217910377
+59:         0.1423410537         0.07898761         -0.018689852
+60:         0.2427342718         0.07707974          0.088250355
+61:         0.4384746825         0.11841316          0.201213256
+62:         0.3081992802         0.12916554          0.054253929
+63:         0.1300799534         0.04942362          0.036712086
+64:         0.2488096792         0.11023391          0.036455741
+65:         0.3135380825         0.13744886          0.051460676
+66:         0.6701569179         0.13515470          0.402049788
+67:         0.1878123426         0.08413588          0.022726890
+68:         0.1852791677         0.07797907          0.035597789
+69:         0.5011029682         0.21106338          0.076985241
+70:         0.6217275690         0.07756638          0.466081829
+71:         0.6039947525         0.12985840          0.346079323
+72:         1.2787449371         0.12904836          1.032758997
+73:         0.2768105362         0.09223345          0.092215347
+74:         0.5258088087         0.17841169          0.182260185
+75:         0.2271955039         0.08778287          0.052338454
+76:         0.0900601542         0.09686406         -0.096775056
+77:         0.4666417168         0.15529010          0.157412672
+78:         0.3172740388         0.11439788          0.090276292
+79:         0.1887663697         0.17183010         -0.145122011
+80:         0.5146682854         0.07877440          0.357822244
+81:        -0.0357981744         0.08899954         -0.208483437
+82:         0.3566737061         0.09851070          0.164474378
+83:         0.3324495797         0.17101291         -0.003737031
+84:         0.4977631831         0.10130797          0.295028536
+85:         0.8446552015         0.13242406          0.585336458
+86:         0.4384342682         0.08343483          0.275673915
+87:         0.5097540794         0.16597706          0.196080917
+88:         0.0682069377         0.07322904         -0.079845925
+89:         0.4180660546         0.15334788          0.121078893
+90:         0.8439008589         0.09256190          0.658268659
+91:         0.5828466777         0.07006245          0.446388752
+92:         0.4491620999         0.05924477          0.332042045
     rainfall_effect_mean rainfall_effect_sd rainfall_effect_q025
                    <num>              <num>                <num>
     rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
                    <num>                  <num>                       <num>
- 1:           0.41629050              1.3041920                   1.1217353
- 2:           0.75360502              1.7077537                   1.3726631
- 3:           0.07061467              0.8561064                   0.6829484
- 4:           0.65384279              1.4467010                   1.0884219
- 5:           0.65621631              1.4376930                   1.0723614
- 6:           0.44233783              1.2203297                   0.9568623
- 7:           0.56165408              1.4853554                   1.2581646
- 8:           0.55724573              1.4829207                   1.2595839
- 9:           0.18111369              0.9787137                   0.7991986
-10:           0.69692052              1.5250796                   1.1585540
-11:           0.51946418              1.3912228                   1.1513117
-12:           0.44747385              1.2448641                   0.9906231
-13:           0.42907460              1.2670904                   1.0453710
-14:           1.10003563              2.2848474                   1.7377008
-15:           0.24286459              1.0389232                   0.8466271
-16:           0.63045509              1.4557756                   1.1281990
-17:           1.01292792              2.0939490                   1.5922938
-18:           0.64221733              1.4741086                   1.1432666
-19:           0.51701471              1.3682511                   1.1163360
-20:           0.24934204              1.0731943                   0.8975711
-21:           0.15730264              0.8458493                   0.6113224
-22:           1.14180632              2.3627020                   1.7821231
-23:           0.65808486              1.5764442                   1.2869289
-24:           1.08040967              2.0585808                   1.4385332
-25:           0.17543475              1.0121545                   0.8596136
-26:           0.74958911              1.6884105                   1.3471429
-27:           0.43025118              1.2671140                   1.0441808
-28:           0.21491400              1.0001101                   0.8067884
-29:           0.31456308              1.1285163                   0.9298281
-30:           0.36727534              1.1944164                   0.9881112
-31:           0.33744937              1.1394010                   0.9264049
-32:           0.85493983              1.9002836                   1.5358230
-33:           0.11366751              0.9455739                   0.7980421
-34:           0.26106616              1.1147183                   0.9570854
-35:           0.68811980              1.6159248                   1.3121869
-36:           0.71818531              1.5833518                   1.2225058
-37:           0.25948629              1.0904534                   0.9173198
-38:           0.99386208              2.0811935                   1.6032311
-39:           0.34129271              1.1724283                   0.9771270
-40:           0.39123163              1.2390042                   1.0380919
-41:           0.33465466              1.1295559                   0.9130127
-42:           1.19999445              2.4615034                   1.8249455
-43:           0.71365788              1.1826733                   0.6851598
-44:           0.85621023              1.8896685                   1.5167845
-45:           0.85128882              1.9161174                   1.5672353
-46:           0.45828098              1.3235446                   1.1077666
-47:           0.52826897              1.2509761                   0.9227280
-48:           0.34612407              1.1535353                   0.9413302
-49:           0.18646438              1.0459843                   0.9079666
-50:           0.15713483              0.9843863                   0.8281106
-51:           0.32436130              1.1024746                   0.8787571
-52:           0.73673634              1.6701051                   1.3351408
-53:           0.41121313              1.2981863                   1.1170856
-54:           0.70711331              1.6673279                   1.3707134
-55:           0.26554275              1.1168649                   0.9564837
-56:           0.63691341              1.5690238                   1.3021203
-57:           0.19927163              1.0351823                   0.8779931
-58:           0.38231554              1.2326312                   1.0366420
-59:           0.31554775              1.1464970                   0.9587496
-60:           0.49556343              1.3703957                   1.1441198
-61:           0.95159182              1.9869671                   1.5244397
-62:           0.35513118              1.0885533                   0.8307453
-63:           0.18306989              1.0439180                   0.9074580
-64:           0.36676077              1.1474037                   0.9123265
-65:           0.47158026              1.2034154                   0.9037045
-66:           0.87789467              1.8111937                   1.3635309
-67:           0.29575972              1.1176503                   0.9293196
-68:           0.22969932              1.0546812                   0.8840672
-69:           0.94504943              1.6463455                   1.0534459
-70:           0.60478627              1.5273007                   1.2740713
-71:           1.07709033              2.2414827                   1.7111827
-72:           0.87209095              1.8226379                   1.3888537
-73:           0.25237760              1.0499950                   0.8565807
-74:           1.10919961              2.1048104                   1.4611900
-75:           0.45385971              1.2974763                   1.0692766
-76:           0.37102762              1.1660098                   0.9381433
-77:           0.66837662              1.4247987                   1.0404825
-78:           0.63760246              1.4775506                   1.1539247
-79:           0.27789756              0.9201000                   0.6411810
-80:           0.57846336              1.4851507                   1.2368516
-81:           0.06710426              0.8778704                   0.7206391
-82:           0.65934377              1.5684799                   1.2723558
-83:           0.75627758              1.4934400                   1.0469559
-84:           0.77083736              1.7444652                   1.4078429
-85:           1.21801842              2.5324866                   1.8972109
-86:           0.44985511              1.2924180                   1.0652129
-87:           0.52843844              1.2001793                   0.8491695
-88:           0.06432838              0.8976962                   0.7556511
-89:           0.73076340              1.4894009                   1.0682102
-90:           1.24108292              2.7142291                   2.1295975
-91:           0.46512102              1.3333574                   1.1165898
-92:           0.37633592              1.2483338                   1.0695987
+ 1:            0.4320343              1.3695598                   1.2179977
+ 2:            0.9396429              2.0869117                   1.6963397
+ 3:            0.4006215              1.2063960                   0.9643217
+ 4:            0.8089742              1.7455011                   1.3512614
+ 5:            0.4220303              1.1340478                   0.8394379
+ 6:            0.3116793              1.0769415                   0.8494107
+ 7:            0.6939343              1.7473160                   1.5369802
+ 8:            0.6415658              1.6712842                   1.4729322
+ 9:            0.2608919              1.0857485                   0.9147399
+10:            0.8088126              1.7521249                   1.3600490
+11:            0.6501727              1.6280885                   1.3983792
+12:            0.4447172              1.2641357                   1.0271362
+13:            0.4430449              1.3076160                   1.0977687
+14:            1.0925724              2.3124776                   1.7882644
+15:            0.3078426              1.1454274                   0.9620657
+16:            0.5520183              1.3613713                   1.0665120
+17:            1.0664119              2.2373474                   1.7190658
+18:            0.4069889              1.1730209                   0.9206684
+19:            0.3478852              1.1809146                   0.9791850
+20:            0.3623289              1.2251248                   1.0582901
+21:            0.3654216              1.0676081                   0.7917706
+22:            0.7883377              1.6900538                   1.3107533
+23:            0.6774933              1.6516699                   1.3804998
+24:            0.7936280              1.6000751                   1.1568732
+25:            0.2279582              1.1055581                   0.9634186
+26:            0.6266007              1.5166046                   1.2251351
+27:            0.3938687              1.2580730                   1.0658272
+28:            0.1946972              0.9996595                   0.8150663
+29:            0.5459335              1.4723022                   1.2527042
+30:            0.4102661              1.2726363                   1.0761882
+31:            0.3091393              1.1390975                   0.9450670
+32:            0.8988546              2.0358623                   1.6956129
+33:            0.2819174              1.1617076                   1.0212273
+34:            0.2775030              1.1799435                   1.0562273
+35:            0.5459197              1.4408174                   1.2013870
+36:            0.6515859              1.5074113                   1.1882852
+37:            0.2414474              1.1045010                   0.9624152
+38:            0.9672965              2.0894483                   1.6784336
+39:            0.3335335              1.1964709                   1.0303610
+40:            0.5750338              1.5304646                   1.3156000
+41:            0.4554580              1.3049852                   1.0729864
+42:            1.1247792              2.3379142                   1.7510035
+43:            0.7820687              1.2960949                   0.7811250
+44:            0.9015127              2.0292726                   1.6627687
+45:            0.7347814              1.7428206                   1.4430677
+46:            0.3233447              1.1814153                   1.0086203
+47:            0.5903464              1.3708929                   1.0460163
+48:            0.6712830              1.6524944                   1.3925168
+49:            0.2622974              1.1813212                   1.0707226
+50:            0.3623501              1.2416797                   1.0769691
+51:            0.5723218              1.4464612                   1.1921935
+52:            1.0223646              2.2870332                   1.8733445
+53:            0.3909957              1.3124905                   1.1644278
+54:            0.6888368              1.6946804                   1.4327151
+55:            0.3551446              1.2607023                   1.1203417
+56:            0.7720485              1.8435645                   1.5730488
+57:            0.2723757              1.1579553                   1.0165495
+58:            0.4902581              1.4209500                   1.2434756
+59:            0.2976973              1.1529698                   0.9814837
+60:            0.3934624              1.2747298                   1.0922615
+61:            0.6641463              1.5503407                   1.2228855
+62:            0.5654946              1.3609722                   1.0557527
+63:            0.2302539              1.1389194                   1.0373943
+64:            0.4639546              1.2824979                   1.0371284
+65:            0.5851403              1.3682576                   1.0528078
+66:            0.9307456              1.9545440                   1.4948858
+67:            0.3524233              1.2066071                   1.0229871
+68:            0.3351940              1.2035544                   1.0362390
+69:            0.9137309              1.6505408                   1.0800261
+70:            0.7717876              1.8621422                   1.5937374
+71:            0.8584959              1.8294123                   1.4135147
+72:            1.5392281              3.5921285                   2.8088046
+73:            0.4542460              1.3189165                   1.0966009
+74:            0.8845896              1.6918267                   1.1999264
+75:            0.3964251              1.2550752                   1.0537323
+76:            0.2828535              1.0942401                   0.9077602
+77:            0.7784214              1.5946300                   1.1704785
+78:            0.5391368              1.3733789                   1.0944766
+79:            0.5172226              1.2077588                   0.8649168
+80:            0.6665285              1.6730834                   1.4302114
+81:            0.1410488              0.9648350                   0.8118145
+82:            0.5461893              1.4285697                   1.1787734
+83:            0.6670813              1.3943796                   0.9962699
+84:            0.6849401              1.6450375                   1.3431647
+85:            1.1008464              2.3271753                   1.7955950
+86:            0.6027311              1.5502780                   1.3174182
+87:            0.8323829              1.6648817                   1.2166253
+88:            0.2117971              1.0705868                   0.9232586
+89:            0.7088875              1.5190210                   1.1287140
+90:            1.0214245              2.3254204                   1.9314454
+91:            0.7205222              1.7911299                   1.5626588
+92:            0.5628704              1.5669986                   1.3938115
     rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
                    <num>                  <num>                       <num>
     rainfall_relative_risk_q975
                           <num>
- 1:                    1.516326
- 2:                    2.124646
- 3:                    1.073168
- 4:                    1.922916
- 5:                    1.927486
- 6:                    1.556341
- 7:                    1.753571
- 8:                    1.745857
- 9:                    1.198551
-10:                    2.007561
-11:                    1.681127
-12:                    1.564355
-13:                    1.535836
-14:                    3.004273
-15:                    1.274896
-16:                    1.878465
-17:                    2.753652
-18:                    1.900691
-19:                    1.677014
-20:                    1.283181
-21:                    1.170350
-22:                    3.132421
-23:                    1.931090
-24:                    2.945886
-25:                    1.191764
-26:                    2.116130
-27:                    1.537644
-28:                    1.239755
-29:                    1.369661
-30:                    1.443795
-31:                    1.401369
-32:                    2.351233
-33:                    1.120380
-34:                    1.298314
-35:                    1.989970
-36:                    2.050708
-37:                    1.296264
-38:                    2.701648
-39:                    1.406765
-40:                    1.478801
-41:                    1.397458
-42:                    3.320099
-43:                    2.041445
-44:                    2.354222
-45:                    2.342664
-46:                    1.581353
-47:                    1.695994
-48:                    1.413578
-49:                    1.204982
-50:                    1.170153
-51:                    1.383147
-52:                    2.089106
-53:                    1.508647
-54:                    2.028128
-55:                    1.304139
-56:                    1.890636
-57:                    1.220513
-58:                    1.465674
-59:                    1.371010
-60:                    1.641423
-61:                    2.589829
-62:                    1.426368
-63:                    1.200898
-64:                    1.443053
-65:                    1.602525
-66:                    2.405829
-67:                    1.344147
-68:                    1.258222
-69:                    2.572941
-70:                    1.830861
-71:                    2.936124
-72:                    2.391907
-73:                    1.287082
-74:                    3.031931
-75:                    1.574377
-76:                    1.449223
-77:                    1.951067
-78:                    1.891939
-79:                    1.320351
-80:                    1.783296
-81:                    1.069407
-82:                    1.933523
-83:                    2.130331
-84:                    2.161576
-85:                    3.380482
-86:                    1.568085
-87:                    1.696281
-88:                    1.066443
-89:                    2.076665
-90:                    3.459358
-91:                    1.592207
-92:                    1.456936
+ 1:                    1.540388
+ 2:                    2.559068
+ 3:                    1.492752
+ 4:                    2.245603
+ 5:                    1.525055
+ 6:                    1.365717
+ 7:                    2.001575
+ 8:                    1.899453
+ 9:                    1.298087
+10:                    2.245240
+11:                    1.915872
+12:                    1.560049
+13:                    1.557442
+14:                    2.981935
+15:                    1.360487
+16:                    1.736755
+17:                    2.904938
+18:                    1.502287
+19:                    1.416070
+20:                    1.436671
+21:                    1.441121
+22:                    2.199737
+23:                    1.968936
+24:                    2.211405
+25:                    1.256033
+26:                    1.871239
+27:                    1.482706
+28:                    1.214943
+29:                    1.726219
+30:                    1.507219
+31:                    1.362252
+32:                    2.456787
+33:                    1.325669
+34:                    1.319830
+35:                    1.726195
+36:                    1.918581
+37:                    1.273091
+38:                    2.630822
+39:                    1.395892
+40:                    1.777191
+41:                    1.576895
+42:                    3.079537
+43:                    2.185990
+44:                    2.463326
+45:                    2.085026
+46:                    1.381742
+47:                    1.804613
+48:                    1.956746
+49:                    1.299913
+50:                    1.436702
+51:                    1.772377
+52:                    2.779760
+53:                    1.478452
+54:                    1.991398
+55:                    1.426387
+56:                    2.164195
+57:                    1.313080
+58:                    1.632738
+59:                    1.346754
+60:                    1.482104
+61:                    1.942831
+62:                    1.760318
+63:                    1.258920
+64:                    1.590351
+65:                    1.795243
+66:                    2.536400
+67:                    1.422511
+68:                    1.398212
+69:                    2.493609
+70:                    2.163631
+71:                    2.359609
+72:                    4.660991
+73:                    1.574985
+74:                    2.421990
+75:                    1.486501
+76:                    1.326911
+77:                    2.178031
+78:                    1.714526
+79:                    1.677362
+80:                    1.947465
+81:                    1.151481
+82:                    1.726661
+83:                    1.948542
+84:                    1.983653
+85:                    3.006710
+86:                    1.827102
+87:                    2.298790
+88:                    1.235897
+89:                    2.031730
+90:                    2.777148
+91:                    2.055506
+92:                    1.755705
     rainfall_relative_risk_q975
                           <num>
-Key: <rainfall_time_idx>
            date  year  week rainfall_time_idx rainfall_effect_mean
          <Date> <int> <int>             <int>                <num>
-  1: 2017-03-27  2017    13                 1           0.05838614
-  2: 2017-04-03  2017    14                 2           0.01347872
-  3: 2017-04-10  2017    15                 3          -0.03196334
-  4: 2017-04-17  2017    16                 4          -0.07769287
-  5: 2017-04-24  2017    17                 5          -0.18591124
+  1: 2017-02-27  2017     9                 1            0.2413273
+  2: 2017-03-06  2017    10                 2            0.2525599
+  3: 2017-03-13  2017    11                 3            0.2017025
+  4: 2017-03-20  2017    12                 4            0.2120854
+  5: 2017-03-27  2017    13                 5            0.1149391
  ---                                                              
-333: 2023-11-27  2023    48               333          -0.65411265
-334: 2023-12-04  2023    49               334          -0.86033230
-335: 2023-12-11  2023    50               335          -1.06634249
-336: 2023-12-18  2023    51               336          -1.02309068
-337: 2023-12-25  2023    52               337          -1.05483187
+338: 2023-11-27  2023    48               353            0.2921183
+339: 2023-12-04  2023    49               354            0.3561608
+340: 2023-12-11  2023    50               355            0.4592188
+341: 2023-12-18  2023    51               356            0.6046586
+342: 2023-12-25  2023    52               357            0.7025093
      rainfall_effect_sd rainfall_effect_q025 rainfall_effect_q975
                   <num>                <num>                <num>
-  1:          0.1086124           -0.1544942            0.2712665
-  2:          0.1031174           -0.1886313            0.2155888
-  3:          0.1049460           -0.2376576            0.1737309
-  4:          0.1055051           -0.2844828            0.1290971
-  5:          0.1416752           -0.4635946            0.0917721
+  1:         0.09362822           0.05863497            0.4249973
+  2:         0.08518884           0.08201282            0.4214914
+  3:         0.08288280           0.03464488            0.3601874
+  4:         0.08589944           0.04564458            0.3842088
+  5:         0.11364456          -0.10881654            0.3358359
  ---                                                             
-333:          0.1541043           -0.9561571           -0.3520683
-334:          0.1600204           -1.1739723           -0.5466923
-335:          0.1790267           -1.4172348           -0.7154502
-336:          0.2029499           -1.4208725           -0.6253088
-337:          0.2270154           -1.4997821           -0.6098816
+338:         0.15853419          -0.01806887            0.6053613
+339:         0.16120801           0.03357593            0.6648525
+340:         0.16450175           0.13129868            0.7810114
+341:         0.16604035           0.29165428            0.9334849
+342:         0.16737679           0.38028509            1.0342384
      rainfall_relative_risk rainfall_relative_risk_q025
                       <num>                       <num>
-  1:              1.0601243                   0.8568485
-  2:              1.0135700                   0.8280917
-  3:              0.9685421                   0.7884726
-  4:              0.9252486                   0.7524033
-  5:              0.8303473                   0.6290185
+  1:               1.272938                   1.0603881
+  2:               1.287317                   1.0854697
+  3:               1.223484                   1.0352520
+  4:               1.236253                   1.0467023
+  5:               1.121805                   0.8968949
  ---                                                   
-333:              0.5199032                   0.3843672
-334:              0.4230215                   0.3091365
-335:              0.3442654                   0.2423833
-336:              0.3594822                   0.2415032
-337:              0.3482510                   0.2231788
+338:               1.339261                   0.9820934
+339:               1.427837                   1.0341460
+340:               1.582837                   1.1403083
+341:               1.830627                   1.3386401
+342:               2.018812                   1.4627015
      rainfall_relative_risk_q975
                            <num>
-  1:                   1.3116246
-  2:                   1.2405921
-  3:                   1.1897354
-  4:                   1.1378006
-  5:                   1.0961150
+  1:                    1.529586
+  2:                    1.524233
+  3:                    1.433598
+  4:                    1.468452
+  5:                    1.399109
  ---                            
-333:                   0.7032321
-334:                   0.5788613
-335:                   0.4889719
-336:                   0.5350961
-337:                   0.5434152
+338:                    1.831914
+339:                    1.944204
+340:                    2.183680
+341:                    2.543357
+342:                    2.812963
