@@ -9,13 +9,13 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 full-data interpolation filled values:
- humidity: filled 519, remaining missing 1377
- temperature: filled 520, remaining missing 1377
+ humidity: filled 516, remaining missing 1378
+ temperature: filled 516, remaining missing 1378
 R_M3 dataframe built
-Original rows: 76544 
-Model rows: 32111 
-Dropped missing model covariates: 1377 
-Municipios: 92 
+Original rows: 67160 
+Model rows: 31849 
+Dropped missing model covariates: 1731 
+Municipios: 91 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -74,40 +74,41 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=24621
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=12962
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
 
 R_M3 full-data fixed effects:
-            term        mean         sd  0.025quant    0.5quant 0.975quant
-          <char>       <num>      <num>       <num>       <num>      <num>
-1:   (Intercept) -0.06312289 0.36556438 -0.79038474 -0.06307022  0.6638691
-2:    rainfall_z  0.04705978 0.02996000 -0.01165211  0.04704618  0.1058491
-3:    humidity_z  0.06017962 0.01711755  0.02661001  0.06018082  0.0937424
-4: temperature_z  0.17710101 0.02314335  0.13171060  0.17710382  0.2224754
-5:        idhm_z  0.97776583 0.14912799  0.68472067  0.97772058  1.2710647
+            term        mean         sd  0.025quant    0.5quant   0.975quant
+          <char>       <num>      <num>       <num>       <num>        <num>
+1:   (Intercept) -0.08464777 0.36957926 -0.81997671 -0.08458756  0.650355939
+2:    rainfall_z -0.03464047 0.01524611 -0.06453474 -0.03464123 -0.004741838
+3:    humidity_z  0.06703846 0.01778703  0.03215653  0.06703949  0.101914489
+4: temperature_z  0.18506378 0.02331826  0.13932935  0.18506696  0.230780087
+5:        idhm_z  0.99075396 0.14796514  0.70005963  0.99070985  1.281699567
           mode          kld
          <num>        <num>
-1: -0.06306805 3.643479e-08
-2:  0.04704611 8.561525e-11
-3:  0.06018083 4.845387e-11
-4:  0.17710384 4.986745e-11
-5:  0.97771965 1.062302e-08
+1: -0.08458692 9.180760e-09
+2: -0.03464123 4.741005e-11
+3:  0.06703950 4.815024e-11
+4:  0.18506698 5.094348e-11
+5:  0.99070997 1.022777e-08
 
 R_M3 full-data criteria:
     model                                                      description
    <char>                                                           <char>
 1:   R_M3 base + same-week covariates + humidity/temperature interpolation
-        dic   waic      lpml mean_log_cpo
-      <num>  <num>     <num>        <num>
-1: 105301.7 105395 -52698.42    -1.641133
+        dic     waic      lpml mean_log_cpo
+      <num>    <num>     <num>        <num>
+1: 104577.3 104670.2 -52336.02    -1.643255
 R_M3 dataframe built
-Original rows: 76544 
-Model rows: 33488 
+Original rows: 67160 
+Model rows: 33580 
 Interpolation deferred; missing covariates retained for split-specific handling.
 Municipios: 92 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
 train interpolation filled values:
- humidity: filled 426, remaining missing 1365
- temperature: filled 427, remaining missing 1365
+ humidity: filled 423, remaining missing 1366
+ temperature: filled 423, remaining missing 1366
 test interpolation filled values:
  humidity: filled 33, remaining missing 72
  temperature: filled 33, remaining missing 72
@@ -225,11 +226,11 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=497
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=20236
 
 Train/test evaluation split:
-Train rows: 27339 
-Test rows: 324 
+Train rows: 27129 
+Test rows: 320 
 Dropped test rows with lagged cases inside test period: 0 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: interpolation is applied separately to train and test.
@@ -238,16 +239,16 @@ R_M3 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:   R_M3  train 4.072250 21.90426 0.8808200 0.5794138
-2:   R_M3   test 6.595268 17.76889 0.7080407 0.6694296
+1:   R_M3  train 4.101764 22.16106 0.8813163 0.5727534
+2:   R_M3   test 6.661974 17.76625 0.7070752 0.6732870
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          27339   2017-01-02 2022-12-26
-2: model_eligible_not_cross_model            324   2023-01-02 2023-01-23
+1:                   training_fit          27129   2017-01-01 2022-12-25
+2: model_eligible_not_cross_model            320   2023-01-01 2023-01-22
                    sample_signature
                              <char>
-1: b10bd026e2a977207efe15574e605244
-2: 9621dfb7dc9a4a451dbee246ecd8a2b6
+1: e008b69f9fbcdf72f53c1747b8dea4be
+2: 3af1981a92fd6fe0bd8793e6d5df54bb
 
 Saved outputs:
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/r_m3_model_criteria.csv 

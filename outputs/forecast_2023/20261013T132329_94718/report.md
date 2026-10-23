@@ -29,6 +29,6 @@ M1, M3 and M4 use contemporaneous weather and are excluded from forecast ranking
 
 **Limitations:** The input data were downloaded after 2023, without historical release vintages. The 14-day reporting delay and availability of static covariates are assumptions. This is retrospective validation, not proof of zero real-time leakage. The original source week convention and raw-data construction also require provenance confirmation. 2023 had already been inspected before this expanded evaluation was specified.
 
-Full-data DIC/WAIC describe separate fits and are not forecast scores. Previously generated January-only rankings and figures must not be presented as these full-year results.
+The ranks describe observed errors in this evaluation; they do not establish statistically significant superiority. Full-data DIC/WAIC describe separate fits and are not forecast scores. Previously generated January-only rankings and figures must not be presented as these full-year results.
 
 [Quarterly metrics](quarterly_metrics.csv) · [Coverage audit](coverage.csv) · [Independent audit](independent_audit.json)

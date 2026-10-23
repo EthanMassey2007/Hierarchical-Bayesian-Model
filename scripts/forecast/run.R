@@ -2,6 +2,10 @@ suppressPackageStartupMessages({library(data.table); library(INLA)})
 root <- normalizePath(Sys.getenv('HBM_PROJECT_DIR', getwd()))
 source(file.path(root, 'scripts/forecast/helpers.R'))
 p <- read_forecast_protocol(root)
+decision <- fread(file.path(root, 'outputs/lag_selection_pre2023/selection_decision.csv'))
+stopifnot(nrow(decision) == 1L, decision$status == 'complete',
+          decision$weather_lag_weeks == p$weather_lag_weeks,
+          decision$panel_md5 == unname(tools::md5sum(file.path(root, 'data/complete_combined_datasets.csv'))))
 registry <- forecast_registry(root)
 run_id <- paste0(format(Sys.time(), '%Y%m%dT%H%M%S'), '_', Sys.getpid())
 folder <- file.path(root, 'outputs/forecast_2023', run_id)

@@ -1,3 +1,5 @@
+> **23 October 2026 correction:** The panel has been rebuilt from observed HDX rainfall and InfoDengue source reporting dates. See [reconstruction methods](data_sources/README.md) and [manifest](data_sources/rebuilt/manifest.json). Old model outputs require replacement fits.
+
 # Data Availability
 
 The data used by this project live in `data/`. The main analysis file is a
@@ -21,9 +23,10 @@ outputs.
 ## Primary Data Sources
 
 - Weekly dengue cases, temperature, and humidity came from InfoDengue API calls
-  at the municipal level for January 1, 2010 through October 13, 2025.
-- Weekly rainfall came from the Humanitarian Data Exchange Brazil subnational
-  rainfall indicators for January 1, 1981 through October 11, 2025.
+  at the municipal level for epidemiological years 2010–2023, downloaded on 23 October 2026.
+- Weekly rainfall was approximated from observed final `rfh` dekadal totals in the
+  Humanitarian Data Exchange Brazil subnational rainfall dataset, using actual
+  interval lengths and the source case weeks. See the reconstruction method.
 - Population was taken from IBGE population estimates for 2020.
 - IDHM was taken from the Synapse-hosted dengue prediction dataset for 2010.
 - The adjacency, air mobility, road/fluvial mobility, hub density, and
@@ -37,7 +40,8 @@ raw and derived source. If a source cannot be redistributed, keep the affected
 files out of the public repository and provide the steps needed to recreate
 `complete_combined_datasets.csv` from the original data providers.
 
-The only file still missing a confirmed provenance note is `data/RJ.json`.
+The original version/retrieval provenance of static inputs also remains incomplete.
+The map boundary file `data/RJ.json` lacks a confirmed source/license.
 Before submission or public release, confirm where that GeoJSON boundary file
 came from and add the source here.
 

@@ -23,7 +23,7 @@ FINAL_EVALUATION_YEAR <- 2023L
 DEFAULT_VALIDATION_YEARS <- 2020:2022
 ENFORCE_COMMON_ROWS <- TRUE
 PRIMARY_SELECTION_METRIC <- "cv_wape"
-VALIDATION_POLICY <- "annual_refit_weekly_conditioning"
+VALIDATION_POLICY <- "annual_refit_weekly_conditioning_14day_embargo"
 
 parse_lag_values <- function(x, default, label) {
   if (is.na(x) || !nzchar(trimws(x))) {
@@ -159,7 +159,8 @@ prepare_spatial_data <- function(df) {
 }
 
 fit_validation_fold <- function(df, validation_year) {
-  train_dt <- df[year < validation_year]
+  first_issue <- min(df[year == validation_year]$date)
+  train_dt <- df[year < validation_year & date + 20L < first_issue]
   test_dt <- df[year == validation_year]
 
   if (nrow(train_dt) == 0 || nrow(test_dt) == 0) {

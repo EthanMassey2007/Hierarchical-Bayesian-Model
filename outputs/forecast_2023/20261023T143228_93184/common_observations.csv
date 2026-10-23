@@ -1,0 +1,4613 @@
+municipio,date,cases
+angra dos reis,2023-01-01,8
+angra dos reis,2023-01-08,7
+angra dos reis,2023-01-15,15
+angra dos reis,2023-01-22,8
+angra dos reis,2023-01-29,23
+angra dos reis,2023-02-05,30
+angra dos reis,2023-02-12,37
+angra dos reis,2023-02-19,54
+angra dos reis,2023-02-26,102
+angra dos reis,2023-03-05,112
+angra dos reis,2023-03-12,177
+angra dos reis,2023-03-19,148
+angra dos reis,2023-03-26,125
+angra dos reis,2023-04-02,137
+angra dos reis,2023-04-09,109
+angra dos reis,2023-04-16,135
+angra dos reis,2023-04-23,127
+angra dos reis,2023-04-30,115
+angra dos reis,2023-05-07,150
+angra dos reis,2023-05-14,115
+angra dos reis,2023-05-21,55
+angra dos reis,2023-05-28,61
+angra dos reis,2023-06-04,60
+angra dos reis,2023-06-11,62
+angra dos reis,2023-06-18,39
+angra dos reis,2023-06-25,39
+angra dos reis,2023-07-02,28
+angra dos reis,2023-07-09,18
+angra dos reis,2023-07-16,28
+angra dos reis,2023-07-23,24
+angra dos reis,2023-07-30,36
+angra dos reis,2023-08-06,41
+angra dos reis,2023-08-13,34
+angra dos reis,2023-08-20,42
+angra dos reis,2023-08-27,28
+angra dos reis,2023-09-03,21
+angra dos reis,2023-09-10,50
+angra dos reis,2023-09-17,48
+angra dos reis,2023-09-24,43
+angra dos reis,2023-10-01,44
+angra dos reis,2023-10-08,62
+angra dos reis,2023-10-15,37
+angra dos reis,2023-10-22,35
+angra dos reis,2023-10-29,38
+angra dos reis,2023-11-05,34
+angra dos reis,2023-11-12,51
+angra dos reis,2023-11-19,52
+angra dos reis,2023-11-26,67
+angra dos reis,2023-12-03,39
+angra dos reis,2023-12-10,77
+angra dos reis,2023-12-17,47
+angra dos reis,2023-12-24,93
+aperibe,2023-01-01,1
+aperibe,2023-01-08,1
+aperibe,2023-01-15,0
+aperibe,2023-01-22,2
+aperibe,2023-01-29,0
+aperibe,2023-02-05,0
+aperibe,2023-02-12,0
+aperibe,2023-02-19,0
+aperibe,2023-02-26,2
+aperibe,2023-03-05,2
+aperibe,2023-03-12,0
+aperibe,2023-03-19,0
+aperibe,2023-03-26,0
+aperibe,2023-04-02,0
+aperibe,2023-04-09,0
+aperibe,2023-04-16,1
+aperibe,2023-04-23,0
+aperibe,2023-04-30,2
+aperibe,2023-05-07,0
+aperibe,2023-05-14,0
+aperibe,2023-05-21,0
+aperibe,2023-05-28,0
+aperibe,2023-06-04,0
+aperibe,2023-06-11,0
+aperibe,2023-06-18,1
+aperibe,2023-06-25,0
+aperibe,2023-07-02,0
+aperibe,2023-07-09,0
+aperibe,2023-07-16,0
+aperibe,2023-07-23,0
+aperibe,2023-07-30,0
+aperibe,2023-08-06,0
+aperibe,2023-08-13,0
+aperibe,2023-08-20,0
+aperibe,2023-08-27,0
+aperibe,2023-09-03,0
+aperibe,2023-09-10,0
+aperibe,2023-09-17,0
+aperibe,2023-09-24,0
+aperibe,2023-10-01,0
+aperibe,2023-10-08,0
+aperibe,2023-10-15,0
+aperibe,2023-10-22,0
+aperibe,2023-10-29,0
+aperibe,2023-11-05,0
+aperibe,2023-11-12,0
+aperibe,2023-11-19,0
+aperibe,2023-11-26,0
+aperibe,2023-12-03,0
+aperibe,2023-12-10,2
+aperibe,2023-12-17,1
+aperibe,2023-12-24,1
+araruama,2023-01-01,1
+araruama,2023-01-08,0
+araruama,2023-01-15,0
+araruama,2023-01-22,0
+araruama,2023-01-29,0
+araruama,2023-02-05,1
+araruama,2023-02-12,1
+araruama,2023-02-19,1
+araruama,2023-02-26,2
+araruama,2023-03-05,2
+araruama,2023-03-12,3
+araruama,2023-03-19,2
+araruama,2023-03-26,1
+araruama,2023-04-02,0
+araruama,2023-04-09,1
+araruama,2023-04-16,1
+araruama,2023-04-23,0
+araruama,2023-04-30,0
+araruama,2023-05-07,1
+araruama,2023-05-14,1
+araruama,2023-05-21,2
+araruama,2023-05-28,0
+araruama,2023-06-04,2
+araruama,2023-06-11,5
+araruama,2023-06-18,5
+araruama,2023-06-25,4
+araruama,2023-07-02,3
+araruama,2023-07-09,6
+araruama,2023-07-16,1
+araruama,2023-07-23,1
+araruama,2023-07-30,2
+araruama,2023-08-06,0
+araruama,2023-08-13,2
+araruama,2023-08-20,0
+araruama,2023-08-27,1
+araruama,2023-09-03,0
+araruama,2023-09-10,1
+araruama,2023-09-17,1
+araruama,2023-09-24,0
+araruama,2023-10-01,3
+araruama,2023-10-08,4
+araruama,2023-10-15,4
+araruama,2023-10-22,1
+araruama,2023-10-29,0
+araruama,2023-11-05,1
+araruama,2023-11-12,2
+araruama,2023-11-19,1
+araruama,2023-11-26,13
+araruama,2023-12-03,8
+araruama,2023-12-10,15
+araruama,2023-12-17,5
+araruama,2023-12-24,6
+areal,2023-01-01,0
+areal,2023-01-08,0
+areal,2023-01-15,0
+areal,2023-01-22,0
+areal,2023-01-29,0
+areal,2023-02-05,0
+areal,2023-02-12,0
+areal,2023-02-19,0
+areal,2023-02-26,0
+areal,2023-03-05,0
+areal,2023-03-12,1
+areal,2023-03-19,1
+areal,2023-03-26,0
+areal,2023-04-02,1
+areal,2023-04-09,0
+areal,2023-04-16,0
+areal,2023-04-23,0
+areal,2023-04-30,0
+areal,2023-05-07,0
+areal,2023-05-14,0
+areal,2023-05-21,0
+areal,2023-05-28,0
+areal,2023-06-04,0
+areal,2023-06-11,1
+areal,2023-06-18,1
+areal,2023-06-25,2
+areal,2023-07-02,0
+areal,2023-07-09,0
+areal,2023-07-16,0
+areal,2023-07-23,0
+areal,2023-07-30,0
+areal,2023-08-06,0
+areal,2023-08-13,0
+areal,2023-08-20,0
+areal,2023-08-27,0
+areal,2023-09-03,0
+areal,2023-09-10,0
+areal,2023-09-17,0
+areal,2023-09-24,0
+areal,2023-10-01,0
+areal,2023-10-08,0
+areal,2023-10-15,0
+areal,2023-10-22,0
+areal,2023-10-29,0
+areal,2023-11-05,0
+areal,2023-11-12,1
+areal,2023-11-19,0
+areal,2023-11-26,0
+areal,2023-12-03,0
+areal,2023-12-10,0
+areal,2023-12-17,1
+areal,2023-12-24,0
+armacao dos buzios,2023-01-01,0
+armacao dos buzios,2023-01-08,2
+armacao dos buzios,2023-01-15,0
+armacao dos buzios,2023-01-22,3
+armacao dos buzios,2023-01-29,0
+armacao dos buzios,2023-02-05,3
+armacao dos buzios,2023-02-12,0
+armacao dos buzios,2023-02-19,2
+armacao dos buzios,2023-02-26,5
+armacao dos buzios,2023-03-05,7
+armacao dos buzios,2023-03-12,14
+armacao dos buzios,2023-03-19,16
+armacao dos buzios,2023-03-26,35
+armacao dos buzios,2023-04-02,36
+armacao dos buzios,2023-04-09,34
+armacao dos buzios,2023-04-16,53
+armacao dos buzios,2023-04-23,42
+armacao dos buzios,2023-04-30,37
+armacao dos buzios,2023-05-07,28
+armacao dos buzios,2023-05-14,37
+armacao dos buzios,2023-05-21,26
+armacao dos buzios,2023-05-28,38
+armacao dos buzios,2023-06-04,44
+armacao dos buzios,2023-06-11,45
+armacao dos buzios,2023-06-18,27
+armacao dos buzios,2023-06-25,28
+armacao dos buzios,2023-07-02,7
+armacao dos buzios,2023-07-09,19
+armacao dos buzios,2023-07-16,11
+armacao dos buzios,2023-07-23,12
+armacao dos buzios,2023-07-30,7
+armacao dos buzios,2023-08-06,13
+armacao dos buzios,2023-08-13,11
+armacao dos buzios,2023-08-20,14
+armacao dos buzios,2023-08-27,15
+armacao dos buzios,2023-09-03,16
+armacao dos buzios,2023-09-10,15
+armacao dos buzios,2023-09-17,4
+armacao dos buzios,2023-09-24,2
+armacao dos buzios,2023-10-01,2
+armacao dos buzios,2023-10-08,7
+armacao dos buzios,2023-10-15,2
+armacao dos buzios,2023-10-22,0
+armacao dos buzios,2023-10-29,0
+armacao dos buzios,2023-11-05,11
+armacao dos buzios,2023-11-12,11
+armacao dos buzios,2023-11-19,1
+armacao dos buzios,2023-11-26,0
+armacao dos buzios,2023-12-03,0
+armacao dos buzios,2023-12-10,0
+armacao dos buzios,2023-12-17,0
+armacao dos buzios,2023-12-24,3
+arraial do cabo,2023-01-01,0
+arraial do cabo,2023-01-08,0
+arraial do cabo,2023-01-15,0
+arraial do cabo,2023-01-22,2
+arraial do cabo,2023-01-29,2
+arraial do cabo,2023-02-05,1
+arraial do cabo,2023-02-12,1
+arraial do cabo,2023-02-19,0
+arraial do cabo,2023-02-26,1
+arraial do cabo,2023-03-05,1
+arraial do cabo,2023-03-12,1
+arraial do cabo,2023-03-19,2
+arraial do cabo,2023-03-26,1
+arraial do cabo,2023-04-02,2
+arraial do cabo,2023-04-09,0
+arraial do cabo,2023-04-16,1
+arraial do cabo,2023-04-23,4
+arraial do cabo,2023-04-30,3
+arraial do cabo,2023-05-07,0
+arraial do cabo,2023-05-14,7
+arraial do cabo,2023-05-21,9
+arraial do cabo,2023-05-28,8
+arraial do cabo,2023-06-04,10
+arraial do cabo,2023-06-11,3
+arraial do cabo,2023-06-18,6
+arraial do cabo,2023-06-25,2
+arraial do cabo,2023-07-02,4
+arraial do cabo,2023-07-09,4
+arraial do cabo,2023-07-16,6
+arraial do cabo,2023-07-23,1
+arraial do cabo,2023-07-30,6
+arraial do cabo,2023-08-06,3
+arraial do cabo,2023-08-13,2
+arraial do cabo,2023-08-20,4
+arraial do cabo,2023-08-27,6
+arraial do cabo,2023-09-03,5
+arraial do cabo,2023-09-10,1
+arraial do cabo,2023-09-17,4
+arraial do cabo,2023-09-24,3
+arraial do cabo,2023-10-01,0
+arraial do cabo,2023-10-08,2
+arraial do cabo,2023-10-15,0
+arraial do cabo,2023-10-22,0
+arraial do cabo,2023-10-29,1
+arraial do cabo,2023-11-05,4
+arraial do cabo,2023-11-12,1
+arraial do cabo,2023-11-19,1
+arraial do cabo,2023-11-26,2
+arraial do cabo,2023-12-03,3
+arraial do cabo,2023-12-10,0
+arraial do cabo,2023-12-17,0
+arraial do cabo,2023-12-24,0
+barra do pirai,2023-01-01,1
+barra do pirai,2023-01-08,0
+barra do pirai,2023-01-15,0
+barra do pirai,2023-01-22,0
+barra do pirai,2023-01-29,2
+barra do pirai,2023-02-05,0
+barra do pirai,2023-02-12,0
+barra do pirai,2023-02-19,0
+barra do pirai,2023-02-26,1
+barra do pirai,2023-03-05,0
+barra do pirai,2023-03-12,1
+barra do pirai,2023-03-19,1
+barra do pirai,2023-03-26,3
+barra do pirai,2023-04-02,5
+barra do pirai,2023-04-09,2
+barra do pirai,2023-04-16,3
+barra do pirai,2023-04-23,1
+barra do pirai,2023-04-30,3
+barra do pirai,2023-05-07,0
+barra do pirai,2023-05-14,1
+barra do pirai,2023-05-21,4
+barra do pirai,2023-05-28,1
+barra do pirai,2023-06-04,0
+barra do pirai,2023-06-11,1
+barra do pirai,2023-06-18,2
+barra do pirai,2023-06-25,0
+barra do pirai,2023-07-02,1
+barra do pirai,2023-07-09,0
+barra do pirai,2023-07-16,0
+barra do pirai,2023-07-23,0
+barra do pirai,2023-07-30,0
+barra do pirai,2023-08-06,1
+barra do pirai,2023-08-13,2
+barra do pirai,2023-08-20,0
+barra do pirai,2023-08-27,1
+barra do pirai,2023-09-03,0
+barra do pirai,2023-09-10,0
+barra do pirai,2023-09-17,1
+barra do pirai,2023-09-24,0
+barra do pirai,2023-10-01,0
+barra do pirai,2023-10-08,0
+barra do pirai,2023-10-15,1
+barra do pirai,2023-10-22,1
+barra do pirai,2023-10-29,0
+barra do pirai,2023-11-05,0
+barra do pirai,2023-11-12,1
+barra do pirai,2023-11-19,6
+barra do pirai,2023-11-26,6
+barra do pirai,2023-12-03,19
+barra do pirai,2023-12-10,7
+barra do pirai,2023-12-17,4
+barra do pirai,2023-12-24,1
+barra mansa,2023-01-01,2
+barra mansa,2023-01-08,2
+barra mansa,2023-01-15,1
+barra mansa,2023-01-22,2
+barra mansa,2023-03-12,10
+barra mansa,2023-03-19,8
+barra mansa,2023-03-26,10
+barra mansa,2023-04-02,9
+barra mansa,2023-04-09,13
+barra mansa,2023-04-16,7
+barra mansa,2023-04-23,7
+barra mansa,2023-04-30,8
+barra mansa,2023-05-28,2
+barra mansa,2023-06-04,0
+barra mansa,2023-06-11,1
+barra mansa,2023-06-18,2
+barra mansa,2023-06-25,1
+barra mansa,2023-07-02,0
+barra mansa,2023-07-09,1
+barra mansa,2023-07-16,1
+barra mansa,2023-07-23,0
+barra mansa,2023-07-30,0
+barra mansa,2023-08-06,0
+barra mansa,2023-08-13,1
+barra mansa,2023-08-20,0
+barra mansa,2023-08-27,0
+barra mansa,2023-09-03,1
+barra mansa,2023-09-10,0
+barra mansa,2023-09-17,2
+barra mansa,2023-09-24,0
+barra mansa,2023-10-01,0
+barra mansa,2023-10-08,0
+barra mansa,2023-10-15,0
+barra mansa,2023-10-22,1
+barra mansa,2023-10-29,0
+barra mansa,2023-11-05,0
+barra mansa,2023-11-12,0
+barra mansa,2023-11-19,1
+barra mansa,2023-11-26,0
+barra mansa,2023-12-03,2
+barra mansa,2023-12-10,3
+barra mansa,2023-12-17,0
+barra mansa,2023-12-24,2
+belford roxo,2023-01-01,26
+belford roxo,2023-01-08,20
+belford roxo,2023-01-15,32
+belford roxo,2023-01-22,38
+belford roxo,2023-01-29,22
+belford roxo,2023-02-05,62
+belford roxo,2023-02-12,66
+belford roxo,2023-02-19,37
+belford roxo,2023-02-26,58
+belford roxo,2023-03-05,46
+belford roxo,2023-03-12,63
+belford roxo,2023-03-19,83
+belford roxo,2023-03-26,47
+belford roxo,2023-04-02,43
+belford roxo,2023-04-09,58
+belford roxo,2023-04-16,46
+belford roxo,2023-04-23,30
+belford roxo,2023-04-30,57
+belford roxo,2023-05-07,24
+belford roxo,2023-05-14,21
+belford roxo,2023-05-21,11
+belford roxo,2023-05-28,22
+belford roxo,2023-06-04,27
+belford roxo,2023-06-11,19
+belford roxo,2023-06-18,22
+belford roxo,2023-06-25,4
+belford roxo,2023-07-02,5
+belford roxo,2023-07-09,9
+belford roxo,2023-07-16,9
+belford roxo,2023-07-23,5
+belford roxo,2023-07-30,3
+belford roxo,2023-08-06,4
+belford roxo,2023-08-13,2
+belford roxo,2023-08-20,9
+belford roxo,2023-08-27,1
+belford roxo,2023-09-03,1
+belford roxo,2023-09-10,7
+belford roxo,2023-09-17,2
+belford roxo,2023-09-24,8
+belford roxo,2023-10-01,1
+belford roxo,2023-10-08,2
+belford roxo,2023-10-15,3
+belford roxo,2023-10-22,5
+belford roxo,2023-10-29,9
+belford roxo,2023-11-05,6
+belford roxo,2023-11-12,7
+belford roxo,2023-11-19,4
+belford roxo,2023-11-26,11
+belford roxo,2023-12-03,15
+belford roxo,2023-12-10,9
+belford roxo,2023-12-17,10
+belford roxo,2023-12-24,21
+bom jardim,2023-01-01,0
+bom jardim,2023-01-08,0
+bom jardim,2023-01-15,0
+bom jardim,2023-01-22,0
+bom jardim,2023-01-29,1
+bom jardim,2023-02-05,0
+bom jardim,2023-02-12,0
+bom jardim,2023-02-19,0
+bom jardim,2023-02-26,0
+bom jardim,2023-03-05,0
+bom jardim,2023-03-12,0
+bom jardim,2023-03-19,0
+bom jardim,2023-03-26,0
+bom jardim,2023-04-02,0
+bom jardim,2023-04-09,0
+bom jardim,2023-04-16,1
+bom jardim,2023-04-23,0
+bom jardim,2023-04-30,0
+bom jardim,2023-05-07,0
+bom jardim,2023-05-14,0
+bom jardim,2023-05-21,1
+bom jardim,2023-05-28,2
+bom jardim,2023-06-04,0
+bom jardim,2023-06-11,0
+bom jardim,2023-06-18,0
+bom jardim,2023-06-25,0
+bom jardim,2023-07-02,0
+bom jardim,2023-07-09,0
+bom jardim,2023-07-16,0
+bom jardim,2023-07-23,0
+bom jardim,2023-07-30,0
+bom jardim,2023-08-06,0
+bom jardim,2023-08-13,0
+bom jardim,2023-08-20,0
+bom jardim,2023-08-27,0
+bom jardim,2023-09-03,0
+bom jardim,2023-09-10,0
+bom jardim,2023-09-17,0
+bom jardim,2023-09-24,0
+bom jardim,2023-10-01,0
+bom jardim,2023-10-08,0
+bom jardim,2023-10-15,0
+bom jardim,2023-10-22,0
+bom jardim,2023-10-29,0
+bom jardim,2023-11-05,0
+bom jardim,2023-11-12,0
+bom jardim,2023-11-19,0
+bom jardim,2023-11-26,0
+bom jardim,2023-12-03,0
+bom jardim,2023-12-10,0
+bom jardim,2023-12-17,0
+bom jardim,2023-12-24,0
+bom jesus do itabapoana,2023-01-01,0
+bom jesus do itabapoana,2023-01-08,1
+bom jesus do itabapoana,2023-01-15,3
+bom jesus do itabapoana,2023-01-22,7
+bom jesus do itabapoana,2023-01-29,5
+bom jesus do itabapoana,2023-02-05,21
+bom jesus do itabapoana,2023-02-12,18
+bom jesus do itabapoana,2023-02-19,16
+bom jesus do itabapoana,2023-02-26,18
+bom jesus do itabapoana,2023-03-05,31
+bom jesus do itabapoana,2023-03-12,90
+bom jesus do itabapoana,2023-03-19,81
+bom jesus do itabapoana,2023-03-26,100
+bom jesus do itabapoana,2023-04-02,94
+bom jesus do itabapoana,2023-04-09,86
+bom jesus do itabapoana,2023-04-16,51
+bom jesus do itabapoana,2023-04-23,51
+bom jesus do itabapoana,2023-04-30,47
+bom jesus do itabapoana,2023-05-07,55
+bom jesus do itabapoana,2023-05-14,63
+bom jesus do itabapoana,2023-05-21,27
+bom jesus do itabapoana,2023-05-28,23
+bom jesus do itabapoana,2023-06-04,26
+bom jesus do itabapoana,2023-06-11,18
+bom jesus do itabapoana,2023-06-18,18
+bom jesus do itabapoana,2023-06-25,9
+bom jesus do itabapoana,2023-07-02,13
+bom jesus do itabapoana,2023-07-09,9
+bom jesus do itabapoana,2023-07-16,12
+bom jesus do itabapoana,2023-07-23,7
+bom jesus do itabapoana,2023-07-30,1
+bom jesus do itabapoana,2023-08-06,3
+bom jesus do itabapoana,2023-08-13,5
+bom jesus do itabapoana,2023-08-20,1
+bom jesus do itabapoana,2023-08-27,1
+bom jesus do itabapoana,2023-09-03,0
+bom jesus do itabapoana,2023-09-10,2
+bom jesus do itabapoana,2023-09-17,0
+bom jesus do itabapoana,2023-09-24,1
+bom jesus do itabapoana,2023-10-01,0
+bom jesus do itabapoana,2023-10-08,1
+bom jesus do itabapoana,2023-10-15,4
+bom jesus do itabapoana,2023-10-22,2
+bom jesus do itabapoana,2023-10-29,1
+bom jesus do itabapoana,2023-11-05,3
+bom jesus do itabapoana,2023-11-12,3
+bom jesus do itabapoana,2023-11-19,6
+bom jesus do itabapoana,2023-11-26,8
+bom jesus do itabapoana,2023-12-03,14
+bom jesus do itabapoana,2023-12-10,11
+bom jesus do itabapoana,2023-12-17,15
+bom jesus do itabapoana,2023-12-24,15
+cabo frio,2023-01-01,8
+cabo frio,2023-01-08,4
+cabo frio,2023-01-15,11
+cabo frio,2023-01-22,20
+cabo frio,2023-01-29,8
+cabo frio,2023-02-05,11
+cabo frio,2023-02-12,7
+cabo frio,2023-02-19,9
+cabo frio,2023-02-26,10
+cabo frio,2023-03-05,11
+cabo frio,2023-03-12,6
+cabo frio,2023-03-19,9
+cabo frio,2023-03-26,18
+cabo frio,2023-04-02,10
+cabo frio,2023-04-09,27
+cabo frio,2023-04-16,12
+cabo frio,2023-04-23,8
+cabo frio,2023-04-30,20
+cabo frio,2023-05-07,26
+cabo frio,2023-05-14,15
+cabo frio,2023-05-21,22
+cabo frio,2023-05-28,18
+cabo frio,2023-06-04,16
+cabo frio,2023-06-11,13
+cabo frio,2023-06-18,13
+cabo frio,2023-06-25,15
+cabo frio,2023-07-02,9
+cabo frio,2023-07-09,8
+cabo frio,2023-07-16,8
+cabo frio,2023-07-23,6
+cabo frio,2023-07-30,12
+cabo frio,2023-08-06,10
+cabo frio,2023-08-13,7
+cabo frio,2023-08-20,5
+cabo frio,2023-08-27,4
+cabo frio,2023-09-03,7
+cabo frio,2023-09-10,5
+cabo frio,2023-09-17,9
+cabo frio,2023-09-24,13
+cabo frio,2023-10-01,10
+cabo frio,2023-10-08,7
+cabo frio,2023-10-15,11
+cabo frio,2023-10-22,7
+cabo frio,2023-10-29,8
+cabo frio,2023-11-05,5
+cabo frio,2023-11-12,5
+cabo frio,2023-11-19,4
+cabo frio,2023-11-26,8
+cabo frio,2023-12-03,4
+cabo frio,2023-12-10,8
+cabo frio,2023-12-17,4
+cabo frio,2023-12-24,4
+cachoeiras de macacu,2023-01-01,1
+cachoeiras de macacu,2023-01-08,3
+cachoeiras de macacu,2023-01-15,2
+cachoeiras de macacu,2023-01-22,9
+cachoeiras de macacu,2023-01-29,3
+cachoeiras de macacu,2023-02-05,11
+cachoeiras de macacu,2023-02-12,3
+cachoeiras de macacu,2023-02-19,7
+cachoeiras de macacu,2023-02-26,6
+cachoeiras de macacu,2023-03-05,6
+cachoeiras de macacu,2023-03-12,5
+cachoeiras de macacu,2023-03-19,19
+cachoeiras de macacu,2023-03-26,26
+cachoeiras de macacu,2023-04-02,13
+cachoeiras de macacu,2023-04-09,14
+cachoeiras de macacu,2023-04-16,9
+cachoeiras de macacu,2023-04-23,7
+cachoeiras de macacu,2023-04-30,4
+cachoeiras de macacu,2023-05-07,3
+cachoeiras de macacu,2023-05-14,11
+cachoeiras de macacu,2023-05-21,18
+cachoeiras de macacu,2023-05-28,7
+cachoeiras de macacu,2023-06-04,12
+cachoeiras de macacu,2023-06-11,5
+cachoeiras de macacu,2023-06-18,4
+cachoeiras de macacu,2023-06-25,7
+cachoeiras de macacu,2023-07-02,7
+cachoeiras de macacu,2023-07-09,1
+cachoeiras de macacu,2023-07-16,4
+cachoeiras de macacu,2023-07-23,1
+cachoeiras de macacu,2023-07-30,3
+cachoeiras de macacu,2023-08-06,1
+cachoeiras de macacu,2023-08-13,2
+cachoeiras de macacu,2023-08-20,2
+cachoeiras de macacu,2023-08-27,1
+cachoeiras de macacu,2023-09-03,0
+cachoeiras de macacu,2023-09-10,1
+cachoeiras de macacu,2023-09-17,2
+cachoeiras de macacu,2023-09-24,1
+cachoeiras de macacu,2023-10-01,5
+cachoeiras de macacu,2023-10-08,1
+cachoeiras de macacu,2023-10-15,1
+cachoeiras de macacu,2023-10-22,0
+cachoeiras de macacu,2023-10-29,5
+cachoeiras de macacu,2023-11-05,5
+cachoeiras de macacu,2023-11-12,6
+cachoeiras de macacu,2023-11-19,8
+cachoeiras de macacu,2023-11-26,20
+cachoeiras de macacu,2023-12-03,18
+cachoeiras de macacu,2023-12-10,20
+cachoeiras de macacu,2023-12-17,5
+cachoeiras de macacu,2023-12-24,9
+cambuci,2023-01-01,1
+cambuci,2023-01-08,0
+cambuci,2023-01-15,0
+cambuci,2023-01-22,1
+cambuci,2023-01-29,1
+cambuci,2023-02-05,1
+cambuci,2023-02-12,1
+cambuci,2023-02-19,0
+cambuci,2023-02-26,0
+cambuci,2023-03-05,1
+cambuci,2023-03-12,5
+cambuci,2023-03-19,4
+cambuci,2023-03-26,1
+cambuci,2023-04-02,5
+cambuci,2023-04-09,0
+cambuci,2023-04-16,0
+cambuci,2023-04-23,4
+cambuci,2023-04-30,0
+cambuci,2023-05-07,2
+cambuci,2023-05-14,0
+cambuci,2023-05-21,0
+cambuci,2023-05-28,0
+cambuci,2023-06-04,0
+cambuci,2023-06-11,0
+cambuci,2023-06-18,0
+cambuci,2023-06-25,1
+cambuci,2023-07-02,0
+cambuci,2023-07-09,0
+cambuci,2023-07-16,0
+cambuci,2023-07-23,0
+cambuci,2023-07-30,0
+cambuci,2023-08-06,0
+cambuci,2023-08-13,0
+cambuci,2023-08-20,0
+cambuci,2023-08-27,0
+cambuci,2023-09-03,0
+cambuci,2023-09-10,0
+cambuci,2023-09-17,0
+cambuci,2023-09-24,0
+cambuci,2023-10-01,2
+cambuci,2023-10-08,2
+cambuci,2023-10-15,0
+cambuci,2023-10-22,0
+cambuci,2023-10-29,0
+cambuci,2023-11-05,0
+cambuci,2023-11-12,0
+cambuci,2023-11-19,0
+cambuci,2023-11-26,0
+cambuci,2023-12-03,0
+cambuci,2023-12-10,0
+cambuci,2023-12-17,0
+cambuci,2023-12-24,9
+campos dos goytacazes,2023-01-01,78
+campos dos goytacazes,2023-01-08,92
+campos dos goytacazes,2023-01-15,79
+campos dos goytacazes,2023-01-22,117
+campos dos goytacazes,2023-01-29,153
+campos dos goytacazes,2023-02-05,184
+campos dos goytacazes,2023-02-12,155
+campos dos goytacazes,2023-02-19,195
+campos dos goytacazes,2023-02-26,304
+campos dos goytacazes,2023-03-05,394
+campos dos goytacazes,2023-03-12,498
+campos dos goytacazes,2023-03-19,346
+campos dos goytacazes,2023-03-26,274
+campos dos goytacazes,2023-04-02,378
+campos dos goytacazes,2023-04-09,393
+campos dos goytacazes,2023-04-16,241
+campos dos goytacazes,2023-04-23,243
+campos dos goytacazes,2023-04-30,242
+campos dos goytacazes,2023-05-07,209
+campos dos goytacazes,2023-05-14,181
+campos dos goytacazes,2023-05-21,204
+campos dos goytacazes,2023-05-28,139
+campos dos goytacazes,2023-06-04,176
+campos dos goytacazes,2023-06-11,207
+campos dos goytacazes,2023-06-18,207
+campos dos goytacazes,2023-06-25,180
+campos dos goytacazes,2023-07-02,161
+campos dos goytacazes,2023-07-09,101
+campos dos goytacazes,2023-07-16,93
+campos dos goytacazes,2023-07-23,98
+campos dos goytacazes,2023-07-30,68
+campos dos goytacazes,2023-08-06,81
+campos dos goytacazes,2023-08-13,88
+campos dos goytacazes,2023-08-20,78
+campos dos goytacazes,2023-08-27,51
+campos dos goytacazes,2023-09-03,68
+campos dos goytacazes,2023-09-10,85
+campos dos goytacazes,2023-09-17,77
+campos dos goytacazes,2023-09-24,63
+campos dos goytacazes,2023-10-01,77
+campos dos goytacazes,2023-10-08,77
+campos dos goytacazes,2023-10-15,117
+campos dos goytacazes,2023-10-22,96
+campos dos goytacazes,2023-10-29,93
+campos dos goytacazes,2023-11-05,112
+campos dos goytacazes,2023-11-12,88
+campos dos goytacazes,2023-11-19,135
+campos dos goytacazes,2023-11-26,108
+campos dos goytacazes,2023-12-03,65
+campos dos goytacazes,2023-12-10,61
+campos dos goytacazes,2023-12-17,49
+campos dos goytacazes,2023-12-24,89
+cantagalo,2023-01-01,1
+cantagalo,2023-01-08,0
+cantagalo,2023-01-15,0
+cantagalo,2023-01-22,2
+cantagalo,2023-01-29,0
+cantagalo,2023-02-05,0
+cantagalo,2023-02-12,0
+cantagalo,2023-02-19,0
+cantagalo,2023-02-26,1
+cantagalo,2023-03-05,0
+cantagalo,2023-03-12,0
+cantagalo,2023-03-19,0
+cantagalo,2023-03-26,1
+cantagalo,2023-04-02,0
+cantagalo,2023-04-09,3
+cantagalo,2023-04-16,1
+cantagalo,2023-04-23,3
+cantagalo,2023-04-30,0
+cantagalo,2023-05-07,1
+cantagalo,2023-05-14,0
+cantagalo,2023-05-21,1
+cantagalo,2023-05-28,0
+cantagalo,2023-06-04,0
+cantagalo,2023-06-11,0
+cantagalo,2023-06-18,0
+cantagalo,2023-06-25,0
+cantagalo,2023-07-02,0
+cantagalo,2023-07-09,1
+cantagalo,2023-07-16,0
+cantagalo,2023-07-23,0
+cantagalo,2023-07-30,0
+cantagalo,2023-08-06,0
+cantagalo,2023-08-13,0
+cantagalo,2023-08-20,0
+cantagalo,2023-08-27,0
+cantagalo,2023-09-03,0
+cantagalo,2023-09-10,0
+cantagalo,2023-09-17,0
+cantagalo,2023-09-24,0
+cantagalo,2023-10-01,0
+cantagalo,2023-10-08,0
+cantagalo,2023-10-15,0
+cantagalo,2023-10-22,0
+cantagalo,2023-10-29,0
+cantagalo,2023-11-05,0
+cantagalo,2023-11-12,0
+cantagalo,2023-11-19,0
+cantagalo,2023-11-26,0
+cantagalo,2023-12-03,5
+cantagalo,2023-12-10,5
+cantagalo,2023-12-17,2
+cantagalo,2023-12-24,11
+carapebus,2023-01-01,1
+carapebus,2023-01-08,3
+carapebus,2023-01-15,5
+carapebus,2023-01-22,8
+carapebus,2023-01-29,1
+carapebus,2023-02-05,0
+carapebus,2023-02-12,0
+carapebus,2023-02-19,2
+carapebus,2023-02-26,2
+carapebus,2023-03-05,1
+carapebus,2023-03-12,10
+carapebus,2023-03-19,8
+carapebus,2023-03-26,10
+carapebus,2023-04-02,2
+carapebus,2023-04-09,3
+carapebus,2023-04-16,0
+carapebus,2023-04-23,0
+carapebus,2023-04-30,3
+carapebus,2023-05-07,12
+carapebus,2023-05-14,12
+carapebus,2023-05-21,4
+carapebus,2023-05-28,8
+carapebus,2023-06-04,0
+carapebus,2023-06-11,0
+carapebus,2023-06-18,0
+carapebus,2023-06-25,1
+carapebus,2023-07-02,1
+carapebus,2023-07-09,0
+carapebus,2023-07-16,0
+carapebus,2023-07-23,1
+carapebus,2023-07-30,1
+carapebus,2023-08-06,0
+carapebus,2023-08-13,1
+carapebus,2023-08-20,3
+carapebus,2023-08-27,2
+carapebus,2023-09-03,2
+carapebus,2023-09-10,2
+carapebus,2023-09-17,2
+carapebus,2023-09-24,1
+carapebus,2023-10-01,2
+carapebus,2023-10-08,0
+carapebus,2023-10-15,0
+carapebus,2023-10-22,0
+carapebus,2023-10-29,1
+carapebus,2023-11-05,0
+carapebus,2023-11-12,3
+carapebus,2023-11-19,3
+carapebus,2023-11-26,4
+carapebus,2023-12-03,1
+carapebus,2023-12-10,1
+carapebus,2023-12-17,0
+carapebus,2023-12-24,0
+cardoso moreira,2023-01-01,0
+cardoso moreira,2023-01-08,0
+cardoso moreira,2023-01-15,1
+cardoso moreira,2023-01-22,0
+cardoso moreira,2023-01-29,0
+cardoso moreira,2023-02-05,1
+cardoso moreira,2023-02-12,0
+cardoso moreira,2023-02-19,0
+cardoso moreira,2023-02-26,0
+cardoso moreira,2023-03-05,6
+cardoso moreira,2023-03-12,4
+cardoso moreira,2023-03-19,1
+cardoso moreira,2023-03-26,4
+cardoso moreira,2023-04-02,2
+cardoso moreira,2023-04-09,2
+cardoso moreira,2023-04-16,2
+cardoso moreira,2023-04-23,0
+cardoso moreira,2023-04-30,1
+cardoso moreira,2023-05-07,0
+cardoso moreira,2023-05-14,2
+cardoso moreira,2023-05-21,0
+cardoso moreira,2023-05-28,1
+cardoso moreira,2023-06-04,0
+cardoso moreira,2023-06-11,0
+cardoso moreira,2023-06-18,1
+cardoso moreira,2023-06-25,0
+cardoso moreira,2023-07-02,0
+cardoso moreira,2023-07-09,0
+cardoso moreira,2023-07-16,1
+cardoso moreira,2023-07-23,0
+cardoso moreira,2023-07-30,1
+cardoso moreira,2023-08-06,1
+cardoso moreira,2023-08-13,0
+cardoso moreira,2023-08-20,0
+cardoso moreira,2023-08-27,0
+cardoso moreira,2023-09-03,1
+cardoso moreira,2023-09-10,1
+cardoso moreira,2023-09-17,0
+cardoso moreira,2023-09-24,0
+cardoso moreira,2023-10-01,1
+cardoso moreira,2023-10-08,0
+cardoso moreira,2023-10-15,0
+cardoso moreira,2023-10-22,0
+cardoso moreira,2023-10-29,0
+cardoso moreira,2023-11-05,0
+cardoso moreira,2023-11-12,2
+cardoso moreira,2023-11-19,0
+cardoso moreira,2023-11-26,0
+cardoso moreira,2023-12-03,0
+cardoso moreira,2023-12-10,0
+cardoso moreira,2023-12-17,0
+cardoso moreira,2023-12-24,0
+carmo,2023-01-01,0
+carmo,2023-01-08,1
+carmo,2023-01-15,1
+carmo,2023-01-22,0
+carmo,2023-01-29,0
+carmo,2023-02-05,1
+carmo,2023-02-12,0
+carmo,2023-02-19,0
+carmo,2023-02-26,0
+carmo,2023-03-05,0
+carmo,2023-03-12,1
+carmo,2023-03-19,1
+carmo,2023-03-26,2
+carmo,2023-04-02,2
+carmo,2023-04-09,11
+carmo,2023-04-16,3
+carmo,2023-04-23,3
+carmo,2023-04-30,4
+carmo,2023-05-07,2
+carmo,2023-05-14,5
+carmo,2023-05-21,2
+carmo,2023-05-28,3
+carmo,2023-06-04,0
+carmo,2023-06-11,7
+carmo,2023-06-18,6
+carmo,2023-06-25,1
+carmo,2023-07-02,1
+carmo,2023-07-09,2
+carmo,2023-07-16,3
+carmo,2023-07-23,1
+carmo,2023-07-30,0
+carmo,2023-08-06,0
+carmo,2023-08-13,2
+carmo,2023-08-20,2
+carmo,2023-08-27,2
+carmo,2023-09-03,0
+carmo,2023-09-10,1
+carmo,2023-09-17,1
+carmo,2023-09-24,0
+carmo,2023-10-01,0
+carmo,2023-10-08,1
+carmo,2023-10-15,2
+carmo,2023-10-22,2
+carmo,2023-10-29,1
+carmo,2023-11-05,2
+carmo,2023-11-12,0
+carmo,2023-11-19,3
+carmo,2023-11-26,2
+carmo,2023-12-03,5
+carmo,2023-12-10,6
+carmo,2023-12-17,7
+carmo,2023-12-24,1
+casimiro de abreu,2023-01-01,6
+casimiro de abreu,2023-01-08,7
+casimiro de abreu,2023-01-15,8
+casimiro de abreu,2023-01-22,8
+casimiro de abreu,2023-01-29,6
+casimiro de abreu,2023-02-05,4
+casimiro de abreu,2023-02-12,7
+casimiro de abreu,2023-02-19,8
+casimiro de abreu,2023-02-26,8
+casimiro de abreu,2023-03-05,20
+casimiro de abreu,2023-03-12,16
+casimiro de abreu,2023-03-19,21
+casimiro de abreu,2023-03-26,17
+casimiro de abreu,2023-04-02,18
+casimiro de abreu,2023-04-09,17
+casimiro de abreu,2023-04-16,25
+casimiro de abreu,2023-04-23,13
+casimiro de abreu,2023-04-30,21
+casimiro de abreu,2023-05-07,31
+casimiro de abreu,2023-05-14,17
+casimiro de abreu,2023-05-21,18
+casimiro de abreu,2023-05-28,22
+casimiro de abreu,2023-06-04,20
+casimiro de abreu,2023-06-11,18
+casimiro de abreu,2023-06-18,20
+casimiro de abreu,2023-06-25,13
+casimiro de abreu,2023-07-02,10
+casimiro de abreu,2023-07-09,7
+casimiro de abreu,2023-07-16,4
+casimiro de abreu,2023-07-23,2
+casimiro de abreu,2023-07-30,8
+casimiro de abreu,2023-08-06,6
+casimiro de abreu,2023-08-13,4
+casimiro de abreu,2023-08-20,14
+casimiro de abreu,2023-08-27,6
+casimiro de abreu,2023-09-03,8
+casimiro de abreu,2023-09-10,8
+casimiro de abreu,2023-09-17,6
+casimiro de abreu,2023-09-24,13
+casimiro de abreu,2023-10-01,5
+casimiro de abreu,2023-10-08,10
+casimiro de abreu,2023-10-15,19
+casimiro de abreu,2023-10-22,8
+casimiro de abreu,2023-10-29,11
+casimiro de abreu,2023-11-05,18
+casimiro de abreu,2023-11-12,7
+casimiro de abreu,2023-11-19,16
+casimiro de abreu,2023-11-26,16
+casimiro de abreu,2023-12-03,13
+casimiro de abreu,2023-12-10,17
+casimiro de abreu,2023-12-17,11
+casimiro de abreu,2023-12-24,15
+comendador levy gasparian,2023-01-01,0
+comendador levy gasparian,2023-01-08,0
+comendador levy gasparian,2023-01-15,0
+comendador levy gasparian,2023-01-22,0
+comendador levy gasparian,2023-01-29,0
+comendador levy gasparian,2023-02-05,0
+comendador levy gasparian,2023-02-12,0
+comendador levy gasparian,2023-02-19,0
+comendador levy gasparian,2023-02-26,0
+comendador levy gasparian,2023-03-05,0
+comendador levy gasparian,2023-03-12,0
+comendador levy gasparian,2023-03-19,0
+comendador levy gasparian,2023-03-26,0
+comendador levy gasparian,2023-04-02,1
+comendador levy gasparian,2023-04-09,0
+comendador levy gasparian,2023-04-16,0
+comendador levy gasparian,2023-04-23,1
+comendador levy gasparian,2023-04-30,2
+comendador levy gasparian,2023-05-07,1
+comendador levy gasparian,2023-05-14,1
+comendador levy gasparian,2023-05-21,1
+comendador levy gasparian,2023-05-28,0
+comendador levy gasparian,2023-06-04,0
+comendador levy gasparian,2023-06-11,0
+comendador levy gasparian,2023-06-18,0
+comendador levy gasparian,2023-06-25,0
+comendador levy gasparian,2023-07-02,0
+comendador levy gasparian,2023-07-09,0
+comendador levy gasparian,2023-07-16,0
+comendador levy gasparian,2023-07-23,0
+comendador levy gasparian,2023-07-30,0
+comendador levy gasparian,2023-08-06,0
+comendador levy gasparian,2023-08-13,0
+comendador levy gasparian,2023-08-20,0
+comendador levy gasparian,2023-08-27,0
+comendador levy gasparian,2023-09-03,0
+comendador levy gasparian,2023-09-10,0
+comendador levy gasparian,2023-09-17,0
+comendador levy gasparian,2023-09-24,0
+comendador levy gasparian,2023-10-01,0
+comendador levy gasparian,2023-10-08,0
+comendador levy gasparian,2023-10-15,1
+comendador levy gasparian,2023-10-22,1
+comendador levy gasparian,2023-10-29,0
+comendador levy gasparian,2023-11-05,0
+comendador levy gasparian,2023-11-12,2
+comendador levy gasparian,2023-11-19,4
+comendador levy gasparian,2023-11-26,4
+comendador levy gasparian,2023-12-03,8
+comendador levy gasparian,2023-12-10,7
+comendador levy gasparian,2023-12-17,0
+comendador levy gasparian,2023-12-24,1
+conceicao de macabu,2023-01-01,0
+conceicao de macabu,2023-01-08,0
+conceicao de macabu,2023-01-15,0
+conceicao de macabu,2023-01-22,1
+conceicao de macabu,2023-01-29,0
+conceicao de macabu,2023-02-05,0
+conceicao de macabu,2023-02-12,1
+conceicao de macabu,2023-02-19,0
+conceicao de macabu,2023-02-26,0
+conceicao de macabu,2023-03-05,1
+conceicao de macabu,2023-03-12,0
+conceicao de macabu,2023-03-19,1
+conceicao de macabu,2023-03-26,1
+conceicao de macabu,2023-04-02,1
+conceicao de macabu,2023-04-09,1
+conceicao de macabu,2023-04-16,0
+conceicao de macabu,2023-04-23,2
+conceicao de macabu,2023-04-30,0
+conceicao de macabu,2023-05-07,0
+conceicao de macabu,2023-05-14,1
+conceicao de macabu,2023-05-21,1
+conceicao de macabu,2023-05-28,1
+conceicao de macabu,2023-06-04,1
+conceicao de macabu,2023-06-11,0
+conceicao de macabu,2023-06-18,1
+conceicao de macabu,2023-06-25,0
+conceicao de macabu,2023-07-02,0
+conceicao de macabu,2023-07-09,0
+conceicao de macabu,2023-07-16,0
+conceicao de macabu,2023-07-23,1
+conceicao de macabu,2023-07-30,0
+conceicao de macabu,2023-08-06,0
+conceicao de macabu,2023-08-13,0
+conceicao de macabu,2023-08-20,0
+conceicao de macabu,2023-08-27,0
+conceicao de macabu,2023-09-03,0
+conceicao de macabu,2023-09-10,0
+conceicao de macabu,2023-09-17,1
+conceicao de macabu,2023-09-24,0
+conceicao de macabu,2023-10-01,2
+conceicao de macabu,2023-10-08,0
+conceicao de macabu,2023-10-15,1
+conceicao de macabu,2023-10-22,0
+conceicao de macabu,2023-10-29,0
+conceicao de macabu,2023-11-05,0
+conceicao de macabu,2023-11-12,1
+conceicao de macabu,2023-11-19,0
+conceicao de macabu,2023-11-26,1
+conceicao de macabu,2023-12-03,0
+conceicao de macabu,2023-12-10,0
+conceicao de macabu,2023-12-17,0
+conceicao de macabu,2023-12-24,0
+cordeiro,2023-01-01,2
+cordeiro,2023-01-08,0
+cordeiro,2023-01-15,1
+cordeiro,2023-01-22,0
+cordeiro,2023-01-29,1
+cordeiro,2023-02-05,2
+cordeiro,2023-02-12,0
+cordeiro,2023-02-19,0
+cordeiro,2023-02-26,0
+cordeiro,2023-03-05,0
+cordeiro,2023-03-12,3
+cordeiro,2023-03-19,0
+cordeiro,2023-03-26,1
+cordeiro,2023-04-02,0
+cordeiro,2023-04-09,1
+cordeiro,2023-04-16,6
+cordeiro,2023-04-23,2
+cordeiro,2023-04-30,1
+cordeiro,2023-05-07,2
+cordeiro,2023-05-14,0
+cordeiro,2023-05-21,1
+cordeiro,2023-05-28,1
+cordeiro,2023-06-04,0
+cordeiro,2023-06-11,1
+cordeiro,2023-06-18,0
+cordeiro,2023-06-25,0
+cordeiro,2023-07-02,0
+cordeiro,2023-07-09,1
+cordeiro,2023-07-16,0
+cordeiro,2023-07-23,1
+cordeiro,2023-07-30,0
+cordeiro,2023-08-06,0
+cordeiro,2023-08-13,0
+cordeiro,2023-08-20,0
+cordeiro,2023-08-27,1
+cordeiro,2023-09-03,0
+cordeiro,2023-09-10,3
+cordeiro,2023-09-17,0
+cordeiro,2023-09-24,0
+cordeiro,2023-10-01,0
+cordeiro,2023-10-08,1
+cordeiro,2023-10-15,0
+cordeiro,2023-10-22,2
+cordeiro,2023-10-29,1
+cordeiro,2023-11-05,0
+cordeiro,2023-11-12,0
+cordeiro,2023-11-19,1
+cordeiro,2023-11-26,1
+cordeiro,2023-12-03,2
+cordeiro,2023-12-10,3
+cordeiro,2023-12-17,4
+cordeiro,2023-12-24,11
+duas barras,2023-01-01,0
+duas barras,2023-01-08,0
+duas barras,2023-01-15,0
+duas barras,2023-01-22,0
+duas barras,2023-01-29,0
+duas barras,2023-02-05,0
+duas barras,2023-02-12,0
+duas barras,2023-02-19,0
+duas barras,2023-02-26,0
+duas barras,2023-03-05,0
+duas barras,2023-03-12,0
+duas barras,2023-03-19,0
+duas barras,2023-03-26,0
+duas barras,2023-04-02,0
+duas barras,2023-04-09,0
+duas barras,2023-04-16,1
+duas barras,2023-04-23,0
+duas barras,2023-04-30,0
+duas barras,2023-05-07,0
+duas barras,2023-05-14,1
+duas barras,2023-05-21,0
+duas barras,2023-05-28,0
+duas barras,2023-06-04,0
+duas barras,2023-06-11,0
+duas barras,2023-06-18,0
+duas barras,2023-06-25,0
+duas barras,2023-07-02,0
+duas barras,2023-07-09,0
+duas barras,2023-07-16,0
+duas barras,2023-07-23,0
+duas barras,2023-07-30,0
+duas barras,2023-08-06,0
+duas barras,2023-08-13,0
+duas barras,2023-08-20,0
+duas barras,2023-08-27,0
+duas barras,2023-09-03,0
+duas barras,2023-09-10,0
+duas barras,2023-09-17,0
+duas barras,2023-09-24,0
+duas barras,2023-10-01,0
+duas barras,2023-10-08,0
+duas barras,2023-10-15,0
+duas barras,2023-10-22,0
+duas barras,2023-10-29,0
+duas barras,2023-11-05,0
+duas barras,2023-11-12,0
+duas barras,2023-11-19,0
+duas barras,2023-11-26,0
+duas barras,2023-12-03,0
+duas barras,2023-12-10,0
+duas barras,2023-12-17,0
+duas barras,2023-12-24,0
+duque de caxias,2023-01-01,24
+duque de caxias,2023-01-08,23
+duque de caxias,2023-01-15,45
+duque de caxias,2023-01-22,44
+duque de caxias,2023-01-29,34
+duque de caxias,2023-02-05,50
+duque de caxias,2023-02-12,48
+duque de caxias,2023-02-19,59
+duque de caxias,2023-02-26,66
+duque de caxias,2023-03-05,100
+duque de caxias,2023-03-12,69
+duque de caxias,2023-03-19,159
+duque de caxias,2023-03-26,122
+duque de caxias,2023-04-02,79
+duque de caxias,2023-04-09,133
+duque de caxias,2023-04-16,115
+duque de caxias,2023-04-23,88
+duque de caxias,2023-04-30,126
+duque de caxias,2023-05-07,80
+duque de caxias,2023-05-14,56
+duque de caxias,2023-05-21,75
+duque de caxias,2023-05-28,70
+duque de caxias,2023-06-04,71
+duque de caxias,2023-06-11,72
+duque de caxias,2023-06-18,61
+duque de caxias,2023-06-25,40
+duque de caxias,2023-07-02,33
+duque de caxias,2023-07-09,19
+duque de caxias,2023-07-16,18
+duque de caxias,2023-07-23,19
+duque de caxias,2023-07-30,14
+duque de caxias,2023-08-06,15
+duque de caxias,2023-08-13,10
+duque de caxias,2023-08-20,15
+duque de caxias,2023-08-27,9
+duque de caxias,2023-09-03,6
+duque de caxias,2023-09-10,15
+duque de caxias,2023-09-17,11
+duque de caxias,2023-09-24,18
+duque de caxias,2023-10-01,9
+duque de caxias,2023-10-08,10
+duque de caxias,2023-10-15,11
+duque de caxias,2023-10-22,6
+duque de caxias,2023-10-29,7
+duque de caxias,2023-11-05,18
+duque de caxias,2023-11-12,13
+duque de caxias,2023-11-19,17
+duque de caxias,2023-11-26,30
+duque de caxias,2023-12-03,29
+duque de caxias,2023-12-10,28
+duque de caxias,2023-12-17,26
+duque de caxias,2023-12-24,53
+engenheiro paulo de frontin,2023-01-01,0
+engenheiro paulo de frontin,2023-01-08,0
+engenheiro paulo de frontin,2023-01-15,0
+engenheiro paulo de frontin,2023-01-22,0
+engenheiro paulo de frontin,2023-03-12,19
+engenheiro paulo de frontin,2023-03-19,23
+engenheiro paulo de frontin,2023-03-26,20
+engenheiro paulo de frontin,2023-04-02,10
+engenheiro paulo de frontin,2023-04-09,15
+engenheiro paulo de frontin,2023-04-16,6
+engenheiro paulo de frontin,2023-04-23,12
+engenheiro paulo de frontin,2023-04-30,3
+engenheiro paulo de frontin,2023-05-28,2
+engenheiro paulo de frontin,2023-06-04,5
+engenheiro paulo de frontin,2023-06-11,3
+engenheiro paulo de frontin,2023-06-18,2
+engenheiro paulo de frontin,2023-06-25,0
+engenheiro paulo de frontin,2023-07-02,0
+engenheiro paulo de frontin,2023-07-09,0
+engenheiro paulo de frontin,2023-07-16,1
+engenheiro paulo de frontin,2023-07-23,0
+engenheiro paulo de frontin,2023-07-30,0
+engenheiro paulo de frontin,2023-08-06,2
+engenheiro paulo de frontin,2023-08-13,1
+engenheiro paulo de frontin,2023-08-20,1
+engenheiro paulo de frontin,2023-08-27,0
+engenheiro paulo de frontin,2023-09-03,0
+engenheiro paulo de frontin,2023-09-10,1
+engenheiro paulo de frontin,2023-09-17,1
+engenheiro paulo de frontin,2023-09-24,0
+engenheiro paulo de frontin,2023-10-01,3
+engenheiro paulo de frontin,2023-10-08,0
+engenheiro paulo de frontin,2023-10-15,0
+engenheiro paulo de frontin,2023-10-22,1
+engenheiro paulo de frontin,2023-10-29,0
+engenheiro paulo de frontin,2023-11-05,5
+engenheiro paulo de frontin,2023-11-12,1
+engenheiro paulo de frontin,2023-11-19,5
+engenheiro paulo de frontin,2023-11-26,3
+engenheiro paulo de frontin,2023-12-03,0
+engenheiro paulo de frontin,2023-12-10,7
+engenheiro paulo de frontin,2023-12-17,2
+engenheiro paulo de frontin,2023-12-24,4
+guapimirim,2023-01-01,0
+guapimirim,2023-01-08,0
+guapimirim,2023-01-15,3
+guapimirim,2023-01-22,2
+guapimirim,2023-01-29,6
+guapimirim,2023-02-05,7
+guapimirim,2023-02-12,9
+guapimirim,2023-02-19,16
+guapimirim,2023-02-26,13
+guapimirim,2023-03-05,6
+guapimirim,2023-03-12,6
+guapimirim,2023-03-19,1
+guapimirim,2023-03-26,5
+guapimirim,2023-04-02,6
+guapimirim,2023-04-09,2
+guapimirim,2023-04-16,5
+guapimirim,2023-04-23,3
+guapimirim,2023-04-30,7
+guapimirim,2023-05-07,9
+guapimirim,2023-05-14,7
+guapimirim,2023-05-21,6
+guapimirim,2023-05-28,19
+guapimirim,2023-06-04,19
+guapimirim,2023-06-11,11
+guapimirim,2023-06-18,13
+guapimirim,2023-06-25,10
+guapimirim,2023-07-02,3
+guapimirim,2023-07-09,7
+guapimirim,2023-07-16,5
+guapimirim,2023-07-23,12
+guapimirim,2023-07-30,5
+guapimirim,2023-08-06,2
+guapimirim,2023-08-13,1
+guapimirim,2023-08-20,3
+guapimirim,2023-08-27,6
+guapimirim,2023-09-03,4
+guapimirim,2023-09-10,4
+guapimirim,2023-09-17,1
+guapimirim,2023-09-24,4
+guapimirim,2023-10-01,1
+guapimirim,2023-10-08,2
+guapimirim,2023-10-15,3
+guapimirim,2023-10-22,4
+guapimirim,2023-10-29,1
+guapimirim,2023-11-05,4
+guapimirim,2023-11-12,5
+guapimirim,2023-11-19,2
+guapimirim,2023-11-26,12
+guapimirim,2023-12-03,10
+guapimirim,2023-12-10,9
+guapimirim,2023-12-17,3
+guapimirim,2023-12-24,13
+iguaba grande,2023-01-01,10
+iguaba grande,2023-01-08,8
+iguaba grande,2023-01-15,14
+iguaba grande,2023-01-22,7
+iguaba grande,2023-01-29,7
+iguaba grande,2023-02-05,2
+iguaba grande,2023-02-12,1
+iguaba grande,2023-02-19,10
+iguaba grande,2023-02-26,31
+iguaba grande,2023-03-05,25
+iguaba grande,2023-03-12,11
+iguaba grande,2023-03-19,29
+iguaba grande,2023-03-26,33
+iguaba grande,2023-04-02,53
+iguaba grande,2023-04-09,32
+iguaba grande,2023-04-16,52
+iguaba grande,2023-04-23,47
+iguaba grande,2023-04-30,71
+iguaba grande,2023-05-07,56
+iguaba grande,2023-05-14,51
+iguaba grande,2023-05-21,39
+iguaba grande,2023-05-28,44
+iguaba grande,2023-06-04,35
+iguaba grande,2023-06-11,34
+iguaba grande,2023-06-18,35
+iguaba grande,2023-06-25,37
+iguaba grande,2023-07-02,32
+iguaba grande,2023-07-09,23
+iguaba grande,2023-07-16,28
+iguaba grande,2023-07-23,18
+iguaba grande,2023-07-30,16
+iguaba grande,2023-08-06,17
+iguaba grande,2023-08-13,14
+iguaba grande,2023-08-20,10
+iguaba grande,2023-08-27,8
+iguaba grande,2023-09-03,7
+iguaba grande,2023-09-10,12
+iguaba grande,2023-09-17,20
+iguaba grande,2023-09-24,19
+iguaba grande,2023-10-01,33
+iguaba grande,2023-10-08,14
+iguaba grande,2023-10-15,18
+iguaba grande,2023-10-22,18
+iguaba grande,2023-10-29,25
+iguaba grande,2023-11-05,24
+iguaba grande,2023-11-12,14
+iguaba grande,2023-11-19,17
+iguaba grande,2023-11-26,13
+iguaba grande,2023-12-03,21
+iguaba grande,2023-12-10,25
+iguaba grande,2023-12-17,21
+iguaba grande,2023-12-24,13
+itaborai,2023-01-01,7
+itaborai,2023-01-08,8
+itaborai,2023-01-15,8
+itaborai,2023-01-22,9
+itaborai,2023-01-29,6
+itaborai,2023-02-05,9
+itaborai,2023-02-12,11
+itaborai,2023-02-19,24
+itaborai,2023-02-26,24
+itaborai,2023-03-05,19
+itaborai,2023-03-12,17
+itaborai,2023-03-19,25
+itaborai,2023-03-26,22
+itaborai,2023-04-02,15
+itaborai,2023-04-09,29
+itaborai,2023-04-16,14
+itaborai,2023-04-23,17
+itaborai,2023-04-30,22
+itaborai,2023-05-07,18
+itaborai,2023-05-14,20
+itaborai,2023-05-21,17
+itaborai,2023-05-28,16
+itaborai,2023-06-04,18
+itaborai,2023-06-11,17
+itaborai,2023-06-18,20
+itaborai,2023-06-25,14
+itaborai,2023-07-02,25
+itaborai,2023-07-09,12
+itaborai,2023-07-16,14
+itaborai,2023-07-23,11
+itaborai,2023-07-30,18
+itaborai,2023-08-06,6
+itaborai,2023-08-13,20
+itaborai,2023-08-20,10
+itaborai,2023-08-27,19
+itaborai,2023-09-03,20
+itaborai,2023-09-10,17
+itaborai,2023-09-17,19
+itaborai,2023-09-24,16
+itaborai,2023-10-01,18
+itaborai,2023-10-08,14
+itaborai,2023-10-15,24
+itaborai,2023-10-22,24
+itaborai,2023-10-29,15
+itaborai,2023-11-05,12
+itaborai,2023-11-12,20
+itaborai,2023-11-19,15
+itaborai,2023-11-26,27
+itaborai,2023-12-03,29
+itaborai,2023-12-10,21
+itaborai,2023-12-17,25
+itaborai,2023-12-24,28
+itaguai,2023-01-01,20
+itaguai,2023-01-08,32
+itaguai,2023-01-15,15
+itaguai,2023-01-22,18
+itaguai,2023-03-12,5
+itaguai,2023-03-19,15
+itaguai,2023-03-26,4
+itaguai,2023-04-02,8
+itaguai,2023-04-09,6
+itaguai,2023-04-16,9
+itaguai,2023-04-23,5
+itaguai,2023-04-30,6
+itaguai,2023-05-28,7
+itaguai,2023-06-04,5
+itaguai,2023-06-11,8
+itaguai,2023-06-18,4
+itaguai,2023-06-25,8
+itaguai,2023-07-02,4
+itaguai,2023-07-09,3
+itaguai,2023-07-16,2
+itaguai,2023-07-23,4
+itaguai,2023-07-30,1
+itaguai,2023-08-06,1
+itaguai,2023-08-13,0
+itaguai,2023-08-20,3
+itaguai,2023-08-27,2
+itaguai,2023-09-03,2
+itaguai,2023-09-10,4
+itaguai,2023-09-17,8
+itaguai,2023-09-24,5
+itaguai,2023-10-01,5
+itaguai,2023-10-08,3
+itaguai,2023-10-15,8
+itaguai,2023-10-22,8
+itaguai,2023-10-29,10
+itaguai,2023-11-05,13
+itaguai,2023-11-12,11
+itaguai,2023-11-19,23
+itaguai,2023-11-26,19
+itaguai,2023-12-03,17
+itaguai,2023-12-10,19
+itaguai,2023-12-17,24
+itaguai,2023-12-24,19
+italva,2023-01-01,2
+italva,2023-01-08,4
+italva,2023-01-15,6
+italva,2023-01-22,8
+italva,2023-01-29,19
+italva,2023-02-05,14
+italva,2023-02-12,7
+italva,2023-02-19,20
+italva,2023-02-26,32
+italva,2023-03-05,15
+italva,2023-03-12,24
+italva,2023-03-19,31
+italva,2023-03-26,32
+italva,2023-04-02,25
+italva,2023-04-09,48
+italva,2023-04-16,23
+italva,2023-04-23,24
+italva,2023-04-30,26
+italva,2023-05-07,28
+italva,2023-05-14,28
+italva,2023-05-21,18
+italva,2023-05-28,18
+italva,2023-06-04,5
+italva,2023-06-11,6
+italva,2023-06-18,7
+italva,2023-06-25,4
+italva,2023-07-02,3
+italva,2023-07-09,3
+italva,2023-07-16,3
+italva,2023-07-23,5
+italva,2023-07-30,7
+italva,2023-08-06,6
+italva,2023-08-13,3
+italva,2023-08-20,4
+italva,2023-08-27,6
+italva,2023-09-03,9
+italva,2023-09-10,5
+italva,2023-09-17,4
+italva,2023-09-24,9
+italva,2023-10-01,5
+italva,2023-10-08,7
+italva,2023-10-15,8
+italva,2023-10-22,3
+italva,2023-10-29,10
+italva,2023-11-05,9
+italva,2023-11-12,6
+italva,2023-11-19,25
+italva,2023-11-26,8
+italva,2023-12-03,9
+italva,2023-12-10,11
+italva,2023-12-17,6
+italva,2023-12-24,6
+itaocara,2023-01-01,0
+itaocara,2023-01-08,0
+itaocara,2023-01-15,1
+itaocara,2023-01-22,0
+itaocara,2023-01-29,2
+itaocara,2023-02-05,3
+itaocara,2023-02-12,1
+itaocara,2023-02-19,0
+itaocara,2023-02-26,3
+itaocara,2023-03-05,3
+itaocara,2023-03-12,5
+itaocara,2023-03-19,5
+itaocara,2023-03-26,0
+itaocara,2023-04-02,3
+itaocara,2023-04-09,3
+itaocara,2023-04-16,0
+itaocara,2023-04-23,0
+itaocara,2023-04-30,1
+itaocara,2023-05-07,2
+itaocara,2023-05-14,0
+itaocara,2023-05-21,0
+itaocara,2023-05-28,0
+itaocara,2023-06-04,0
+itaocara,2023-06-11,1
+itaocara,2023-06-18,0
+itaocara,2023-06-25,0
+itaocara,2023-07-02,1
+itaocara,2023-07-09,0
+itaocara,2023-07-16,2
+itaocara,2023-07-23,1
+itaocara,2023-07-30,0
+itaocara,2023-08-06,0
+itaocara,2023-08-13,0
+itaocara,2023-08-20,0
+itaocara,2023-08-27,0
+itaocara,2023-09-03,0
+itaocara,2023-09-10,0
+itaocara,2023-09-17,1
+itaocara,2023-09-24,0
+itaocara,2023-10-01,0
+itaocara,2023-10-08,1
+itaocara,2023-10-15,0
+itaocara,2023-10-22,0
+itaocara,2023-10-29,0
+itaocara,2023-11-05,0
+itaocara,2023-11-12,0
+itaocara,2023-11-19,0
+itaocara,2023-11-26,0
+itaocara,2023-12-03,1
+itaocara,2023-12-10,4
+itaocara,2023-12-17,1
+itaocara,2023-12-24,6
+itaperuna,2023-01-01,33
+itaperuna,2023-01-08,60
+itaperuna,2023-01-15,83
+itaperuna,2023-01-22,73
+itaperuna,2023-01-29,178
+itaperuna,2023-02-05,264
+itaperuna,2023-02-12,148
+itaperuna,2023-02-19,187
+itaperuna,2023-02-26,249
+itaperuna,2023-03-05,201
+itaperuna,2023-03-12,212
+itaperuna,2023-03-19,234
+itaperuna,2023-03-26,175
+itaperuna,2023-04-02,155
+itaperuna,2023-04-09,172
+itaperuna,2023-04-16,131
+itaperuna,2023-04-23,104
+itaperuna,2023-04-30,121
+itaperuna,2023-05-07,79
+itaperuna,2023-05-14,70
+itaperuna,2023-05-21,49
+itaperuna,2023-05-28,43
+itaperuna,2023-06-04,52
+itaperuna,2023-06-11,41
+itaperuna,2023-06-18,61
+itaperuna,2023-06-25,38
+itaperuna,2023-07-02,20
+itaperuna,2023-07-09,25
+itaperuna,2023-07-16,17
+itaperuna,2023-07-23,18
+itaperuna,2023-07-30,13
+itaperuna,2023-08-06,19
+itaperuna,2023-08-13,14
+itaperuna,2023-08-20,21
+itaperuna,2023-08-27,11
+itaperuna,2023-09-03,17
+itaperuna,2023-09-10,19
+itaperuna,2023-09-17,31
+itaperuna,2023-09-24,20
+itaperuna,2023-10-01,32
+itaperuna,2023-10-08,17
+itaperuna,2023-10-15,49
+itaperuna,2023-10-22,25
+itaperuna,2023-10-29,21
+itaperuna,2023-11-05,19
+itaperuna,2023-11-12,12
+itaperuna,2023-11-19,14
+itaperuna,2023-11-26,8
+itaperuna,2023-12-03,11
+itaperuna,2023-12-10,10
+itaperuna,2023-12-17,8
+itaperuna,2023-12-24,12
+itatiaia,2023-01-01,0
+itatiaia,2023-01-08,0
+itatiaia,2023-01-15,0
+itatiaia,2023-01-22,0
+itatiaia,2023-01-29,1
+itatiaia,2023-02-05,4
+itatiaia,2023-02-12,3
+itatiaia,2023-02-19,3
+itatiaia,2023-02-26,8
+itatiaia,2023-03-05,9
+itatiaia,2023-03-12,11
+itatiaia,2023-03-19,17
+itatiaia,2023-03-26,11
+itatiaia,2023-04-02,28
+itatiaia,2023-04-09,11
+itatiaia,2023-04-16,22
+itatiaia,2023-04-23,37
+itatiaia,2023-04-30,35
+itatiaia,2023-05-07,19
+itatiaia,2023-05-14,9
+itatiaia,2023-05-21,20
+itatiaia,2023-05-28,18
+itatiaia,2023-06-04,16
+itatiaia,2023-06-11,17
+itatiaia,2023-06-18,4
+itatiaia,2023-06-25,4
+itatiaia,2023-07-02,4
+itatiaia,2023-07-09,10
+itatiaia,2023-07-16,4
+itatiaia,2023-07-23,4
+itatiaia,2023-07-30,0
+itatiaia,2023-08-06,2
+itatiaia,2023-08-13,9
+itatiaia,2023-08-20,4
+itatiaia,2023-08-27,2
+itatiaia,2023-09-03,0
+itatiaia,2023-09-10,3
+itatiaia,2023-09-17,1
+itatiaia,2023-09-24,0
+itatiaia,2023-10-01,0
+itatiaia,2023-10-08,1
+itatiaia,2023-10-15,4
+itatiaia,2023-10-22,4
+itatiaia,2023-10-29,7
+itatiaia,2023-11-05,3
+itatiaia,2023-11-12,19
+itatiaia,2023-11-19,7
+itatiaia,2023-11-26,17
+itatiaia,2023-12-03,44
+itatiaia,2023-12-10,112
+itatiaia,2023-12-17,44
+itatiaia,2023-12-24,60
+japeri,2023-01-01,0
+japeri,2023-01-08,1
+japeri,2023-01-15,1
+japeri,2023-01-22,0
+japeri,2023-01-29,0
+japeri,2023-02-05,0
+japeri,2023-02-12,0
+japeri,2023-02-19,0
+japeri,2023-02-26,0
+japeri,2023-03-05,0
+japeri,2023-03-12,0
+japeri,2023-03-19,0
+japeri,2023-03-26,0
+japeri,2023-04-02,0
+japeri,2023-04-09,0
+japeri,2023-04-16,2
+japeri,2023-04-23,0
+japeri,2023-04-30,0
+japeri,2023-05-07,0
+japeri,2023-05-14,1
+japeri,2023-05-21,1
+japeri,2023-05-28,1
+japeri,2023-06-04,0
+japeri,2023-06-11,0
+japeri,2023-06-18,0
+japeri,2023-06-25,0
+japeri,2023-07-02,1
+japeri,2023-07-09,0
+japeri,2023-07-16,0
+japeri,2023-07-23,0
+japeri,2023-07-30,1
+japeri,2023-08-06,3
+japeri,2023-08-13,0
+japeri,2023-08-20,1
+japeri,2023-08-27,0
+japeri,2023-09-03,0
+japeri,2023-09-10,0
+japeri,2023-09-17,0
+japeri,2023-09-24,0
+japeri,2023-10-01,0
+japeri,2023-10-08,0
+japeri,2023-10-15,0
+japeri,2023-10-22,0
+japeri,2023-10-29,0
+japeri,2023-11-05,0
+japeri,2023-11-12,1
+japeri,2023-11-19,1
+japeri,2023-11-26,6
+japeri,2023-12-03,3
+japeri,2023-12-10,5
+japeri,2023-12-17,0
+japeri,2023-12-24,10
+laje do muriae,2023-01-01,0
+laje do muriae,2023-01-08,0
+laje do muriae,2023-01-15,0
+laje do muriae,2023-01-22,0
+laje do muriae,2023-01-29,2
+laje do muriae,2023-02-05,0
+laje do muriae,2023-02-12,0
+laje do muriae,2023-02-19,4
+laje do muriae,2023-02-26,0
+laje do muriae,2023-03-05,0
+laje do muriae,2023-03-12,1
+laje do muriae,2023-03-19,3
+laje do muriae,2023-03-26,7
+laje do muriae,2023-04-02,5
+laje do muriae,2023-04-09,4
+laje do muriae,2023-04-16,4
+laje do muriae,2023-04-23,2
+laje do muriae,2023-04-30,1
+laje do muriae,2023-05-07,3
+laje do muriae,2023-05-14,3
+laje do muriae,2023-05-21,0
+laje do muriae,2023-05-28,1
+laje do muriae,2023-06-04,0
+laje do muriae,2023-06-11,0
+laje do muriae,2023-06-18,0
+laje do muriae,2023-06-25,0
+laje do muriae,2023-07-02,0
+laje do muriae,2023-07-09,0
+laje do muriae,2023-07-16,0
+laje do muriae,2023-07-23,0
+laje do muriae,2023-07-30,0
+laje do muriae,2023-08-06,0
+laje do muriae,2023-08-13,0
+laje do muriae,2023-08-20,0
+laje do muriae,2023-08-27,0
+laje do muriae,2023-09-03,0
+laje do muriae,2023-09-10,0
+laje do muriae,2023-09-17,0
+laje do muriae,2023-09-24,0
+laje do muriae,2023-10-01,0
+laje do muriae,2023-10-08,0
+laje do muriae,2023-10-15,0
+laje do muriae,2023-10-22,1
+laje do muriae,2023-10-29,0
+laje do muriae,2023-11-05,1
+laje do muriae,2023-11-12,0
+laje do muriae,2023-11-19,0
+laje do muriae,2023-11-26,0
+laje do muriae,2023-12-03,0
+laje do muriae,2023-12-10,0
+laje do muriae,2023-12-17,0
+laje do muriae,2023-12-24,0
+macae,2023-01-01,8
+macae,2023-01-08,16
+macae,2023-01-15,20
+macae,2023-01-22,17
+macae,2023-01-29,15
+macae,2023-02-05,18
+macae,2023-02-12,18
+macae,2023-02-19,24
+macae,2023-02-26,16
+macae,2023-03-05,18
+macae,2023-03-12,21
+macae,2023-03-19,27
+macae,2023-03-26,17
+macae,2023-04-02,17
+macae,2023-04-09,19
+macae,2023-04-16,6
+macae,2023-04-23,6
+macae,2023-04-30,13
+macae,2023-05-07,18
+macae,2023-05-14,24
+macae,2023-05-21,12
+macae,2023-05-28,15
+macae,2023-06-04,19
+macae,2023-06-11,21
+macae,2023-06-18,13
+macae,2023-06-25,17
+macae,2023-07-02,12
+macae,2023-07-09,8
+macae,2023-07-16,9
+macae,2023-07-23,15
+macae,2023-07-30,10
+macae,2023-08-06,13
+macae,2023-08-13,7
+macae,2023-08-20,5
+macae,2023-08-27,4
+macae,2023-09-03,2
+macae,2023-09-10,2
+macae,2023-09-17,2
+macae,2023-09-24,1
+macae,2023-10-01,1
+macae,2023-10-08,3
+macae,2023-10-15,5
+macae,2023-10-22,2
+macae,2023-10-29,4
+macae,2023-11-05,9
+macae,2023-11-12,16
+macae,2023-11-19,6
+macae,2023-11-26,8
+macae,2023-12-03,2
+macae,2023-12-10,1
+macae,2023-12-17,10
+macae,2023-12-24,15
+macuco,2023-01-01,0
+macuco,2023-01-08,0
+macuco,2023-01-15,0
+macuco,2023-01-22,0
+macuco,2023-01-29,0
+macuco,2023-02-05,0
+macuco,2023-02-12,4
+macuco,2023-02-19,1
+macuco,2023-02-26,5
+macuco,2023-03-05,3
+macuco,2023-03-12,8
+macuco,2023-03-19,10
+macuco,2023-03-26,16
+macuco,2023-04-02,12
+macuco,2023-04-09,23
+macuco,2023-04-16,14
+macuco,2023-04-23,13
+macuco,2023-04-30,19
+macuco,2023-05-07,28
+macuco,2023-05-14,25
+macuco,2023-05-21,10
+macuco,2023-05-28,7
+macuco,2023-06-04,9
+macuco,2023-06-11,10
+macuco,2023-06-18,3
+macuco,2023-06-25,0
+macuco,2023-07-02,1
+macuco,2023-07-09,0
+macuco,2023-07-16,0
+macuco,2023-07-23,0
+macuco,2023-07-30,0
+macuco,2023-08-06,0
+macuco,2023-08-13,0
+macuco,2023-08-20,0
+macuco,2023-08-27,0
+macuco,2023-09-03,0
+macuco,2023-09-10,0
+macuco,2023-09-17,0
+macuco,2023-09-24,0
+macuco,2023-10-01,0
+macuco,2023-10-08,0
+macuco,2023-10-15,0
+macuco,2023-10-22,0
+macuco,2023-10-29,0
+macuco,2023-11-05,0
+macuco,2023-11-12,0
+macuco,2023-11-19,0
+macuco,2023-11-26,0
+macuco,2023-12-03,0
+macuco,2023-12-10,0
+macuco,2023-12-17,0
+macuco,2023-12-24,0
+mage,2023-01-01,10
+mage,2023-01-08,6
+mage,2023-01-15,4
+mage,2023-01-22,9
+mage,2023-01-29,9
+mage,2023-02-05,8
+mage,2023-02-12,9
+mage,2023-02-19,4
+mage,2023-02-26,13
+mage,2023-03-05,27
+mage,2023-03-12,29
+mage,2023-03-19,11
+mage,2023-03-26,12
+mage,2023-04-02,19
+mage,2023-04-09,13
+mage,2023-04-16,7
+mage,2023-04-23,20
+mage,2023-04-30,28
+mage,2023-05-07,20
+mage,2023-05-14,11
+mage,2023-05-21,7
+mage,2023-05-28,8
+mage,2023-06-04,7
+mage,2023-06-11,2
+mage,2023-06-18,5
+mage,2023-06-25,6
+mage,2023-07-02,6
+mage,2023-07-09,0
+mage,2023-07-16,2
+mage,2023-07-23,2
+mage,2023-07-30,9
+mage,2023-08-06,6
+mage,2023-08-13,3
+mage,2023-08-20,3
+mage,2023-08-27,1
+mage,2023-09-03,4
+mage,2023-09-10,3
+mage,2023-09-17,1
+mage,2023-09-24,6
+mage,2023-10-01,9
+mage,2023-10-08,4
+mage,2023-10-15,6
+mage,2023-10-22,4
+mage,2023-10-29,11
+mage,2023-11-05,8
+mage,2023-11-12,7
+mage,2023-11-19,4
+mage,2023-11-26,12
+mage,2023-12-03,15
+mage,2023-12-10,25
+mage,2023-12-17,13
+mage,2023-12-24,7
+mangaratiba,2023-01-01,4
+mangaratiba,2023-01-08,0
+mangaratiba,2023-01-15,0
+mangaratiba,2023-01-22,2
+mangaratiba,2023-01-29,0
+mangaratiba,2023-02-05,4
+mangaratiba,2023-02-12,1
+mangaratiba,2023-02-19,2
+mangaratiba,2023-02-26,6
+mangaratiba,2023-03-05,8
+mangaratiba,2023-03-12,5
+mangaratiba,2023-03-19,5
+mangaratiba,2023-03-26,3
+mangaratiba,2023-04-02,8
+mangaratiba,2023-04-09,9
+mangaratiba,2023-04-16,19
+mangaratiba,2023-04-23,40
+mangaratiba,2023-04-30,62
+mangaratiba,2023-05-07,22
+mangaratiba,2023-05-14,35
+mangaratiba,2023-05-21,17
+mangaratiba,2023-05-28,11
+mangaratiba,2023-06-04,9
+mangaratiba,2023-06-11,5
+mangaratiba,2023-06-18,2
+mangaratiba,2023-06-25,7
+mangaratiba,2023-07-02,2
+mangaratiba,2023-07-09,1
+mangaratiba,2023-07-16,1
+mangaratiba,2023-07-23,1
+mangaratiba,2023-07-30,4
+mangaratiba,2023-08-06,1
+mangaratiba,2023-08-13,0
+mangaratiba,2023-08-20,1
+mangaratiba,2023-08-27,4
+mangaratiba,2023-09-03,2
+mangaratiba,2023-09-10,3
+mangaratiba,2023-09-17,4
+mangaratiba,2023-09-24,11
+mangaratiba,2023-10-01,8
+mangaratiba,2023-10-08,4
+mangaratiba,2023-10-15,5
+mangaratiba,2023-10-22,4
+mangaratiba,2023-10-29,14
+mangaratiba,2023-11-05,5
+mangaratiba,2023-11-12,3
+mangaratiba,2023-11-19,1
+mangaratiba,2023-11-26,9
+mangaratiba,2023-12-03,7
+mangaratiba,2023-12-10,19
+mangaratiba,2023-12-17,9
+mangaratiba,2023-12-24,14
+marica,2023-01-01,5
+marica,2023-01-08,1
+marica,2023-01-15,2
+marica,2023-01-22,3
+marica,2023-01-29,0
+marica,2023-02-05,2
+marica,2023-02-12,2
+marica,2023-02-19,2
+marica,2023-02-26,2
+marica,2023-03-05,6
+marica,2023-03-12,1
+marica,2023-03-19,1
+marica,2023-03-26,4
+marica,2023-04-02,3
+marica,2023-04-09,2
+marica,2023-04-16,5
+marica,2023-04-23,7
+marica,2023-04-30,3
+marica,2023-05-07,2
+marica,2023-05-14,3
+marica,2023-05-21,5
+marica,2023-05-28,0
+marica,2023-06-04,7
+marica,2023-06-11,1
+marica,2023-06-18,0
+marica,2023-06-25,3
+marica,2023-07-02,2
+marica,2023-07-09,1
+marica,2023-07-16,2
+marica,2023-07-23,3
+marica,2023-07-30,2
+marica,2023-08-06,1
+marica,2023-08-13,2
+marica,2023-08-20,0
+marica,2023-08-27,2
+marica,2023-09-03,4
+marica,2023-09-10,4
+marica,2023-09-17,1
+marica,2023-09-24,3
+marica,2023-10-01,0
+marica,2023-10-08,2
+marica,2023-10-15,2
+marica,2023-10-22,0
+marica,2023-10-29,0
+marica,2023-11-05,3
+marica,2023-11-12,0
+marica,2023-11-19,0
+marica,2023-11-26,0
+marica,2023-12-03,0
+marica,2023-12-10,0
+marica,2023-12-17,0
+marica,2023-12-24,8
+mendes,2023-01-01,0
+mendes,2023-01-08,0
+mendes,2023-01-15,0
+mendes,2023-01-22,0
+mendes,2023-03-12,23
+mendes,2023-03-19,13
+mendes,2023-03-26,21
+mendes,2023-04-02,16
+mendes,2023-04-09,19
+mendes,2023-04-16,14
+mendes,2023-04-23,20
+mendes,2023-04-30,16
+mendes,2023-05-28,1
+mendes,2023-06-04,0
+mendes,2023-06-11,4
+mendes,2023-06-18,2
+mendes,2023-06-25,0
+mendes,2023-07-02,0
+mendes,2023-07-09,0
+mendes,2023-07-16,0
+mendes,2023-07-23,0
+mendes,2023-07-30,0
+mendes,2023-08-06,0
+mendes,2023-08-13,0
+mendes,2023-08-20,0
+mendes,2023-08-27,0
+mendes,2023-09-03,0
+mendes,2023-09-10,0
+mendes,2023-09-17,0
+mendes,2023-09-24,0
+mendes,2023-10-01,0
+mendes,2023-10-08,0
+mendes,2023-10-15,0
+mendes,2023-10-22,0
+mendes,2023-10-29,0
+mendes,2023-11-05,0
+mendes,2023-11-12,0
+mendes,2023-11-19,0
+mendes,2023-11-26,1
+mendes,2023-12-03,0
+mendes,2023-12-10,0
+mendes,2023-12-17,1
+mendes,2023-12-24,2
+miguel pereira,2023-01-01,1
+miguel pereira,2023-01-08,0
+miguel pereira,2023-01-15,0
+miguel pereira,2023-01-22,0
+miguel pereira,2023-01-29,0
+miguel pereira,2023-02-05,0
+miguel pereira,2023-02-12,0
+miguel pereira,2023-02-19,1
+miguel pereira,2023-02-26,4
+miguel pereira,2023-03-05,2
+miguel pereira,2023-03-12,1
+miguel pereira,2023-03-19,4
+miguel pereira,2023-03-26,3
+miguel pereira,2023-04-02,8
+miguel pereira,2023-04-09,14
+miguel pereira,2023-04-16,28
+miguel pereira,2023-04-23,7
+miguel pereira,2023-04-30,3
+miguel pereira,2023-05-07,19
+miguel pereira,2023-05-14,15
+miguel pereira,2023-05-21,5
+miguel pereira,2023-05-28,4
+miguel pereira,2023-06-04,0
+miguel pereira,2023-06-11,1
+miguel pereira,2023-06-18,0
+miguel pereira,2023-06-25,0
+miguel pereira,2023-07-02,0
+miguel pereira,2023-07-09,0
+miguel pereira,2023-07-16,0
+miguel pereira,2023-07-23,0
+miguel pereira,2023-07-30,0
+miguel pereira,2023-08-06,0
+miguel pereira,2023-08-13,0
+miguel pereira,2023-08-20,1
+miguel pereira,2023-08-27,0
+miguel pereira,2023-09-03,0
+miguel pereira,2023-09-10,2
+miguel pereira,2023-09-17,0
+miguel pereira,2023-09-24,0
+miguel pereira,2023-10-01,0
+miguel pereira,2023-10-08,0
+miguel pereira,2023-10-15,0
+miguel pereira,2023-10-22,0
+miguel pereira,2023-10-29,0
+miguel pereira,2023-11-05,0
+miguel pereira,2023-11-12,0
+miguel pereira,2023-11-19,0
+miguel pereira,2023-11-26,0
+miguel pereira,2023-12-03,0
+miguel pereira,2023-12-10,1
+miguel pereira,2023-12-17,1
+miguel pereira,2023-12-24,4
+miracema,2023-01-01,1
+miracema,2023-01-08,0
+miracema,2023-01-15,2
+miracema,2023-01-22,0
+miracema,2023-01-29,1
+miracema,2023-02-05,1
+miracema,2023-02-12,1
+miracema,2023-02-19,5
+miracema,2023-02-26,5
+miracema,2023-03-05,13
+miracema,2023-03-12,6
+miracema,2023-03-19,6
+miracema,2023-03-26,8
+miracema,2023-04-02,7
+miracema,2023-04-09,11
+miracema,2023-04-16,1
+miracema,2023-04-23,3
+miracema,2023-04-30,9
+miracema,2023-05-07,6
+miracema,2023-05-14,2
+miracema,2023-05-21,0
+miracema,2023-05-28,0
+miracema,2023-06-04,0
+miracema,2023-06-11,1
+miracema,2023-06-18,2
+miracema,2023-06-25,0
+miracema,2023-07-02,0
+miracema,2023-07-09,2
+miracema,2023-07-16,0
+miracema,2023-07-23,0
+miracema,2023-07-30,0
+miracema,2023-08-06,0
+miracema,2023-08-13,0
+miracema,2023-08-20,0
+miracema,2023-08-27,0
+miracema,2023-09-03,0
+miracema,2023-09-10,0
+miracema,2023-09-17,0
+miracema,2023-09-24,0
+miracema,2023-10-01,0
+miracema,2023-10-08,0
+miracema,2023-10-15,0
+miracema,2023-10-22,2
+miracema,2023-10-29,0
+miracema,2023-11-05,2
+miracema,2023-11-12,1
+miracema,2023-11-19,6
+miracema,2023-11-26,3
+miracema,2023-12-03,7
+miracema,2023-12-10,10
+miracema,2023-12-17,2
+miracema,2023-12-24,7
+natividade,2023-01-01,0
+natividade,2023-01-08,0
+natividade,2023-01-15,1
+natividade,2023-01-22,3
+natividade,2023-01-29,0
+natividade,2023-02-05,2
+natividade,2023-02-12,2
+natividade,2023-02-19,1
+natividade,2023-02-26,0
+natividade,2023-03-05,15
+natividade,2023-03-12,16
+natividade,2023-03-19,39
+natividade,2023-03-26,67
+natividade,2023-04-02,59
+natividade,2023-04-09,89
+natividade,2023-04-16,73
+natividade,2023-04-23,87
+natividade,2023-04-30,70
+natividade,2023-05-07,42
+natividade,2023-05-14,42
+natividade,2023-05-21,27
+natividade,2023-05-28,14
+natividade,2023-06-04,22
+natividade,2023-06-11,18
+natividade,2023-06-18,19
+natividade,2023-06-25,15
+natividade,2023-07-02,11
+natividade,2023-07-09,6
+natividade,2023-07-16,10
+natividade,2023-07-23,4
+natividade,2023-07-30,8
+natividade,2023-08-06,6
+natividade,2023-08-13,3
+natividade,2023-08-20,2
+natividade,2023-08-27,4
+natividade,2023-09-03,1
+natividade,2023-09-10,1
+natividade,2023-09-17,0
+natividade,2023-09-24,0
+natividade,2023-10-01,1
+natividade,2023-10-08,1
+natividade,2023-10-15,14
+natividade,2023-10-22,15
+natividade,2023-10-29,1
+natividade,2023-11-05,3
+natividade,2023-11-12,2
+natividade,2023-11-19,23
+natividade,2023-11-26,30
+natividade,2023-12-03,9
+natividade,2023-12-10,14
+natividade,2023-12-17,3
+natividade,2023-12-24,1
+nilopolis,2023-01-01,0
+nilopolis,2023-01-08,0
+nilopolis,2023-01-15,0
+nilopolis,2023-01-22,0
+nilopolis,2023-01-29,0
+nilopolis,2023-02-05,2
+nilopolis,2023-02-12,3
+nilopolis,2023-02-19,2
+nilopolis,2023-02-26,3
+nilopolis,2023-03-05,6
+nilopolis,2023-03-12,1
+nilopolis,2023-03-19,1
+nilopolis,2023-03-26,2
+nilopolis,2023-04-02,0
+nilopolis,2023-04-09,1
+nilopolis,2023-04-16,0
+nilopolis,2023-04-23,0
+nilopolis,2023-04-30,1
+nilopolis,2023-05-07,0
+nilopolis,2023-05-14,0
+nilopolis,2023-05-21,1
+nilopolis,2023-05-28,3
+nilopolis,2023-06-04,0
+nilopolis,2023-06-11,1
+nilopolis,2023-06-18,0
+nilopolis,2023-06-25,3
+nilopolis,2023-07-02,1
+nilopolis,2023-07-09,1
+nilopolis,2023-07-16,1
+nilopolis,2023-07-23,2
+nilopolis,2023-07-30,0
+nilopolis,2023-08-06,2
+nilopolis,2023-08-13,0
+nilopolis,2023-08-20,1
+nilopolis,2023-08-27,0
+nilopolis,2023-09-03,0
+nilopolis,2023-09-10,3
+nilopolis,2023-09-17,0
+nilopolis,2023-09-24,1
+nilopolis,2023-10-01,0
+nilopolis,2023-10-08,0
+nilopolis,2023-10-15,0
+nilopolis,2023-10-22,0
+nilopolis,2023-10-29,1
+nilopolis,2023-11-05,0
+nilopolis,2023-11-12,0
+nilopolis,2023-11-19,0
+nilopolis,2023-11-26,2
+nilopolis,2023-12-03,0
+nilopolis,2023-12-10,0
+nilopolis,2023-12-17,0
+nilopolis,2023-12-24,0
+niteroi,2023-01-01,2
+niteroi,2023-01-08,1
+niteroi,2023-01-15,3
+niteroi,2023-01-22,1
+niteroi,2023-01-29,3
+niteroi,2023-02-05,1
+niteroi,2023-02-12,1
+niteroi,2023-02-19,0
+niteroi,2023-02-26,2
+niteroi,2023-03-05,6
+niteroi,2023-03-12,8
+niteroi,2023-03-19,20
+niteroi,2023-03-26,12
+niteroi,2023-04-02,9
+niteroi,2023-04-09,10
+niteroi,2023-04-16,7
+niteroi,2023-04-23,20
+niteroi,2023-04-30,14
+niteroi,2023-05-07,16
+niteroi,2023-05-14,11
+niteroi,2023-05-21,17
+niteroi,2023-05-28,9
+niteroi,2023-06-04,11
+niteroi,2023-06-11,9
+niteroi,2023-06-18,6
+niteroi,2023-06-25,5
+niteroi,2023-07-02,8
+niteroi,2023-07-09,4
+niteroi,2023-07-16,7
+niteroi,2023-07-23,9
+niteroi,2023-07-30,6
+niteroi,2023-08-06,6
+niteroi,2023-08-13,7
+niteroi,2023-08-20,2
+niteroi,2023-08-27,1
+niteroi,2023-09-03,2
+niteroi,2023-09-10,6
+niteroi,2023-09-17,5
+niteroi,2023-09-24,6
+niteroi,2023-10-01,7
+niteroi,2023-10-08,2
+niteroi,2023-10-15,7
+niteroi,2023-10-22,6
+niteroi,2023-10-29,2
+niteroi,2023-11-05,6
+niteroi,2023-11-12,5
+niteroi,2023-11-19,10
+niteroi,2023-11-26,7
+niteroi,2023-12-03,1
+niteroi,2023-12-10,1
+niteroi,2023-12-17,3
+niteroi,2023-12-24,13
+nova friburgo,2023-01-01,5
+nova friburgo,2023-01-08,12
+nova friburgo,2023-01-15,13
+nova friburgo,2023-01-22,17
+nova friburgo,2023-01-29,13
+nova friburgo,2023-02-05,12
+nova friburgo,2023-02-12,11
+nova friburgo,2023-02-19,17
+nova friburgo,2023-02-26,18
+nova friburgo,2023-03-05,27
+nova friburgo,2023-03-12,13
+nova friburgo,2023-03-19,30
+nova friburgo,2023-03-26,29
+nova friburgo,2023-04-02,24
+nova friburgo,2023-04-09,44
+nova friburgo,2023-04-16,48
+nova friburgo,2023-04-23,30
+nova friburgo,2023-04-30,38
+nova friburgo,2023-05-07,23
+nova friburgo,2023-05-14,19
+nova friburgo,2023-05-21,17
+nova friburgo,2023-05-28,17
+nova friburgo,2023-06-04,16
+nova friburgo,2023-06-11,26
+nova friburgo,2023-06-18,17
+nova friburgo,2023-06-25,20
+nova friburgo,2023-07-02,12
+nova friburgo,2023-07-09,15
+nova friburgo,2023-07-16,15
+nova friburgo,2023-07-23,8
+nova friburgo,2023-07-30,7
+nova friburgo,2023-08-06,10
+nova friburgo,2023-08-13,9
+nova friburgo,2023-08-20,9
+nova friburgo,2023-08-27,10
+nova friburgo,2023-09-03,10
+nova friburgo,2023-09-10,17
+nova friburgo,2023-09-17,13
+nova friburgo,2023-09-24,16
+nova friburgo,2023-10-01,17
+nova friburgo,2023-10-08,10
+nova friburgo,2023-10-15,11
+nova friburgo,2023-10-22,15
+nova friburgo,2023-10-29,6
+nova friburgo,2023-11-05,16
+nova friburgo,2023-11-12,11
+nova friburgo,2023-11-19,23
+nova friburgo,2023-11-26,23
+nova friburgo,2023-12-03,26
+nova friburgo,2023-12-10,21
+nova friburgo,2023-12-17,43
+nova friburgo,2023-12-24,36
+nova iguacu,2023-01-01,6
+nova iguacu,2023-01-08,3
+nova iguacu,2023-01-15,8
+nova iguacu,2023-01-22,8
+nova iguacu,2023-01-29,6
+nova iguacu,2023-02-05,26
+nova iguacu,2023-02-12,45
+nova iguacu,2023-02-19,47
+nova iguacu,2023-02-26,71
+nova iguacu,2023-03-05,65
+nova iguacu,2023-03-12,71
+nova iguacu,2023-03-19,70
+nova iguacu,2023-03-26,47
+nova iguacu,2023-04-02,34
+nova iguacu,2023-04-09,49
+nova iguacu,2023-04-16,46
+nova iguacu,2023-04-23,58
+nova iguacu,2023-04-30,70
+nova iguacu,2023-05-07,54
+nova iguacu,2023-05-14,52
+nova iguacu,2023-05-21,70
+nova iguacu,2023-05-28,77
+nova iguacu,2023-06-04,58
+nova iguacu,2023-06-11,55
+nova iguacu,2023-06-18,50
+nova iguacu,2023-06-25,41
+nova iguacu,2023-07-02,39
+nova iguacu,2023-07-09,29
+nova iguacu,2023-07-16,31
+nova iguacu,2023-07-23,44
+nova iguacu,2023-07-30,44
+nova iguacu,2023-08-06,23
+nova iguacu,2023-08-13,35
+nova iguacu,2023-08-20,28
+nova iguacu,2023-08-27,18
+nova iguacu,2023-09-03,24
+nova iguacu,2023-09-10,29
+nova iguacu,2023-09-17,32
+nova iguacu,2023-09-24,27
+nova iguacu,2023-10-01,19
+nova iguacu,2023-10-08,26
+nova iguacu,2023-10-15,23
+nova iguacu,2023-10-22,34
+nova iguacu,2023-10-29,45
+nova iguacu,2023-11-05,39
+nova iguacu,2023-11-12,31
+nova iguacu,2023-11-19,43
+nova iguacu,2023-11-26,64
+nova iguacu,2023-12-03,53
+nova iguacu,2023-12-10,16
+nova iguacu,2023-12-17,8
+nova iguacu,2023-12-24,88
+paracambi,2023-01-01,1
+paracambi,2023-01-08,0
+paracambi,2023-01-15,0
+paracambi,2023-01-22,18
+paracambi,2023-03-12,15
+paracambi,2023-03-19,11
+paracambi,2023-03-26,6
+paracambi,2023-04-02,5
+paracambi,2023-04-09,1
+paracambi,2023-04-16,3
+paracambi,2023-04-23,2
+paracambi,2023-04-30,1
+paracambi,2023-05-28,0
+paracambi,2023-06-04,0
+paracambi,2023-06-11,0
+paracambi,2023-06-18,0
+paracambi,2023-06-25,0
+paracambi,2023-07-02,0
+paracambi,2023-07-09,0
+paracambi,2023-07-16,0
+paracambi,2023-07-23,0
+paracambi,2023-07-30,0
+paracambi,2023-08-06,0
+paracambi,2023-08-13,0
+paracambi,2023-08-20,0
+paracambi,2023-08-27,3
+paracambi,2023-09-03,1
+paracambi,2023-09-10,1
+paracambi,2023-09-17,3
+paracambi,2023-09-24,1
+paracambi,2023-10-01,0
+paracambi,2023-10-08,1
+paracambi,2023-10-15,2
+paracambi,2023-10-22,3
+paracambi,2023-10-29,1
+paracambi,2023-11-05,1
+paracambi,2023-11-12,0
+paracambi,2023-11-19,5
+paracambi,2023-11-26,5
+paracambi,2023-12-03,9
+paracambi,2023-12-10,14
+paracambi,2023-12-17,13
+paracambi,2023-12-24,9
+paraiba do sul,2023-01-01,0
+paraiba do sul,2023-01-08,0
+paraiba do sul,2023-01-15,1
+paraiba do sul,2023-01-22,0
+paraiba do sul,2023-01-29,0
+paraiba do sul,2023-02-05,0
+paraiba do sul,2023-02-12,0
+paraiba do sul,2023-02-19,0
+paraiba do sul,2023-02-26,0
+paraiba do sul,2023-03-05,2
+paraiba do sul,2023-03-12,1
+paraiba do sul,2023-03-19,1
+paraiba do sul,2023-03-26,5
+paraiba do sul,2023-04-02,2
+paraiba do sul,2023-04-09,1
+paraiba do sul,2023-04-16,2
+paraiba do sul,2023-04-23,2
+paraiba do sul,2023-04-30,2
+paraiba do sul,2023-05-07,1
+paraiba do sul,2023-05-14,1
+paraiba do sul,2023-05-21,0
+paraiba do sul,2023-05-28,0
+paraiba do sul,2023-06-04,0
+paraiba do sul,2023-06-11,0
+paraiba do sul,2023-06-18,0
+paraiba do sul,2023-06-25,0
+paraiba do sul,2023-07-02,1
+paraiba do sul,2023-07-09,1
+paraiba do sul,2023-07-16,1
+paraiba do sul,2023-07-23,0
+paraiba do sul,2023-07-30,0
+paraiba do sul,2023-08-06,0
+paraiba do sul,2023-08-13,1
+paraiba do sul,2023-08-20,1
+paraiba do sul,2023-08-27,0
+paraiba do sul,2023-09-03,0
+paraiba do sul,2023-09-10,0
+paraiba do sul,2023-09-17,1
+paraiba do sul,2023-09-24,5
+paraiba do sul,2023-10-01,1
+paraiba do sul,2023-10-08,0
+paraiba do sul,2023-10-15,0
+paraiba do sul,2023-10-22,1
+paraiba do sul,2023-10-29,1
+paraiba do sul,2023-11-05,0
+paraiba do sul,2023-11-12,0
+paraiba do sul,2023-11-19,1
+paraiba do sul,2023-11-26,3
+paraiba do sul,2023-12-03,0
+paraiba do sul,2023-12-10,2
+paraiba do sul,2023-12-17,1
+paraiba do sul,2023-12-24,5
+paraty,2023-01-01,31
+paraty,2023-01-08,27
+paraty,2023-01-15,29
+paraty,2023-01-22,60
+paraty,2023-01-29,52
+paraty,2023-02-05,83
+paraty,2023-02-12,103
+paraty,2023-02-19,92
+paraty,2023-02-26,78
+paraty,2023-03-05,155
+paraty,2023-03-12,200
+paraty,2023-03-19,218
+paraty,2023-03-26,228
+paraty,2023-04-02,207
+paraty,2023-04-09,197
+paraty,2023-04-16,89
+paraty,2023-04-23,155
+paraty,2023-04-30,85
+paraty,2023-05-07,149
+paraty,2023-05-14,33
+paraty,2023-05-21,30
+paraty,2023-05-28,26
+paraty,2023-06-04,20
+paraty,2023-06-11,13
+paraty,2023-06-18,9
+paraty,2023-06-25,5
+paraty,2023-07-02,6
+paraty,2023-07-09,2
+paraty,2023-07-16,3
+paraty,2023-07-23,1
+paraty,2023-07-30,1
+paraty,2023-08-06,1
+paraty,2023-08-13,2
+paraty,2023-08-20,0
+paraty,2023-08-27,1
+paraty,2023-09-03,0
+paraty,2023-09-10,1
+paraty,2023-09-17,1
+paraty,2023-09-24,0
+paraty,2023-10-01,0
+paraty,2023-10-08,1
+paraty,2023-10-15,0
+paraty,2023-10-22,0
+paraty,2023-10-29,0
+paraty,2023-11-05,0
+paraty,2023-11-12,0
+paraty,2023-11-19,0
+paraty,2023-11-26,2
+paraty,2023-12-03,1
+paraty,2023-12-10,0
+paraty,2023-12-17,0
+paraty,2023-12-24,2
+paty do alferes,2023-01-01,1
+paty do alferes,2023-01-08,1
+paty do alferes,2023-01-15,0
+paty do alferes,2023-01-22,0
+paty do alferes,2023-01-29,0
+paty do alferes,2023-02-05,0
+paty do alferes,2023-02-12,1
+paty do alferes,2023-02-19,2
+paty do alferes,2023-02-26,1
+paty do alferes,2023-03-05,2
+paty do alferes,2023-03-12,3
+paty do alferes,2023-03-19,3
+paty do alferes,2023-03-26,2
+paty do alferes,2023-04-02,6
+paty do alferes,2023-04-09,2
+paty do alferes,2023-04-16,10
+paty do alferes,2023-04-23,9
+paty do alferes,2023-04-30,7
+paty do alferes,2023-05-07,6
+paty do alferes,2023-05-14,1
+paty do alferes,2023-05-21,8
+paty do alferes,2023-05-28,6
+paty do alferes,2023-06-04,6
+paty do alferes,2023-06-11,2
+paty do alferes,2023-06-18,0
+paty do alferes,2023-06-25,0
+paty do alferes,2023-07-02,0
+paty do alferes,2023-07-09,0
+paty do alferes,2023-07-16,0
+paty do alferes,2023-07-23,0
+paty do alferes,2023-07-30,0
+paty do alferes,2023-08-06,0
+paty do alferes,2023-08-13,0
+paty do alferes,2023-08-20,0
+paty do alferes,2023-08-27,0
+paty do alferes,2023-09-03,0
+paty do alferes,2023-09-10,0
+paty do alferes,2023-09-17,0
+paty do alferes,2023-09-24,0
+paty do alferes,2023-10-01,0
+paty do alferes,2023-10-08,0
+paty do alferes,2023-10-15,0
+paty do alferes,2023-10-22,0
+paty do alferes,2023-10-29,0
+paty do alferes,2023-11-05,0
+paty do alferes,2023-11-12,0
+paty do alferes,2023-11-19,0
+paty do alferes,2023-11-26,0
+paty do alferes,2023-12-03,0
+paty do alferes,2023-12-10,3
+paty do alferes,2023-12-17,1
+paty do alferes,2023-12-24,0
+petropolis,2023-01-01,3
+petropolis,2023-01-08,2
+petropolis,2023-01-15,2
+petropolis,2023-01-22,4
+petropolis,2023-01-29,1
+petropolis,2023-02-05,1
+petropolis,2023-02-12,0
+petropolis,2023-02-19,3
+petropolis,2023-02-26,10
+petropolis,2023-03-05,13
+petropolis,2023-03-12,7
+petropolis,2023-03-19,12
+petropolis,2023-03-26,24
+petropolis,2023-04-02,32
+petropolis,2023-04-09,22
+petropolis,2023-04-16,28
+petropolis,2023-04-23,45
+petropolis,2023-04-30,48
+petropolis,2023-05-07,40
+petropolis,2023-05-14,43
+petropolis,2023-05-21,36
+petropolis,2023-05-28,29
+petropolis,2023-06-04,16
+petropolis,2023-06-11,25
+petropolis,2023-06-18,17
+petropolis,2023-06-25,14
+petropolis,2023-07-02,15
+petropolis,2023-07-09,12
+petropolis,2023-07-16,8
+petropolis,2023-07-23,8
+petropolis,2023-07-30,10
+petropolis,2023-08-06,11
+petropolis,2023-08-13,9
+petropolis,2023-08-20,6
+petropolis,2023-08-27,11
+petropolis,2023-09-03,7
+petropolis,2023-09-10,10
+petropolis,2023-09-17,10
+petropolis,2023-09-24,6
+petropolis,2023-10-01,9
+petropolis,2023-10-08,11
+petropolis,2023-10-15,15
+petropolis,2023-10-22,14
+petropolis,2023-10-29,13
+petropolis,2023-11-05,17
+petropolis,2023-11-12,10
+petropolis,2023-11-19,19
+petropolis,2023-11-26,10
+petropolis,2023-12-03,16
+petropolis,2023-12-10,4
+petropolis,2023-12-17,9
+petropolis,2023-12-24,28
+pinheiral,2023-01-01,0
+pinheiral,2023-01-08,2
+pinheiral,2023-01-15,7
+pinheiral,2023-01-22,1
+pinheiral,2023-03-12,11
+pinheiral,2023-03-19,8
+pinheiral,2023-03-26,18
+pinheiral,2023-04-02,21
+pinheiral,2023-04-09,11
+pinheiral,2023-04-16,29
+pinheiral,2023-04-23,20
+pinheiral,2023-04-30,3
+pinheiral,2023-05-28,2
+pinheiral,2023-06-04,9
+pinheiral,2023-06-11,5
+pinheiral,2023-06-18,3
+pinheiral,2023-06-25,2
+pinheiral,2023-07-02,0
+pinheiral,2023-07-09,1
+pinheiral,2023-07-16,0
+pinheiral,2023-07-23,0
+pinheiral,2023-07-30,1
+pinheiral,2023-08-06,1
+pinheiral,2023-08-13,0
+pinheiral,2023-08-20,4
+pinheiral,2023-08-27,2
+pinheiral,2023-09-03,1
+pinheiral,2023-09-10,2
+pinheiral,2023-09-17,2
+pinheiral,2023-09-24,2
+pinheiral,2023-10-01,0
+pinheiral,2023-10-08,0
+pinheiral,2023-10-15,2
+pinheiral,2023-10-22,2
+pinheiral,2023-10-29,3
+pinheiral,2023-11-05,3
+pinheiral,2023-11-12,8
+pinheiral,2023-11-19,1
+pinheiral,2023-11-26,3
+pinheiral,2023-12-03,10
+pinheiral,2023-12-10,8
+pinheiral,2023-12-17,6
+pinheiral,2023-12-24,7
+pirai,2023-01-01,1
+pirai,2023-01-08,1
+pirai,2023-01-15,5
+pirai,2023-01-22,3
+pirai,2023-03-12,7
+pirai,2023-03-19,15
+pirai,2023-03-26,15
+pirai,2023-04-02,14
+pirai,2023-04-09,43
+pirai,2023-04-16,25
+pirai,2023-04-23,20
+pirai,2023-04-30,28
+pirai,2023-05-28,17
+pirai,2023-06-04,10
+pirai,2023-06-11,6
+pirai,2023-06-18,6
+pirai,2023-06-25,6
+pirai,2023-07-02,6
+pirai,2023-07-09,2
+pirai,2023-07-16,4
+pirai,2023-07-23,3
+pirai,2023-07-30,6
+pirai,2023-08-06,3
+pirai,2023-08-13,6
+pirai,2023-08-20,3
+pirai,2023-08-27,3
+pirai,2023-09-03,6
+pirai,2023-09-10,5
+pirai,2023-09-17,3
+pirai,2023-09-24,2
+pirai,2023-10-01,5
+pirai,2023-10-08,5
+pirai,2023-10-15,4
+pirai,2023-10-22,2
+pirai,2023-10-29,4
+pirai,2023-11-05,5
+pirai,2023-11-12,4
+pirai,2023-11-19,6
+pirai,2023-11-26,8
+pirai,2023-12-03,6
+pirai,2023-12-10,12
+pirai,2023-12-17,21
+pirai,2023-12-24,14
+porciuncula,2023-01-01,5
+porciuncula,2023-01-08,10
+porciuncula,2023-01-15,20
+porciuncula,2023-01-22,17
+porciuncula,2023-01-29,42
+porciuncula,2023-02-05,58
+porciuncula,2023-02-12,27
+porciuncula,2023-02-19,75
+porciuncula,2023-02-26,80
+porciuncula,2023-03-05,56
+porciuncula,2023-03-12,40
+porciuncula,2023-03-19,35
+porciuncula,2023-03-26,21
+porciuncula,2023-04-02,31
+porciuncula,2023-04-09,25
+porciuncula,2023-04-16,12
+porciuncula,2023-04-23,11
+porciuncula,2023-04-30,14
+porciuncula,2023-05-07,10
+porciuncula,2023-05-14,6
+porciuncula,2023-05-21,1
+porciuncula,2023-05-28,2
+porciuncula,2023-06-04,2
+porciuncula,2023-06-11,4
+porciuncula,2023-06-18,1
+porciuncula,2023-06-25,1
+porciuncula,2023-07-02,0
+porciuncula,2023-07-09,1
+porciuncula,2023-07-16,0
+porciuncula,2023-07-23,0
+porciuncula,2023-07-30,0
+porciuncula,2023-08-06,1
+porciuncula,2023-08-13,0
+porciuncula,2023-08-20,0
+porciuncula,2023-08-27,0
+porciuncula,2023-09-03,2
+porciuncula,2023-09-10,0
+porciuncula,2023-09-17,1
+porciuncula,2023-09-24,2
+porciuncula,2023-10-01,3
+porciuncula,2023-10-08,4
+porciuncula,2023-10-15,8
+porciuncula,2023-10-22,6
+porciuncula,2023-10-29,3
+porciuncula,2023-11-05,6
+porciuncula,2023-11-12,0
+porciuncula,2023-11-19,7
+porciuncula,2023-11-26,7
+porciuncula,2023-12-03,11
+porciuncula,2023-12-10,2
+porciuncula,2023-12-17,1
+porciuncula,2023-12-24,8
+porto real,2023-01-01,0
+porto real,2023-01-08,0
+porto real,2023-01-15,0
+porto real,2023-01-22,0
+porto real,2023-01-29,0
+porto real,2023-02-05,0
+porto real,2023-02-12,1
+porto real,2023-02-19,0
+porto real,2023-02-26,1
+porto real,2023-03-05,0
+porto real,2023-03-12,0
+porto real,2023-03-19,0
+porto real,2023-03-26,0
+porto real,2023-04-02,0
+porto real,2023-04-09,3
+porto real,2023-04-16,0
+porto real,2023-04-23,1
+porto real,2023-04-30,4
+porto real,2023-05-07,0
+porto real,2023-05-14,1
+porto real,2023-05-21,3
+porto real,2023-05-28,6
+porto real,2023-06-04,1
+porto real,2023-06-11,1
+porto real,2023-06-18,3
+porto real,2023-06-25,2
+porto real,2023-07-02,3
+porto real,2023-07-09,1
+porto real,2023-07-16,4
+porto real,2023-07-23,2
+porto real,2023-07-30,2
+porto real,2023-08-06,3
+porto real,2023-08-13,1
+porto real,2023-08-20,0
+porto real,2023-08-27,1
+porto real,2023-09-03,3
+porto real,2023-09-10,1
+porto real,2023-09-17,0
+porto real,2023-09-24,1
+porto real,2023-10-01,2
+porto real,2023-10-08,4
+porto real,2023-10-15,4
+porto real,2023-10-22,8
+porto real,2023-10-29,3
+porto real,2023-11-05,9
+porto real,2023-11-12,4
+porto real,2023-11-19,3
+porto real,2023-11-26,2
+porto real,2023-12-03,9
+porto real,2023-12-10,16
+porto real,2023-12-17,9
+porto real,2023-12-24,3
+quatis,2023-01-01,0
+quatis,2023-01-08,1
+quatis,2023-01-15,0
+quatis,2023-01-22,0
+quatis,2023-01-29,1
+quatis,2023-02-05,1
+quatis,2023-02-12,0
+quatis,2023-02-19,0
+quatis,2023-02-26,1
+quatis,2023-03-05,1
+quatis,2023-03-12,3
+quatis,2023-03-19,0
+quatis,2023-03-26,1
+quatis,2023-04-02,1
+quatis,2023-04-09,3
+quatis,2023-04-16,2
+quatis,2023-04-23,1
+quatis,2023-04-30,4
+quatis,2023-05-07,3
+quatis,2023-05-14,0
+quatis,2023-05-21,1
+quatis,2023-05-28,0
+quatis,2023-06-04,0
+quatis,2023-06-11,1
+quatis,2023-06-18,1
+quatis,2023-06-25,2
+quatis,2023-07-02,1
+quatis,2023-07-09,1
+quatis,2023-07-16,0
+quatis,2023-07-23,0
+quatis,2023-07-30,0
+quatis,2023-08-06,0
+quatis,2023-08-13,1
+quatis,2023-08-20,0
+quatis,2023-08-27,0
+quatis,2023-09-03,0
+quatis,2023-09-10,0
+quatis,2023-09-17,1
+quatis,2023-09-24,0
+quatis,2023-10-01,0
+quatis,2023-10-08,1
+quatis,2023-10-15,1
+quatis,2023-10-22,1
+quatis,2023-10-29,0
+quatis,2023-11-05,0
+quatis,2023-11-12,0
+quatis,2023-11-19,0
+quatis,2023-11-26,1
+quatis,2023-12-03,1
+quatis,2023-12-10,4
+quatis,2023-12-17,0
+quatis,2023-12-24,0
+queimados,2023-01-01,0
+queimados,2023-01-08,0
+queimados,2023-01-15,0
+queimados,2023-01-22,0
+queimados,2023-03-12,1
+queimados,2023-03-19,5
+queimados,2023-03-26,6
+queimados,2023-04-02,1
+queimados,2023-04-09,2
+queimados,2023-04-16,9
+queimados,2023-04-23,12
+queimados,2023-04-30,18
+queimados,2023-05-28,5
+queimados,2023-06-04,8
+queimados,2023-06-11,7
+queimados,2023-06-18,6
+queimados,2023-06-25,12
+queimados,2023-07-02,0
+queimados,2023-07-09,0
+queimados,2023-07-16,0
+queimados,2023-07-23,0
+queimados,2023-07-30,0
+queimados,2023-08-06,0
+queimados,2023-08-13,1
+queimados,2023-08-20,0
+queimados,2023-08-27,0
+queimados,2023-09-03,0
+queimados,2023-09-10,1
+queimados,2023-09-17,1
+queimados,2023-09-24,0
+queimados,2023-10-01,0
+queimados,2023-10-08,0
+queimados,2023-10-15,0
+queimados,2023-10-22,0
+queimados,2023-10-29,0
+queimados,2023-11-05,0
+queimados,2023-11-12,0
+queimados,2023-11-19,0
+queimados,2023-11-26,0
+queimados,2023-12-03,0
+queimados,2023-12-10,0
+queimados,2023-12-17,1
+queimados,2023-12-24,5
+quissama,2023-01-01,15
+quissama,2023-01-08,17
+quissama,2023-01-15,18
+quissama,2023-01-22,25
+quissama,2023-01-29,53
+quissama,2023-02-05,60
+quissama,2023-02-12,38
+quissama,2023-02-19,38
+quissama,2023-02-26,38
+quissama,2023-03-05,38
+quissama,2023-03-12,33
+quissama,2023-03-19,44
+quissama,2023-03-26,31
+quissama,2023-04-02,19
+quissama,2023-04-09,25
+quissama,2023-04-16,12
+quissama,2023-04-23,4
+quissama,2023-04-30,9
+quissama,2023-05-07,8
+quissama,2023-05-14,3
+quissama,2023-05-21,6
+quissama,2023-05-28,1
+quissama,2023-06-04,0
+quissama,2023-06-11,3
+quissama,2023-06-18,1
+quissama,2023-06-25,1
+quissama,2023-07-02,2
+quissama,2023-07-09,1
+quissama,2023-07-16,2
+quissama,2023-07-23,2
+quissama,2023-07-30,1
+quissama,2023-08-06,0
+quissama,2023-08-13,0
+quissama,2023-08-20,0
+quissama,2023-08-27,0
+quissama,2023-09-03,0
+quissama,2023-09-10,3
+quissama,2023-09-17,0
+quissama,2023-09-24,3
+quissama,2023-10-01,0
+quissama,2023-10-08,1
+quissama,2023-10-15,2
+quissama,2023-10-22,1
+quissama,2023-10-29,6
+quissama,2023-11-05,0
+quissama,2023-11-12,1
+quissama,2023-11-19,4
+quissama,2023-11-26,0
+quissama,2023-12-03,2
+quissama,2023-12-10,4
+quissama,2023-12-17,0
+quissama,2023-12-24,2
+resende,2023-01-01,31
+resende,2023-01-08,40
+resende,2023-01-15,10
+resende,2023-01-22,25
+resende,2023-01-29,33
+resende,2023-02-05,40
+resende,2023-02-12,39
+resende,2023-02-19,45
+resende,2023-02-26,63
+resende,2023-03-05,76
+resende,2023-03-12,79
+resende,2023-03-19,105
+resende,2023-03-26,138
+resende,2023-04-02,170
+resende,2023-04-09,189
+resende,2023-04-16,176
+resende,2023-04-23,225
+resende,2023-04-30,262
+resende,2023-05-07,245
+resende,2023-05-14,250
+resende,2023-05-21,266
+resende,2023-05-28,227
+resende,2023-06-04,175
+resende,2023-06-11,190
+resende,2023-06-18,149
+resende,2023-06-25,122
+resende,2023-07-02,87
+resende,2023-07-09,84
+resende,2023-07-16,78
+resende,2023-07-23,38
+resende,2023-07-30,66
+resende,2023-08-06,49
+resende,2023-08-13,43
+resende,2023-08-20,66
+resende,2023-08-27,56
+resende,2023-09-03,63
+resende,2023-09-10,97
+resende,2023-09-17,130
+resende,2023-09-24,79
+resende,2023-10-01,106
+resende,2023-10-08,110
+resende,2023-10-15,127
+resende,2023-10-22,162
+resende,2023-10-29,122
+resende,2023-11-05,148
+resende,2023-11-12,143
+resende,2023-11-19,214
+resende,2023-11-26,246
+resende,2023-12-03,259
+resende,2023-12-10,267
+resende,2023-12-17,178
+resende,2023-12-24,139
+rio bonito,2023-01-01,0
+rio bonito,2023-01-08,0
+rio bonito,2023-01-15,0
+rio bonito,2023-01-22,1
+rio bonito,2023-01-29,2
+rio bonito,2023-02-05,1
+rio bonito,2023-02-12,2
+rio bonito,2023-02-19,2
+rio bonito,2023-02-26,4
+rio bonito,2023-03-05,3
+rio bonito,2023-03-12,5
+rio bonito,2023-03-19,2
+rio bonito,2023-03-26,4
+rio bonito,2023-04-02,14
+rio bonito,2023-04-09,6
+rio bonito,2023-04-16,6
+rio bonito,2023-04-23,4
+rio bonito,2023-04-30,5
+rio bonito,2023-05-07,8
+rio bonito,2023-05-14,13
+rio bonito,2023-05-21,3
+rio bonito,2023-05-28,2
+rio bonito,2023-06-04,2
+rio bonito,2023-06-11,4
+rio bonito,2023-06-18,1
+rio bonito,2023-06-25,0
+rio bonito,2023-07-02,2
+rio bonito,2023-07-09,0
+rio bonito,2023-07-16,0
+rio bonito,2023-07-23,3
+rio bonito,2023-07-30,2
+rio bonito,2023-08-06,2
+rio bonito,2023-08-13,1
+rio bonito,2023-08-20,2
+rio bonito,2023-08-27,2
+rio bonito,2023-09-03,0
+rio bonito,2023-09-10,1
+rio bonito,2023-09-17,5
+rio bonito,2023-09-24,2
+rio bonito,2023-10-01,1
+rio bonito,2023-10-08,0
+rio bonito,2023-10-15,3
+rio bonito,2023-10-22,2
+rio bonito,2023-10-29,2
+rio bonito,2023-11-05,2
+rio bonito,2023-11-12,7
+rio bonito,2023-11-19,5
+rio bonito,2023-11-26,7
+rio bonito,2023-12-03,6
+rio bonito,2023-12-10,1
+rio bonito,2023-12-17,4
+rio bonito,2023-12-24,3
+rio claro,2023-01-01,0
+rio claro,2023-01-08,0
+rio claro,2023-01-15,0
+rio claro,2023-01-22,0
+rio claro,2023-03-12,0
+rio claro,2023-03-19,1
+rio claro,2023-03-26,0
+rio claro,2023-04-02,0
+rio claro,2023-04-09,0
+rio claro,2023-04-16,0
+rio claro,2023-04-23,0
+rio claro,2023-04-30,0
+rio claro,2023-05-28,0
+rio claro,2023-06-04,0
+rio claro,2023-06-11,1
+rio claro,2023-06-18,0
+rio claro,2023-06-25,0
+rio claro,2023-07-02,0
+rio claro,2023-07-09,0
+rio claro,2023-07-16,0
+rio claro,2023-07-23,0
+rio claro,2023-07-30,0
+rio claro,2023-08-06,1
+rio claro,2023-08-13,0
+rio claro,2023-08-20,0
+rio claro,2023-08-27,0
+rio claro,2023-09-03,0
+rio claro,2023-09-10,0
+rio claro,2023-09-17,0
+rio claro,2023-09-24,0
+rio claro,2023-10-01,0
+rio claro,2023-10-08,0
+rio claro,2023-10-15,0
+rio claro,2023-10-22,0
+rio claro,2023-10-29,0
+rio claro,2023-11-05,0
+rio claro,2023-11-12,0
+rio claro,2023-11-19,0
+rio claro,2023-11-26,0
+rio claro,2023-12-03,0
+rio claro,2023-12-10,0
+rio claro,2023-12-17,0
+rio claro,2023-12-24,1
+rio das flores,2023-01-01,0
+rio das flores,2023-01-08,0
+rio das flores,2023-01-15,0
+rio das flores,2023-01-22,0
+rio das flores,2023-01-29,0
+rio das flores,2023-02-05,0
+rio das flores,2023-02-12,0
+rio das flores,2023-02-19,0
+rio das flores,2023-02-26,0
+rio das flores,2023-03-05,0
+rio das flores,2023-03-12,0
+rio das flores,2023-03-19,0
+rio das flores,2023-03-26,0
+rio das flores,2023-04-02,1
+rio das flores,2023-04-09,0
+rio das flores,2023-04-16,0
+rio das flores,2023-04-23,0
+rio das flores,2023-04-30,0
+rio das flores,2023-05-07,0
+rio das flores,2023-05-14,0
+rio das flores,2023-05-21,0
+rio das flores,2023-05-28,0
+rio das flores,2023-06-04,0
+rio das flores,2023-06-11,0
+rio das flores,2023-06-18,0
+rio das flores,2023-06-25,0
+rio das flores,2023-07-02,0
+rio das flores,2023-07-09,0
+rio das flores,2023-07-16,0
+rio das flores,2023-07-23,0
+rio das flores,2023-07-30,0
+rio das flores,2023-08-06,0
+rio das flores,2023-08-13,0
+rio das flores,2023-08-20,0
+rio das flores,2023-08-27,0
+rio das flores,2023-09-03,0
+rio das flores,2023-09-10,0
+rio das flores,2023-09-17,0
+rio das flores,2023-09-24,0
+rio das flores,2023-10-01,0
+rio das flores,2023-10-08,0
+rio das flores,2023-10-15,0
+rio das flores,2023-10-22,0
+rio das flores,2023-10-29,0
+rio das flores,2023-11-05,0
+rio das flores,2023-11-12,0
+rio das flores,2023-11-19,0
+rio das flores,2023-11-26,0
+rio das flores,2023-12-03,0
+rio das flores,2023-12-10,0
+rio das flores,2023-12-17,0
+rio das flores,2023-12-24,0
+rio das ostras,2023-01-01,15
+rio das ostras,2023-01-08,16
+rio das ostras,2023-01-15,24
+rio das ostras,2023-01-22,18
+rio das ostras,2023-01-29,28
+rio das ostras,2023-02-05,21
+rio das ostras,2023-02-12,23
+rio das ostras,2023-02-19,29
+rio das ostras,2023-02-26,37
+rio das ostras,2023-03-05,50
+rio das ostras,2023-03-12,65
+rio das ostras,2023-03-19,86
+rio das ostras,2023-03-26,112
+rio das ostras,2023-04-02,93
+rio das ostras,2023-04-09,115
+rio das ostras,2023-04-16,122
+rio das ostras,2023-04-23,98
+rio das ostras,2023-04-30,134
+rio das ostras,2023-05-07,136
+rio das ostras,2023-05-14,125
+rio das ostras,2023-05-21,88
+rio das ostras,2023-05-28,59
+rio das ostras,2023-06-04,79
+rio das ostras,2023-06-11,85
+rio das ostras,2023-06-18,89
+rio das ostras,2023-06-25,60
+rio das ostras,2023-07-02,64
+rio das ostras,2023-07-09,66
+rio das ostras,2023-07-16,58
+rio das ostras,2023-07-23,48
+rio das ostras,2023-07-30,45
+rio das ostras,2023-08-06,44
+rio das ostras,2023-08-13,47
+rio das ostras,2023-08-20,33
+rio das ostras,2023-08-27,40
+rio das ostras,2023-09-03,47
+rio das ostras,2023-09-10,64
+rio das ostras,2023-09-17,69
+rio das ostras,2023-09-24,45
+rio das ostras,2023-10-01,68
+rio das ostras,2023-10-08,44
+rio das ostras,2023-10-15,57
+rio das ostras,2023-10-22,64
+rio das ostras,2023-10-29,50
+rio das ostras,2023-11-05,59
+rio das ostras,2023-11-12,71
+rio das ostras,2023-11-19,72
+rio das ostras,2023-11-26,86
+rio das ostras,2023-12-03,101
+rio das ostras,2023-12-10,83
+rio das ostras,2023-12-17,50
+rio das ostras,2023-12-24,82
+rio de janeiro,2023-01-01,230
+rio de janeiro,2023-01-08,218
+rio de janeiro,2023-01-15,246
+rio de janeiro,2023-01-22,312
+rio de janeiro,2023-01-29,383
+rio de janeiro,2023-02-05,525
+rio de janeiro,2023-02-12,372
+rio de janeiro,2023-02-19,507
+rio de janeiro,2023-02-26,870
+rio de janeiro,2023-03-05,945
+rio de janeiro,2023-03-12,1125
+rio de janeiro,2023-03-19,1382
+rio de janeiro,2023-03-26,1580
+rio de janeiro,2023-04-02,1420
+rio de janeiro,2023-04-09,1783
+rio de janeiro,2023-04-16,1502
+rio de janeiro,2023-04-23,1572
+rio de janeiro,2023-04-30,1919
+rio de janeiro,2023-05-07,1807
+rio de janeiro,2023-05-14,1731
+rio de janeiro,2023-05-21,1479
+rio de janeiro,2023-05-28,1328
+rio de janeiro,2023-06-04,1238
+rio de janeiro,2023-06-11,1348
+rio de janeiro,2023-06-18,1236
+rio de janeiro,2023-06-25,996
+rio de janeiro,2023-07-02,835
+rio de janeiro,2023-07-09,770
+rio de janeiro,2023-07-16,647
+rio de janeiro,2023-07-23,557
+rio de janeiro,2023-07-30,603
+rio de janeiro,2023-08-06,536
+rio de janeiro,2023-08-13,534
+rio de janeiro,2023-08-20,505
+rio de janeiro,2023-08-27,459
+rio de janeiro,2023-09-03,446
+rio de janeiro,2023-09-10,550
+rio de janeiro,2023-09-17,519
+rio de janeiro,2023-09-24,446
+rio de janeiro,2023-10-01,472
+rio de janeiro,2023-10-08,380
+rio de janeiro,2023-10-15,464
+rio de janeiro,2023-10-22,450
+rio de janeiro,2023-10-29,481
+rio de janeiro,2023-11-05,704
+rio de janeiro,2023-11-12,571
+rio de janeiro,2023-11-19,900
+rio de janeiro,2023-11-26,983
+rio de janeiro,2023-12-03,1149
+rio de janeiro,2023-12-10,1411
+rio de janeiro,2023-12-17,1098
+rio de janeiro,2023-12-24,1198
+santa maria madalena,2023-01-01,0
+santa maria madalena,2023-01-08,0
+santa maria madalena,2023-01-15,0
+santa maria madalena,2023-01-22,0
+santa maria madalena,2023-01-29,0
+santa maria madalena,2023-02-05,0
+santa maria madalena,2023-02-12,0
+santa maria madalena,2023-02-19,0
+santa maria madalena,2023-02-26,0
+santa maria madalena,2023-03-05,0
+santa maria madalena,2023-03-12,0
+santa maria madalena,2023-03-19,0
+santa maria madalena,2023-03-26,0
+santa maria madalena,2023-04-02,1
+santa maria madalena,2023-04-09,0
+santa maria madalena,2023-04-16,0
+santa maria madalena,2023-04-23,0
+santa maria madalena,2023-04-30,0
+santa maria madalena,2023-05-07,0
+santa maria madalena,2023-05-14,0
+santa maria madalena,2023-05-21,1
+santa maria madalena,2023-05-28,0
+santa maria madalena,2023-06-04,0
+santa maria madalena,2023-06-11,0
+santa maria madalena,2023-06-18,0
+santa maria madalena,2023-06-25,0
+santa maria madalena,2023-07-02,0
+santa maria madalena,2023-07-09,0
+santa maria madalena,2023-07-16,0
+santa maria madalena,2023-07-23,0
+santa maria madalena,2023-07-30,0
+santa maria madalena,2023-08-06,0
+santa maria madalena,2023-08-13,0
+santa maria madalena,2023-08-20,0
+santa maria madalena,2023-08-27,0
+santa maria madalena,2023-09-03,0
+santa maria madalena,2023-09-10,0
+santa maria madalena,2023-09-17,0
+santa maria madalena,2023-09-24,0
+santa maria madalena,2023-10-01,0
+santa maria madalena,2023-10-08,0
+santa maria madalena,2023-10-15,0
+santa maria madalena,2023-10-22,0
+santa maria madalena,2023-10-29,0
+santa maria madalena,2023-11-05,0
+santa maria madalena,2023-11-12,0
+santa maria madalena,2023-11-19,0
+santa maria madalena,2023-11-26,0
+santa maria madalena,2023-12-03,0
+santa maria madalena,2023-12-10,0
+santa maria madalena,2023-12-17,0
+santa maria madalena,2023-12-24,0
+santo antonio de padua,2023-01-01,4
+santo antonio de padua,2023-01-08,12
+santo antonio de padua,2023-01-15,12
+santo antonio de padua,2023-01-22,13
+santo antonio de padua,2023-01-29,14
+santo antonio de padua,2023-02-05,10
+santo antonio de padua,2023-02-12,7
+santo antonio de padua,2023-02-19,3
+santo antonio de padua,2023-02-26,14
+santo antonio de padua,2023-03-05,15
+santo antonio de padua,2023-03-12,11
+santo antonio de padua,2023-03-19,19
+santo antonio de padua,2023-03-26,28
+santo antonio de padua,2023-04-02,11
+santo antonio de padua,2023-04-09,25
+santo antonio de padua,2023-04-16,21
+santo antonio de padua,2023-04-23,12
+santo antonio de padua,2023-04-30,28
+santo antonio de padua,2023-05-07,16
+santo antonio de padua,2023-05-14,8
+santo antonio de padua,2023-05-21,14
+santo antonio de padua,2023-05-28,6
+santo antonio de padua,2023-06-04,4
+santo antonio de padua,2023-06-11,7
+santo antonio de padua,2023-06-18,7
+santo antonio de padua,2023-06-25,3
+santo antonio de padua,2023-07-02,7
+santo antonio de padua,2023-07-09,11
+santo antonio de padua,2023-07-16,4
+santo antonio de padua,2023-07-23,2
+santo antonio de padua,2023-07-30,2
+santo antonio de padua,2023-08-06,2
+santo antonio de padua,2023-08-13,8
+santo antonio de padua,2023-08-20,9
+santo antonio de padua,2023-08-27,4
+santo antonio de padua,2023-09-03,4
+santo antonio de padua,2023-09-10,1
+santo antonio de padua,2023-09-17,0
+santo antonio de padua,2023-09-24,0
+santo antonio de padua,2023-10-01,2
+santo antonio de padua,2023-10-08,2
+santo antonio de padua,2023-10-15,1
+santo antonio de padua,2023-10-22,4
+santo antonio de padua,2023-10-29,9
+santo antonio de padua,2023-11-05,1
+santo antonio de padua,2023-11-12,7
+santo antonio de padua,2023-11-19,11
+santo antonio de padua,2023-11-26,8
+santo antonio de padua,2023-12-03,7
+santo antonio de padua,2023-12-10,4
+santo antonio de padua,2023-12-17,1
+santo antonio de padua,2023-12-24,4
+sao fidelis,2023-01-01,2
+sao fidelis,2023-01-08,0
+sao fidelis,2023-01-15,0
+sao fidelis,2023-01-22,1
+sao fidelis,2023-01-29,0
+sao fidelis,2023-02-05,0
+sao fidelis,2023-02-12,0
+sao fidelis,2023-02-19,0
+sao fidelis,2023-02-26,2
+sao fidelis,2023-03-05,0
+sao fidelis,2023-03-12,0
+sao fidelis,2023-03-19,3
+sao fidelis,2023-03-26,0
+sao fidelis,2023-04-02,1
+sao fidelis,2023-04-09,0
+sao fidelis,2023-04-16,0
+sao fidelis,2023-04-23,0
+sao fidelis,2023-04-30,0
+sao fidelis,2023-05-07,0
+sao fidelis,2023-05-14,2
+sao fidelis,2023-05-21,0
+sao fidelis,2023-05-28,0
+sao fidelis,2023-06-04,0
+sao fidelis,2023-06-11,0
+sao fidelis,2023-06-18,0
+sao fidelis,2023-06-25,0
+sao fidelis,2023-07-02,0
+sao fidelis,2023-07-09,0
+sao fidelis,2023-07-16,0
+sao fidelis,2023-07-23,0
+sao fidelis,2023-07-30,0
+sao fidelis,2023-08-06,0
+sao fidelis,2023-08-13,0
+sao fidelis,2023-08-20,0
+sao fidelis,2023-08-27,0
+sao fidelis,2023-09-03,0
+sao fidelis,2023-09-10,0
+sao fidelis,2023-09-17,0
+sao fidelis,2023-09-24,0
+sao fidelis,2023-10-01,0
+sao fidelis,2023-10-08,0
+sao fidelis,2023-10-15,0
+sao fidelis,2023-10-22,0
+sao fidelis,2023-10-29,0
+sao fidelis,2023-11-05,0
+sao fidelis,2023-11-12,0
+sao fidelis,2023-11-19,0
+sao fidelis,2023-11-26,0
+sao fidelis,2023-12-03,0
+sao fidelis,2023-12-10,0
+sao fidelis,2023-12-17,0
+sao fidelis,2023-12-24,0
+sao francisco de itabapoana,2023-01-01,0
+sao francisco de itabapoana,2023-01-08,2
+sao francisco de itabapoana,2023-01-15,0
+sao francisco de itabapoana,2023-01-22,1
+sao francisco de itabapoana,2023-01-29,1
+sao francisco de itabapoana,2023-02-05,5
+sao francisco de itabapoana,2023-02-12,4
+sao francisco de itabapoana,2023-02-19,11
+sao francisco de itabapoana,2023-02-26,4
+sao francisco de itabapoana,2023-03-05,4
+sao francisco de itabapoana,2023-03-12,6
+sao francisco de itabapoana,2023-03-19,4
+sao francisco de itabapoana,2023-03-26,3
+sao francisco de itabapoana,2023-04-02,2
+sao francisco de itabapoana,2023-04-09,4
+sao francisco de itabapoana,2023-04-16,6
+sao francisco de itabapoana,2023-04-23,1
+sao francisco de itabapoana,2023-04-30,0
+sao francisco de itabapoana,2023-05-07,3
+sao francisco de itabapoana,2023-05-14,4
+sao francisco de itabapoana,2023-05-21,0
+sao francisco de itabapoana,2023-05-28,2
+sao francisco de itabapoana,2023-06-04,11
+sao francisco de itabapoana,2023-06-11,14
+sao francisco de itabapoana,2023-06-18,1
+sao francisco de itabapoana,2023-06-25,2
+sao francisco de itabapoana,2023-07-02,1
+sao francisco de itabapoana,2023-07-09,0
+sao francisco de itabapoana,2023-07-16,0
+sao francisco de itabapoana,2023-07-23,0
+sao francisco de itabapoana,2023-07-30,0
+sao francisco de itabapoana,2023-08-06,0
+sao francisco de itabapoana,2023-08-13,2
+sao francisco de itabapoana,2023-08-20,1
+sao francisco de itabapoana,2023-08-27,1
+sao francisco de itabapoana,2023-09-03,0
+sao francisco de itabapoana,2023-09-10,0
+sao francisco de itabapoana,2023-09-17,0
+sao francisco de itabapoana,2023-09-24,1
+sao francisco de itabapoana,2023-10-01,0
+sao francisco de itabapoana,2023-10-08,0
+sao francisco de itabapoana,2023-10-15,0
+sao francisco de itabapoana,2023-10-22,0
+sao francisco de itabapoana,2023-10-29,0
+sao francisco de itabapoana,2023-11-05,1
+sao francisco de itabapoana,2023-11-12,0
+sao francisco de itabapoana,2023-11-19,0
+sao francisco de itabapoana,2023-11-26,0
+sao francisco de itabapoana,2023-12-03,0
+sao francisco de itabapoana,2023-12-10,0
+sao francisco de itabapoana,2023-12-17,1
+sao francisco de itabapoana,2023-12-24,0
+sao goncalo,2023-01-01,5
+sao goncalo,2023-01-08,8
+sao goncalo,2023-01-15,17
+sao goncalo,2023-01-22,15
+sao goncalo,2023-01-29,30
+sao goncalo,2023-02-05,15
+sao goncalo,2023-02-12,11
+sao goncalo,2023-02-19,11
+sao goncalo,2023-02-26,11
+sao goncalo,2023-03-05,11
+sao goncalo,2023-03-12,28
+sao goncalo,2023-03-19,17
+sao goncalo,2023-03-26,17
+sao goncalo,2023-04-02,10
+sao goncalo,2023-04-09,14
+sao goncalo,2023-04-16,11
+sao goncalo,2023-04-23,11
+sao goncalo,2023-04-30,15
+sao goncalo,2023-05-07,32
+sao goncalo,2023-05-14,16
+sao goncalo,2023-05-21,16
+sao goncalo,2023-05-28,25
+sao goncalo,2023-06-04,17
+sao goncalo,2023-06-11,22
+sao goncalo,2023-06-18,19
+sao goncalo,2023-06-25,19
+sao goncalo,2023-07-02,11
+sao goncalo,2023-07-09,11
+sao goncalo,2023-07-16,5
+sao goncalo,2023-07-23,12
+sao goncalo,2023-07-30,24
+sao goncalo,2023-08-06,13
+sao goncalo,2023-08-13,20
+sao goncalo,2023-08-20,8
+sao goncalo,2023-08-27,18
+sao goncalo,2023-09-03,16
+sao goncalo,2023-09-10,9
+sao goncalo,2023-09-17,12
+sao goncalo,2023-09-24,15
+sao goncalo,2023-10-01,6
+sao goncalo,2023-10-08,5
+sao goncalo,2023-10-15,6
+sao goncalo,2023-10-22,9
+sao goncalo,2023-10-29,12
+sao goncalo,2023-11-05,17
+sao goncalo,2023-11-12,15
+sao goncalo,2023-11-19,14
+sao goncalo,2023-11-26,14
+sao goncalo,2023-12-03,15
+sao goncalo,2023-12-10,8
+sao goncalo,2023-12-17,6
+sao goncalo,2023-12-24,24
+sao joao da barra,2023-01-01,0
+sao joao da barra,2023-01-08,1
+sao joao da barra,2023-01-15,0
+sao joao da barra,2023-01-22,2
+sao joao da barra,2023-01-29,2
+sao joao da barra,2023-02-05,1
+sao joao da barra,2023-02-12,4
+sao joao da barra,2023-02-19,5
+sao joao da barra,2023-02-26,1
+sao joao da barra,2023-03-05,2
+sao joao da barra,2023-03-12,0
+sao joao da barra,2023-03-19,0
+sao joao da barra,2023-03-26,3
+sao joao da barra,2023-04-02,0
+sao joao da barra,2023-04-09,0
+sao joao da barra,2023-04-16,1
+sao joao da barra,2023-04-23,0
+sao joao da barra,2023-04-30,0
+sao joao da barra,2023-05-07,0
+sao joao da barra,2023-05-14,0
+sao joao da barra,2023-05-21,1
+sao joao da barra,2023-05-28,0
+sao joao da barra,2023-06-04,4
+sao joao da barra,2023-06-11,0
+sao joao da barra,2023-06-18,1
+sao joao da barra,2023-06-25,0
+sao joao da barra,2023-07-02,1
+sao joao da barra,2023-07-09,0
+sao joao da barra,2023-07-16,0
+sao joao da barra,2023-07-23,0
+sao joao da barra,2023-07-30,0
+sao joao da barra,2023-08-06,0
+sao joao da barra,2023-08-13,0
+sao joao da barra,2023-08-20,0
+sao joao da barra,2023-08-27,0
+sao joao da barra,2023-09-03,0
+sao joao da barra,2023-09-10,0
+sao joao da barra,2023-09-17,0
+sao joao da barra,2023-09-24,0
+sao joao da barra,2023-10-01,0
+sao joao da barra,2023-10-08,0
+sao joao da barra,2023-10-15,0
+sao joao da barra,2023-10-22,0
+sao joao da barra,2023-10-29,0
+sao joao da barra,2023-11-05,0
+sao joao da barra,2023-11-12,0
+sao joao da barra,2023-11-19,0
+sao joao da barra,2023-11-26,0
+sao joao da barra,2023-12-03,0
+sao joao da barra,2023-12-10,0
+sao joao da barra,2023-12-17,0
+sao joao da barra,2023-12-24,1
+sao joao de meriti,2023-01-01,3
+sao joao de meriti,2023-01-08,3
+sao joao de meriti,2023-01-15,7
+sao joao de meriti,2023-01-22,12
+sao joao de meriti,2023-01-29,6
+sao joao de meriti,2023-02-05,11
+sao joao de meriti,2023-02-12,11
+sao joao de meriti,2023-02-19,6
+sao joao de meriti,2023-02-26,26
+sao joao de meriti,2023-03-05,12
+sao joao de meriti,2023-03-12,15
+sao joao de meriti,2023-03-19,19
+sao joao de meriti,2023-03-26,25
+sao joao de meriti,2023-04-02,19
+sao joao de meriti,2023-04-09,49
+sao joao de meriti,2023-04-16,29
+sao joao de meriti,2023-04-23,19
+sao joao de meriti,2023-04-30,31
+sao joao de meriti,2023-05-07,43
+sao joao de meriti,2023-05-14,27
+sao joao de meriti,2023-05-21,36
+sao joao de meriti,2023-05-28,25
+sao joao de meriti,2023-06-04,28
+sao joao de meriti,2023-06-11,26
+sao joao de meriti,2023-06-18,22
+sao joao de meriti,2023-06-25,8
+sao joao de meriti,2023-07-02,8
+sao joao de meriti,2023-07-09,11
+sao joao de meriti,2023-07-16,5
+sao joao de meriti,2023-07-23,7
+sao joao de meriti,2023-07-30,5
+sao joao de meriti,2023-08-06,5
+sao joao de meriti,2023-08-13,7
+sao joao de meriti,2023-08-20,15
+sao joao de meriti,2023-08-27,8
+sao joao de meriti,2023-09-03,5
+sao joao de meriti,2023-09-10,17
+sao joao de meriti,2023-09-17,6
+sao joao de meriti,2023-09-24,6
+sao joao de meriti,2023-10-01,16
+sao joao de meriti,2023-10-08,9
+sao joao de meriti,2023-10-15,19
+sao joao de meriti,2023-10-22,8
+sao joao de meriti,2023-10-29,15
+sao joao de meriti,2023-11-05,20
+sao joao de meriti,2023-11-12,13
+sao joao de meriti,2023-11-19,12
+sao joao de meriti,2023-11-26,20
+sao joao de meriti,2023-12-03,15
+sao joao de meriti,2023-12-10,8
+sao joao de meriti,2023-12-17,4
+sao joao de meriti,2023-12-24,29
+sao jose de uba,2023-01-01,0
+sao jose de uba,2023-01-08,4
+sao jose de uba,2023-01-15,2
+sao jose de uba,2023-01-22,1
+sao jose de uba,2023-01-29,1
+sao jose de uba,2023-02-05,3
+sao jose de uba,2023-02-12,5
+sao jose de uba,2023-02-19,1
+sao jose de uba,2023-02-26,5
+sao jose de uba,2023-03-05,2
+sao jose de uba,2023-03-12,2
+sao jose de uba,2023-03-19,13
+sao jose de uba,2023-03-26,7
+sao jose de uba,2023-04-02,4
+sao jose de uba,2023-04-09,4
+sao jose de uba,2023-04-16,3
+sao jose de uba,2023-04-23,0
+sao jose de uba,2023-04-30,3
+sao jose de uba,2023-05-07,11
+sao jose de uba,2023-05-14,5
+sao jose de uba,2023-05-21,6
+sao jose de uba,2023-05-28,4
+sao jose de uba,2023-06-04,4
+sao jose de uba,2023-06-11,10
+sao jose de uba,2023-06-18,5
+sao jose de uba,2023-06-25,1
+sao jose de uba,2023-07-02,2
+sao jose de uba,2023-07-09,1
+sao jose de uba,2023-07-16,4
+sao jose de uba,2023-07-23,0
+sao jose de uba,2023-07-30,0
+sao jose de uba,2023-08-06,1
+sao jose de uba,2023-08-13,1
+sao jose de uba,2023-08-20,1
+sao jose de uba,2023-08-27,1
+sao jose de uba,2023-09-03,2
+sao jose de uba,2023-09-10,1
+sao jose de uba,2023-09-17,1
+sao jose de uba,2023-09-24,4
+sao jose de uba,2023-10-01,1
+sao jose de uba,2023-10-08,2
+sao jose de uba,2023-10-15,2
+sao jose de uba,2023-10-22,1
+sao jose de uba,2023-10-29,1
+sao jose de uba,2023-11-05,0
+sao jose de uba,2023-11-12,0
+sao jose de uba,2023-11-19,0
+sao jose de uba,2023-11-26,1
+sao jose de uba,2023-12-03,0
+sao jose de uba,2023-12-10,3
+sao jose de uba,2023-12-17,0
+sao jose de uba,2023-12-24,2
+sao jose do vale do rio preto,2023-01-01,0
+sao jose do vale do rio preto,2023-01-08,0
+sao jose do vale do rio preto,2023-01-15,0
+sao jose do vale do rio preto,2023-01-22,0
+sao jose do vale do rio preto,2023-01-29,0
+sao jose do vale do rio preto,2023-02-05,0
+sao jose do vale do rio preto,2023-02-12,0
+sao jose do vale do rio preto,2023-02-19,0
+sao jose do vale do rio preto,2023-02-26,0
+sao jose do vale do rio preto,2023-03-05,0
+sao jose do vale do rio preto,2023-03-12,0
+sao jose do vale do rio preto,2023-03-19,0
+sao jose do vale do rio preto,2023-03-26,0
+sao jose do vale do rio preto,2023-04-02,0
+sao jose do vale do rio preto,2023-04-09,0
+sao jose do vale do rio preto,2023-04-16,0
+sao jose do vale do rio preto,2023-04-23,0
+sao jose do vale do rio preto,2023-04-30,0
+sao jose do vale do rio preto,2023-05-07,0
+sao jose do vale do rio preto,2023-05-14,0
+sao jose do vale do rio preto,2023-05-21,0
+sao jose do vale do rio preto,2023-05-28,0
+sao jose do vale do rio preto,2023-06-04,0
+sao jose do vale do rio preto,2023-06-11,0
+sao jose do vale do rio preto,2023-06-18,0
+sao jose do vale do rio preto,2023-06-25,0
+sao jose do vale do rio preto,2023-07-02,0
+sao jose do vale do rio preto,2023-07-09,0
+sao jose do vale do rio preto,2023-07-16,0
+sao jose do vale do rio preto,2023-07-23,0
+sao jose do vale do rio preto,2023-07-30,0
+sao jose do vale do rio preto,2023-08-06,0
+sao jose do vale do rio preto,2023-08-13,0
+sao jose do vale do rio preto,2023-08-20,0
+sao jose do vale do rio preto,2023-08-27,0
+sao jose do vale do rio preto,2023-09-03,0
+sao jose do vale do rio preto,2023-09-10,0
+sao jose do vale do rio preto,2023-09-17,0
+sao jose do vale do rio preto,2023-09-24,0
+sao jose do vale do rio preto,2023-10-01,0
+sao jose do vale do rio preto,2023-10-08,0
+sao jose do vale do rio preto,2023-10-15,0
+sao jose do vale do rio preto,2023-10-22,0
+sao jose do vale do rio preto,2023-10-29,0
+sao jose do vale do rio preto,2023-11-05,0
+sao jose do vale do rio preto,2023-11-12,0
+sao jose do vale do rio preto,2023-11-19,0
+sao jose do vale do rio preto,2023-11-26,0
+sao jose do vale do rio preto,2023-12-03,0
+sao jose do vale do rio preto,2023-12-10,0
+sao jose do vale do rio preto,2023-12-17,3
+sao jose do vale do rio preto,2023-12-24,0
+sao pedro da aldeia,2023-01-01,10
+sao pedro da aldeia,2023-01-08,6
+sao pedro da aldeia,2023-01-15,6
+sao pedro da aldeia,2023-01-22,9
+sao pedro da aldeia,2023-01-29,13
+sao pedro da aldeia,2023-02-05,7
+sao pedro da aldeia,2023-02-12,8
+sao pedro da aldeia,2023-02-19,7
+sao pedro da aldeia,2023-02-26,4
+sao pedro da aldeia,2023-03-05,4
+sao pedro da aldeia,2023-03-12,5
+sao pedro da aldeia,2023-03-19,7
+sao pedro da aldeia,2023-03-26,9
+sao pedro da aldeia,2023-04-02,14
+sao pedro da aldeia,2023-04-09,22
+sao pedro da aldeia,2023-04-16,15
+sao pedro da aldeia,2023-04-23,12
+sao pedro da aldeia,2023-04-30,15
+sao pedro da aldeia,2023-05-07,19
+sao pedro da aldeia,2023-05-14,16
+sao pedro da aldeia,2023-05-21,13
+sao pedro da aldeia,2023-05-28,17
+sao pedro da aldeia,2023-06-04,24
+sao pedro da aldeia,2023-06-11,29
+sao pedro da aldeia,2023-06-18,36
+sao pedro da aldeia,2023-06-25,29
+sao pedro da aldeia,2023-07-02,30
+sao pedro da aldeia,2023-07-09,30
+sao pedro da aldeia,2023-07-16,27
+sao pedro da aldeia,2023-07-23,22
+sao pedro da aldeia,2023-07-30,43
+sao pedro da aldeia,2023-08-06,33
+sao pedro da aldeia,2023-08-13,24
+sao pedro da aldeia,2023-08-20,22
+sao pedro da aldeia,2023-08-27,23
+sao pedro da aldeia,2023-09-03,11
+sao pedro da aldeia,2023-09-10,13
+sao pedro da aldeia,2023-09-17,21
+sao pedro da aldeia,2023-09-24,15
+sao pedro da aldeia,2023-10-01,15
+sao pedro da aldeia,2023-10-08,8
+sao pedro da aldeia,2023-10-15,6
+sao pedro da aldeia,2023-10-22,17
+sao pedro da aldeia,2023-10-29,25
+sao pedro da aldeia,2023-11-05,19
+sao pedro da aldeia,2023-11-12,10
+sao pedro da aldeia,2023-11-19,11
+sao pedro da aldeia,2023-11-26,3
+sao pedro da aldeia,2023-12-03,3
+sao pedro da aldeia,2023-12-10,2
+sao pedro da aldeia,2023-12-17,0
+sao pedro da aldeia,2023-12-24,5
+sao sebastiao do alto,2023-01-01,0
+sao sebastiao do alto,2023-01-08,0
+sao sebastiao do alto,2023-01-15,0
+sao sebastiao do alto,2023-01-22,0
+sao sebastiao do alto,2023-01-29,0
+sao sebastiao do alto,2023-02-05,0
+sao sebastiao do alto,2023-02-12,0
+sao sebastiao do alto,2023-02-19,0
+sao sebastiao do alto,2023-02-26,0
+sao sebastiao do alto,2023-03-05,0
+sao sebastiao do alto,2023-03-12,0
+sao sebastiao do alto,2023-03-19,0
+sao sebastiao do alto,2023-03-26,0
+sao sebastiao do alto,2023-04-02,0
+sao sebastiao do alto,2023-04-09,0
+sao sebastiao do alto,2023-04-16,0
+sao sebastiao do alto,2023-04-23,0
+sao sebastiao do alto,2023-04-30,0
+sao sebastiao do alto,2023-05-07,0
+sao sebastiao do alto,2023-05-14,0
+sao sebastiao do alto,2023-05-21,0
+sao sebastiao do alto,2023-05-28,0
+sao sebastiao do alto,2023-06-04,0
+sao sebastiao do alto,2023-06-11,0
+sao sebastiao do alto,2023-06-18,0
+sao sebastiao do alto,2023-06-25,0
+sao sebastiao do alto,2023-07-02,0
+sao sebastiao do alto,2023-07-09,0
+sao sebastiao do alto,2023-07-16,0
+sao sebastiao do alto,2023-07-23,0
+sao sebastiao do alto,2023-07-30,0
+sao sebastiao do alto,2023-08-06,0
+sao sebastiao do alto,2023-08-13,0
+sao sebastiao do alto,2023-08-20,0
+sao sebastiao do alto,2023-08-27,0
+sao sebastiao do alto,2023-09-03,0
+sao sebastiao do alto,2023-09-10,0
+sao sebastiao do alto,2023-09-17,0
+sao sebastiao do alto,2023-09-24,0
+sao sebastiao do alto,2023-10-01,0
+sao sebastiao do alto,2023-10-08,0
+sao sebastiao do alto,2023-10-15,0
+sao sebastiao do alto,2023-10-22,0
+sao sebastiao do alto,2023-10-29,0
+sao sebastiao do alto,2023-11-05,0
+sao sebastiao do alto,2023-11-12,0
+sao sebastiao do alto,2023-11-19,1
+sao sebastiao do alto,2023-11-26,3
+sao sebastiao do alto,2023-12-03,2
+sao sebastiao do alto,2023-12-10,2
+sao sebastiao do alto,2023-12-17,0
+sao sebastiao do alto,2023-12-24,10
+sapucaia,2023-01-01,0
+sapucaia,2023-01-08,0
+sapucaia,2023-01-15,0
+sapucaia,2023-01-22,1
+sapucaia,2023-01-29,2
+sapucaia,2023-02-05,5
+sapucaia,2023-02-12,7
+sapucaia,2023-02-19,1
+sapucaia,2023-02-26,5
+sapucaia,2023-03-05,2
+sapucaia,2023-03-12,11
+sapucaia,2023-03-19,4
+sapucaia,2023-03-26,20
+sapucaia,2023-04-02,6
+sapucaia,2023-04-09,4
+sapucaia,2023-04-16,9
+sapucaia,2023-04-23,4
+sapucaia,2023-04-30,3
+sapucaia,2023-05-07,0
+sapucaia,2023-05-14,3
+sapucaia,2023-05-21,1
+sapucaia,2023-05-28,2
+sapucaia,2023-06-04,2
+sapucaia,2023-06-11,2
+sapucaia,2023-06-18,0
+sapucaia,2023-06-25,2
+sapucaia,2023-07-02,1
+sapucaia,2023-07-09,2
+sapucaia,2023-07-16,1
+sapucaia,2023-07-23,0
+sapucaia,2023-07-30,0
+sapucaia,2023-08-06,1
+sapucaia,2023-08-13,0
+sapucaia,2023-08-20,0
+sapucaia,2023-08-27,0
+sapucaia,2023-09-03,0
+sapucaia,2023-09-10,1
+sapucaia,2023-09-17,0
+sapucaia,2023-09-24,2
+sapucaia,2023-10-01,2
+sapucaia,2023-10-08,0
+sapucaia,2023-10-15,1
+sapucaia,2023-10-22,5
+sapucaia,2023-10-29,1
+sapucaia,2023-11-05,7
+sapucaia,2023-11-12,4
+sapucaia,2023-11-19,2
+sapucaia,2023-11-26,3
+sapucaia,2023-12-03,10
+sapucaia,2023-12-10,12
+sapucaia,2023-12-17,7
+sapucaia,2023-12-24,11
+saquarema,2023-01-01,2
+saquarema,2023-01-08,1
+saquarema,2023-01-15,6
+saquarema,2023-01-22,4
+saquarema,2023-01-29,5
+saquarema,2023-02-05,4
+saquarema,2023-02-12,4
+saquarema,2023-02-19,3
+saquarema,2023-02-26,10
+saquarema,2023-03-05,9
+saquarema,2023-03-12,11
+saquarema,2023-03-19,10
+saquarema,2023-03-26,13
+saquarema,2023-04-02,1
+saquarema,2023-04-09,5
+saquarema,2023-04-16,6
+saquarema,2023-04-23,7
+saquarema,2023-04-30,7
+saquarema,2023-05-07,2
+saquarema,2023-05-14,1
+saquarema,2023-05-21,4
+saquarema,2023-05-28,8
+saquarema,2023-06-04,2
+saquarema,2023-06-11,6
+saquarema,2023-06-18,3
+saquarema,2023-06-25,2
+saquarema,2023-07-02,0
+saquarema,2023-07-09,6
+saquarema,2023-07-16,4
+saquarema,2023-07-23,2
+saquarema,2023-07-30,1
+saquarema,2023-08-06,0
+saquarema,2023-08-13,1
+saquarema,2023-08-20,2
+saquarema,2023-08-27,0
+saquarema,2023-09-03,1
+saquarema,2023-09-10,3
+saquarema,2023-09-17,3
+saquarema,2023-09-24,1
+saquarema,2023-10-01,1
+saquarema,2023-10-08,2
+saquarema,2023-10-15,4
+saquarema,2023-10-22,2
+saquarema,2023-10-29,11
+saquarema,2023-11-05,9
+saquarema,2023-11-12,11
+saquarema,2023-11-19,18
+saquarema,2023-11-26,11
+saquarema,2023-12-03,11
+saquarema,2023-12-10,5
+saquarema,2023-12-17,10
+saquarema,2023-12-24,10
+seropedica,2023-01-01,0
+seropedica,2023-01-08,1
+seropedica,2023-01-15,1
+seropedica,2023-01-22,1
+seropedica,2023-03-12,2
+seropedica,2023-03-19,5
+seropedica,2023-03-26,1
+seropedica,2023-04-02,0
+seropedica,2023-04-09,2
+seropedica,2023-04-16,0
+seropedica,2023-04-23,0
+seropedica,2023-04-30,0
+seropedica,2023-05-28,1
+seropedica,2023-06-04,0
+seropedica,2023-06-11,4
+seropedica,2023-06-18,4
+seropedica,2023-06-25,0
+seropedica,2023-07-02,0
+seropedica,2023-07-09,0
+seropedica,2023-07-16,4
+seropedica,2023-07-23,1
+seropedica,2023-07-30,0
+seropedica,2023-08-06,0
+seropedica,2023-08-13,0
+seropedica,2023-08-20,1
+seropedica,2023-08-27,1
+seropedica,2023-09-03,2
+seropedica,2023-09-10,1
+seropedica,2023-09-17,1
+seropedica,2023-09-24,1
+seropedica,2023-10-01,0
+seropedica,2023-10-08,0
+seropedica,2023-10-15,0
+seropedica,2023-10-22,0
+seropedica,2023-10-29,3
+seropedica,2023-11-05,4
+seropedica,2023-11-12,1
+seropedica,2023-11-19,8
+seropedica,2023-11-26,0
+seropedica,2023-12-03,0
+seropedica,2023-12-10,1
+seropedica,2023-12-17,0
+seropedica,2023-12-24,2
+silva jardim,2023-01-01,0
+silva jardim,2023-01-08,0
+silva jardim,2023-01-15,0
+silva jardim,2023-01-22,0
+silva jardim,2023-01-29,0
+silva jardim,2023-02-05,0
+silva jardim,2023-02-12,0
+silva jardim,2023-02-19,0
+silva jardim,2023-02-26,0
+silva jardim,2023-03-05,0
+silva jardim,2023-03-12,0
+silva jardim,2023-03-19,1
+silva jardim,2023-03-26,0
+silva jardim,2023-04-02,0
+silva jardim,2023-04-09,0
+silva jardim,2023-04-16,0
+silva jardim,2023-04-23,0
+silva jardim,2023-04-30,0
+silva jardim,2023-05-07,0
+silva jardim,2023-05-14,0
+silva jardim,2023-05-21,0
+silva jardim,2023-05-28,0
+silva jardim,2023-06-04,1
+silva jardim,2023-06-11,0
+silva jardim,2023-06-18,0
+silva jardim,2023-06-25,0
+silva jardim,2023-07-02,0
+silva jardim,2023-07-09,0
+silva jardim,2023-07-16,0
+silva jardim,2023-07-23,0
+silva jardim,2023-07-30,0
+silva jardim,2023-08-06,0
+silva jardim,2023-08-13,0
+silva jardim,2023-08-20,0
+silva jardim,2023-08-27,0
+silva jardim,2023-09-03,0
+silva jardim,2023-09-10,0
+silva jardim,2023-09-17,2
+silva jardim,2023-09-24,0
+silva jardim,2023-10-01,1
+silva jardim,2023-10-08,0
+silva jardim,2023-10-15,0
+silva jardim,2023-10-22,0
+silva jardim,2023-10-29,0
+silva jardim,2023-11-05,0
+silva jardim,2023-11-12,0
+silva jardim,2023-11-19,0
+silva jardim,2023-11-26,0
+silva jardim,2023-12-03,0
+silva jardim,2023-12-10,0
+silva jardim,2023-12-17,0
+silva jardim,2023-12-24,0
+sumidouro,2023-01-01,0
+sumidouro,2023-01-08,0
+sumidouro,2023-01-15,0
+sumidouro,2023-01-22,0
+sumidouro,2023-01-29,0
+sumidouro,2023-02-05,0
+sumidouro,2023-02-12,1
+sumidouro,2023-02-19,0
+sumidouro,2023-02-26,0
+sumidouro,2023-03-05,8
+sumidouro,2023-03-12,7
+sumidouro,2023-03-19,15
+sumidouro,2023-03-26,16
+sumidouro,2023-04-02,12
+sumidouro,2023-04-09,16
+sumidouro,2023-04-16,11
+sumidouro,2023-04-23,4
+sumidouro,2023-04-30,7
+sumidouro,2023-05-07,7
+sumidouro,2023-05-14,8
+sumidouro,2023-05-21,3
+sumidouro,2023-05-28,1
+sumidouro,2023-06-04,2
+sumidouro,2023-06-11,2
+sumidouro,2023-06-18,2
+sumidouro,2023-06-25,1
+sumidouro,2023-07-02,0
+sumidouro,2023-07-09,0
+sumidouro,2023-07-16,1
+sumidouro,2023-07-23,0
+sumidouro,2023-07-30,0
+sumidouro,2023-08-06,0
+sumidouro,2023-08-13,0
+sumidouro,2023-08-20,0
+sumidouro,2023-08-27,0
+sumidouro,2023-09-03,0
+sumidouro,2023-09-10,0
+sumidouro,2023-09-17,1
+sumidouro,2023-09-24,0
+sumidouro,2023-10-01,0
+sumidouro,2023-10-08,0
+sumidouro,2023-10-15,1
+sumidouro,2023-10-22,0
+sumidouro,2023-10-29,0
+sumidouro,2023-11-05,1
+sumidouro,2023-11-12,1
+sumidouro,2023-11-19,0
+sumidouro,2023-11-26,0
+sumidouro,2023-12-03,0
+sumidouro,2023-12-10,7
+sumidouro,2023-12-17,8
+sumidouro,2023-12-24,6
+tangua,2023-01-01,0
+tangua,2023-01-08,0
+tangua,2023-01-15,0
+tangua,2023-01-22,1
+tangua,2023-01-29,2
+tangua,2023-02-05,7
+tangua,2023-02-12,6
+tangua,2023-02-19,1
+tangua,2023-02-26,6
+tangua,2023-03-05,9
+tangua,2023-03-12,16
+tangua,2023-03-19,12
+tangua,2023-03-26,10
+tangua,2023-04-02,5
+tangua,2023-04-09,2
+tangua,2023-04-16,1
+tangua,2023-04-23,3
+tangua,2023-04-30,4
+tangua,2023-05-07,0
+tangua,2023-05-14,0
+tangua,2023-05-21,3
+tangua,2023-05-28,5
+tangua,2023-06-04,4
+tangua,2023-06-11,9
+tangua,2023-06-18,2
+tangua,2023-06-25,2
+tangua,2023-07-02,1
+tangua,2023-07-09,0
+tangua,2023-07-16,0
+tangua,2023-07-23,1
+tangua,2023-07-30,0
+tangua,2023-08-06,2
+tangua,2023-08-13,1
+tangua,2023-08-20,0
+tangua,2023-08-27,0
+tangua,2023-09-03,0
+tangua,2023-09-10,1
+tangua,2023-09-17,0
+tangua,2023-09-24,0
+tangua,2023-10-01,0
+tangua,2023-10-08,0
+tangua,2023-10-15,0
+tangua,2023-10-22,0
+tangua,2023-10-29,0
+tangua,2023-11-05,0
+tangua,2023-11-12,0
+tangua,2023-11-19,0
+tangua,2023-11-26,0
+tangua,2023-12-03,0
+tangua,2023-12-10,0
+tangua,2023-12-17,0
+tangua,2023-12-24,0
+teresopolis,2023-01-01,0
+teresopolis,2023-01-08,0
+teresopolis,2023-01-15,0
+teresopolis,2023-01-22,0
+teresopolis,2023-01-29,0
+teresopolis,2023-02-05,4
+teresopolis,2023-02-12,1
+teresopolis,2023-02-19,0
+teresopolis,2023-02-26,2
+teresopolis,2023-03-05,1
+teresopolis,2023-03-12,2
+teresopolis,2023-03-19,1
+teresopolis,2023-03-26,3
+teresopolis,2023-04-02,0
+teresopolis,2023-04-09,1
+teresopolis,2023-04-16,1
+teresopolis,2023-04-23,4
+teresopolis,2023-04-30,1
+teresopolis,2023-05-07,1
+teresopolis,2023-05-14,2
+teresopolis,2023-05-21,0
+teresopolis,2023-05-28,3
+teresopolis,2023-06-04,1
+teresopolis,2023-06-11,1
+teresopolis,2023-06-18,0
+teresopolis,2023-06-25,0
+teresopolis,2023-07-02,0
+teresopolis,2023-07-09,0
+teresopolis,2023-07-16,2
+teresopolis,2023-07-23,0
+teresopolis,2023-07-30,0
+teresopolis,2023-08-06,0
+teresopolis,2023-08-13,0
+teresopolis,2023-08-20,1
+teresopolis,2023-08-27,0
+teresopolis,2023-09-03,0
+teresopolis,2023-09-10,0
+teresopolis,2023-09-17,0
+teresopolis,2023-09-24,1
+teresopolis,2023-10-01,0
+teresopolis,2023-10-08,0
+teresopolis,2023-10-15,0
+teresopolis,2023-10-22,0
+teresopolis,2023-10-29,0
+teresopolis,2023-11-05,0
+teresopolis,2023-11-12,0
+teresopolis,2023-11-19,0
+teresopolis,2023-11-26,0
+teresopolis,2023-12-03,0
+teresopolis,2023-12-10,0
+teresopolis,2023-12-17,0
+teresopolis,2023-12-24,2
+trajano de moraes,2023-01-01,0
+trajano de moraes,2023-01-08,0
+trajano de moraes,2023-01-15,0
+trajano de moraes,2023-01-22,3
+trajano de moraes,2023-01-29,0
+trajano de moraes,2023-02-05,0
+trajano de moraes,2023-02-12,0
+trajano de moraes,2023-02-19,0
+trajano de moraes,2023-02-26,0
+trajano de moraes,2023-03-05,0
+trajano de moraes,2023-03-12,0
+trajano de moraes,2023-03-19,0
+trajano de moraes,2023-03-26,0
+trajano de moraes,2023-04-02,0
+trajano de moraes,2023-04-09,0
+trajano de moraes,2023-04-16,0
+trajano de moraes,2023-04-23,0
+trajano de moraes,2023-04-30,0
+trajano de moraes,2023-05-07,0
+trajano de moraes,2023-05-14,0
+trajano de moraes,2023-05-21,0
+trajano de moraes,2023-05-28,0
+trajano de moraes,2023-06-04,0
+trajano de moraes,2023-06-11,0
+trajano de moraes,2023-06-18,0
+trajano de moraes,2023-06-25,0
+trajano de moraes,2023-07-02,0
+trajano de moraes,2023-07-09,0
+trajano de moraes,2023-07-16,0
+trajano de moraes,2023-07-23,0
+trajano de moraes,2023-07-30,0
+trajano de moraes,2023-08-06,0
+trajano de moraes,2023-08-13,0
+trajano de moraes,2023-08-20,0
+trajano de moraes,2023-08-27,0
+trajano de moraes,2023-09-03,0
+trajano de moraes,2023-09-10,0
+trajano de moraes,2023-09-17,0
+trajano de moraes,2023-09-24,0
+trajano de moraes,2023-10-01,0
+trajano de moraes,2023-10-08,0
+trajano de moraes,2023-10-15,0
+trajano de moraes,2023-10-22,0
+trajano de moraes,2023-10-29,0
+trajano de moraes,2023-11-05,0
+trajano de moraes,2023-11-12,0
+trajano de moraes,2023-11-19,2
+trajano de moraes,2023-11-26,0
+trajano de moraes,2023-12-03,0
+trajano de moraes,2023-12-10,0
+trajano de moraes,2023-12-17,1
+trajano de moraes,2023-12-24,0
+tres rios,2023-01-01,1
+tres rios,2023-01-08,5
+tres rios,2023-01-15,4
+tres rios,2023-01-22,2
+tres rios,2023-01-29,1
+tres rios,2023-02-05,5
+tres rios,2023-02-12,6
+tres rios,2023-02-19,6
+tres rios,2023-02-26,11
+tres rios,2023-03-05,7
+tres rios,2023-03-12,11
+tres rios,2023-03-19,11
+tres rios,2023-03-26,16
+tres rios,2023-04-02,39
+tres rios,2023-04-09,49
+tres rios,2023-04-16,34
+tres rios,2023-04-23,41
+tres rios,2023-04-30,34
+tres rios,2023-05-07,37
+tres rios,2023-05-14,57
+tres rios,2023-05-21,52
+tres rios,2023-05-28,49
+tres rios,2023-06-04,44
+tres rios,2023-06-11,38
+tres rios,2023-06-18,25
+tres rios,2023-06-25,9
+tres rios,2023-07-02,17
+tres rios,2023-07-09,14
+tres rios,2023-07-16,10
+tres rios,2023-07-23,12
+tres rios,2023-07-30,9
+tres rios,2023-08-06,9
+tres rios,2023-08-13,16
+tres rios,2023-08-20,11
+tres rios,2023-08-27,5
+tres rios,2023-09-03,5
+tres rios,2023-09-10,4
+tres rios,2023-09-17,2
+tres rios,2023-09-24,9
+tres rios,2023-10-01,21
+tres rios,2023-10-08,27
+tres rios,2023-10-15,18
+tres rios,2023-10-22,22
+tres rios,2023-10-29,28
+tres rios,2023-11-05,37
+tres rios,2023-11-12,33
+tres rios,2023-11-19,49
+tres rios,2023-11-26,51
+tres rios,2023-12-03,84
+tres rios,2023-12-10,66
+tres rios,2023-12-17,74
+tres rios,2023-12-24,90
+valenca,2023-07-09,1
+valenca,2023-07-16,0
+valenca,2023-08-13,0
+valenca,2023-08-20,1
+valenca,2023-08-27,1
+valenca,2023-09-03,2
+valenca,2023-09-10,2
+valenca,2023-09-17,2
+valenca,2023-09-24,0
+valenca,2023-10-01,0
+valenca,2023-10-08,1
+valenca,2023-10-15,0
+valenca,2023-10-22,0
+valenca,2023-10-29,0
+valenca,2023-11-05,0
+valenca,2023-11-12,0
+valenca,2023-11-19,0
+valenca,2023-11-26,1
+valenca,2023-12-03,2
+valenca,2023-12-10,4
+valenca,2023-12-17,1
+valenca,2023-12-24,5
+varre-sai,2023-01-01,0
+varre-sai,2023-01-08,0
+varre-sai,2023-01-15,2
+varre-sai,2023-01-22,1
+varre-sai,2023-01-29,0
+varre-sai,2023-02-05,11
+varre-sai,2023-02-12,27
+varre-sai,2023-02-19,41
+varre-sai,2023-02-26,32
+varre-sai,2023-03-05,45
+varre-sai,2023-03-12,62
+varre-sai,2023-03-19,79
+varre-sai,2023-03-26,83
+varre-sai,2023-04-02,56
+varre-sai,2023-04-09,56
+varre-sai,2023-04-16,65
+varre-sai,2023-04-23,21
+varre-sai,2023-04-30,2
+varre-sai,2023-05-07,0
+varre-sai,2023-05-14,1
+varre-sai,2023-05-21,16
+varre-sai,2023-05-28,22
+varre-sai,2023-06-04,9
+varre-sai,2023-06-11,12
+varre-sai,2023-06-18,11
+varre-sai,2023-06-25,4
+varre-sai,2023-07-02,3
+varre-sai,2023-07-09,2
+varre-sai,2023-07-16,0
+varre-sai,2023-07-23,0
+varre-sai,2023-07-30,0
+varre-sai,2023-08-06,0
+varre-sai,2023-08-13,0
+varre-sai,2023-08-20,0
+varre-sai,2023-08-27,0
+varre-sai,2023-09-03,0
+varre-sai,2023-09-10,0
+varre-sai,2023-09-17,0
+varre-sai,2023-09-24,0
+varre-sai,2023-10-01,0
+varre-sai,2023-10-08,0
+varre-sai,2023-10-15,0
+varre-sai,2023-10-22,0
+varre-sai,2023-10-29,0
+varre-sai,2023-11-05,0
+varre-sai,2023-11-12,0
+varre-sai,2023-11-19,0
+varre-sai,2023-11-26,0
+varre-sai,2023-12-03,0
+varre-sai,2023-12-10,0
+varre-sai,2023-12-17,0
+varre-sai,2023-12-24,3
+vassouras,2023-01-01,2
+vassouras,2023-01-08,4
+vassouras,2023-01-15,2
+vassouras,2023-01-22,0
+vassouras,2023-01-29,4
+vassouras,2023-02-05,3
+vassouras,2023-02-12,1
+vassouras,2023-02-19,7
+vassouras,2023-02-26,5
+vassouras,2023-03-05,10
+vassouras,2023-03-12,17
+vassouras,2023-03-19,15
+vassouras,2023-03-26,13
+vassouras,2023-04-02,10
+vassouras,2023-04-09,13
+vassouras,2023-04-16,12
+vassouras,2023-04-23,15
+vassouras,2023-04-30,11
+vassouras,2023-05-07,3
+vassouras,2023-05-14,5
+vassouras,2023-05-21,4
+vassouras,2023-05-28,5
+vassouras,2023-06-04,2
+vassouras,2023-06-11,1
+vassouras,2023-06-18,3
+vassouras,2023-06-25,2
+vassouras,2023-07-02,1
+vassouras,2023-07-09,0
+vassouras,2023-07-16,1
+vassouras,2023-07-23,3
+vassouras,2023-07-30,1
+vassouras,2023-08-06,2
+vassouras,2023-08-13,2
+vassouras,2023-08-20,0
+vassouras,2023-08-27,2
+vassouras,2023-09-03,2
+vassouras,2023-09-10,1
+vassouras,2023-09-17,6
+vassouras,2023-09-24,2
+vassouras,2023-10-01,2
+vassouras,2023-10-08,4
+vassouras,2023-10-15,1
+vassouras,2023-10-22,1
+vassouras,2023-10-29,1
+vassouras,2023-11-05,1
+vassouras,2023-11-12,1
+vassouras,2023-11-19,1
+vassouras,2023-11-26,4
+vassouras,2023-12-03,4
+vassouras,2023-12-10,4
+vassouras,2023-12-17,0
+vassouras,2023-12-24,4
+volta redonda,2023-01-01,0
+volta redonda,2023-01-08,2
+volta redonda,2023-01-15,0
+volta redonda,2023-01-22,1
+volta redonda,2023-01-29,5
+volta redonda,2023-02-05,3
+volta redonda,2023-02-12,1
+volta redonda,2023-02-19,1
+volta redonda,2023-02-26,5
+volta redonda,2023-03-05,7
+volta redonda,2023-03-12,22
+volta redonda,2023-03-19,45
+volta redonda,2023-03-26,59
+volta redonda,2023-04-02,57
+volta redonda,2023-04-09,43
+volta redonda,2023-04-16,51
+volta redonda,2023-04-23,39
+volta redonda,2023-04-30,32
+volta redonda,2023-05-07,39
+volta redonda,2023-05-14,32
+volta redonda,2023-05-21,27
+volta redonda,2023-05-28,17
+volta redonda,2023-06-04,18
+volta redonda,2023-06-11,8
+volta redonda,2023-06-18,11
+volta redonda,2023-06-25,14
+volta redonda,2023-07-02,5
+volta redonda,2023-07-09,4
+volta redonda,2023-07-16,2
+volta redonda,2023-07-23,1
+volta redonda,2023-07-30,3
+volta redonda,2023-08-06,1
+volta redonda,2023-08-13,0
+volta redonda,2023-08-20,3
+volta redonda,2023-08-27,2
+volta redonda,2023-09-03,1
+volta redonda,2023-09-10,1
+volta redonda,2023-09-17,9
+volta redonda,2023-09-24,5
+volta redonda,2023-10-01,4
+volta redonda,2023-10-08,2
+volta redonda,2023-10-15,4
+volta redonda,2023-10-22,6
+volta redonda,2023-10-29,6
+volta redonda,2023-11-05,2
+volta redonda,2023-11-12,12
+volta redonda,2023-11-19,17
+volta redonda,2023-11-26,22
+volta redonda,2023-12-03,47
+volta redonda,2023-12-10,56
+volta redonda,2023-12-17,21
+volta redonda,2023-12-24,50

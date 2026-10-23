@@ -14,7 +14,7 @@ def read(path):
         return list(csv.DictReader(f))
 
 
-def main():
+def main(apply=False):
     summary_path = OUT / "s2_climate_lag_sensitivity.csv"
     folds_path = OUT / "s2_climate_lag_sensitivity_folds.csv"
     rows, folds = read(summary_path), read(folds_path)
@@ -52,13 +52,25 @@ def main():
     config = read(ROOT / "config/manuscript_analysis.csv")[0]
     if int(config["case_lag_weeks"]) != 4:
         raise ValueError("Case lag differs from the four-week selection protocol.")
+    if apply:
+        config["weather_lag_weeks"] = best["climate_lag_weeks"]
+        with (ROOT / "config/manuscript_analysis.csv").open("w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=config)
+            writer.writeheader(); writer.writerow(config)
+        protocol_path = ROOT / "scripts/forecast/protocol.csv"
+        protocol = read(protocol_path)[0]
+        protocol["weather_lag_weeks"] = best["climate_lag_weeks"]
+        with protocol_path.open("w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=protocol)
+            writer.writeheader(); writer.writerow(protocol)
     if int(best["climate_lag_weeks"]) != int(config["weather_lag_weeks"]):
         raise ValueError(f"Selected {best['climate_lag_weeks']} weeks; update config and rerun models.")
     decision = dict(weather_lag_weeks=best["climate_lag_weeks"], case_lag_weeks=4,
                     validation_years="2020,2021,2022", selection_metric="cv_wape",
                     cv_wape=best["cv_wape"], cv_rmse=best["cv_rmse"], status="complete",
                     summary_md5=hashlib.md5(summary_path.read_bytes()).hexdigest(),
-                    folds_md5=hashlib.md5(folds_path.read_bytes()).hexdigest())
+                    folds_md5=hashlib.md5(folds_path.read_bytes()).hexdigest(),
+                    panel_md5=hashlib.md5((ROOT / "data/complete_combined_datasets.csv").read_bytes()).hexdigest())
     with (OUT / "selection_decision.csv").open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=decision)
         writer.writeheader()
@@ -66,4 +78,7 @@ def main():
     print(f"Verified fresh pre-2023 selection: {best['climate_lag_weeks']} weeks.")
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--apply", action="store_true", help="Apply the verified pre-2023 winner to both configurations")
+    main(parser.parse_args().apply)

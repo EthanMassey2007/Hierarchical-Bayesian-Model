@@ -1,0 +1,139 @@
+{
+  "status": "review_required",
+  "flagged_models": [
+    "S10",
+    "S11"
+  ],
+  "interpretation": "Screening only; passing does not establish calibration, plausibility or real-time validity.",
+  "models": {
+    "M0": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 323.515512856964,
+      "examples": []
+    },
+    "M2": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 387.280344306196,
+      "examples": []
+    },
+    "M5": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3040.22763753196,
+      "examples": []
+    },
+    "S1": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3022.79021181251,
+      "examples": []
+    },
+    "S2": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3972.61659834142,
+      "examples": []
+    },
+    "S3": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3527.60683070871,
+      "examples": []
+    },
+    "S4": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 4056.88794088504,
+      "examples": []
+    },
+    "S6": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3480.69152760377,
+      "examples": []
+    },
+    "S7": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3536.56362989579,
+      "examples": []
+    },
+    "S8": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3325.93482350092,
+      "examples": []
+    },
+    "S9": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 0,
+      "max_prediction": 3335.88520798675,
+      "examples": []
+    },
+    "S10": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 1,
+      "max_prediction": 1572806.16880128,
+      "examples": [
+        {
+          "municipio": "paraty",
+          "date": "2023-03-26",
+          "issue_date": "2023-03-26",
+          "cases": "228",
+          "cases_lag": "78",
+          "cases_lag_source_date": "2023-02-26",
+          "neighbor_lag_source_date": "2023-02-26",
+          "weather_lag_source_date": "2023-02-19",
+          "model": "S10",
+          "predicted_cases": "1572806.16880128"
+        }
+      ]
+    },
+    "S11": {
+      "training_max": 1864.0,
+      "review_threshold": 186400.0,
+      "flagged_rows": 2,
+      "max_prediction": 1659901.11542791,
+      "examples": [
+        {
+          "municipio": "paraty",
+          "date": "2023-03-26",
+          "issue_date": "2023-03-26",
+          "cases": "228",
+          "cases_lag": "78",
+          "cases_lag_source_date": "2023-02-26",
+          "neighbor_lag_source_date": "2023-02-26",
+          "weather_lag_source_date": "2023-02-19",
+          "model": "S11",
+          "predicted_cases": "1659901.11542791"
+        },
+        {
+          "municipio": "angra dos reis",
+          "date": "2023-12-17",
+          "issue_date": "2023-12-17",
+          "cases": "47",
+          "cases_lag": "52",
+          "cases_lag_source_date": "2023-11-19",
+          "neighbor_lag_source_date": "2023-11-19",
+          "weather_lag_source_date": "2023-11-12",
+          "model": "S11",
+          "predicted_cases": "266540.180593399"
+        }
+      ]
+    }
+  }
+}

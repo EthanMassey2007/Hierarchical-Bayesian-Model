@@ -1,3 +1,5 @@
+> **Predictive results superseded:** use the full-year forecast run named in `outputs/forecast_2023/CURRENT` and its `manuscript_changes.md` and `forecast_table.tex`. The January-only predictive rankings and evaluation wording below are historical. The full-data association corrections remain relevant.
+
 # Manuscript changes after the corrected analysis
 
 Verified model run: `20261013T125407_72383`.

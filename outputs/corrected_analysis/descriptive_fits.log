@@ -1,0 +1,146 @@
+HBM_PROJECT_DIR="/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model" Rscript scripts/analysis/run_all_models_collect_results.R
+Project: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model 
+
+=========================================================
+Running R_M0 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m0.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M0.log 
+=========================================================
+
+=========================================================
+Running R_M1 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m1_covariates.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M1.log 
+=========================================================
+
+=========================================================
+Running R_M2 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m2_lag_weather.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M2.log 
+=========================================================
+
+=========================================================
+Running R_M3 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m3_interpolation.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M3.log 
+=========================================================
+
+=========================================================
+Running R_M4 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m4_lag_cases.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M4.log 
+=========================================================
+
+=========================================================
+Running R_M5 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/baseline/base_model_r_m5_lag_weather_cases.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/R_M5.log 
+=========================================================
+
+=========================================================
+Running S1 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s1.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S1.log 
+=========================================================
+
+=========================================================
+Running S2 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s2.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S2.log 
+=========================================================
+
+=========================================================
+Running S3 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s3.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S3.log 
+=========================================================
+
+=========================================================
+Running S4 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s4_road.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S4.log 
+=========================================================
+
+=========================================================
+Running S5 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s5_air.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S5.log 
+=========================================================
+
+=========================================================
+Running S6 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S6.log 
+=========================================================
+
+=========================================================
+Running S7 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S7.log 
+=========================================================
+
+=========================================================
+Running S8 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S8.log 
+=========================================================
+
+=========================================================
+Running S9 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S9.log 
+=========================================================
+
+=========================================================
+Running S10 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S10.log 
+=========================================================
+
+=========================================================
+Running S11 
+Script: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R 
+Log: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/run_logs/S11.log 
+=========================================================
+
+Common held-out observations: 320 
+     model eligible_test_n common_test_n excluded_from_common
+    <char>           <int>         <int>                <int>
+ 1:   R_M0             368           320                   48
+ 2:   R_M1             320           320                    0
+ 3:   R_M2             360           320                   40
+ 4:   R_M3             320           320                    0
+ 5:   R_M4             320           320                    0
+ 6:   R_M5             360           320                   40
+ 7:     S1             360           320                   40
+ 8:     S2             360           320                   40
+ 9:     S3             360           320                   40
+10:     S4             360           320                   40
+11:     S5             360           320                   40
+12:     S6             360           320                   40
+13:     S7             360           320                   40
+14:     S8             360           320                   40
+15:     S9             360           320                   40
+16:    S10             360           320                   40
+17:    S11             360           320                   40
+     model test_n      mae     rmse      wape        r2 criteria_group
+    <char>  <int>    <num>    <num>     <num>     <num>         <char>
+ 1:   R_M0    320 6.562932 16.83444 0.6965633 0.7066593          fit_1
+ 2:   R_M1    320 6.664748 17.88342 0.7073696 0.6689633          fit_2
+ 3:   R_M2    320 6.719080 18.74352 0.7131362 0.6363554          fit_3
+ 4:   R_M3    320 6.661974 17.76625 0.7070752 0.6732870          fit_4
+ 5:   R_M4    320 4.728653 12.85457 0.5018802 0.8289630          fit_5
+ 6:   R_M5    320 4.247627 10.94595 0.4508261 0.8759827          fit_3
+ 7:     S1    320 4.245141 10.93679 0.4505622 0.8761903          fit_3
+ 8:     S2    320 4.031561 10.12073 0.4278937 0.8939774          fit_3
+ 9:     S3    320 4.227593 10.91109 0.4486998 0.8767714          fit_3
+10:     S4    320 4.021639 10.08600 0.4268407 0.8947037          fit_3
+11:     S5    320 4.000191 10.03230 0.4245642 0.8958221          fit_3
+12:     S6    320 4.153060 10.40616 0.4407891 0.8879129          fit_3
+13:     S7    320 4.293395 11.02899 0.4556837 0.8740940          fit_3
+14:     S8    320 4.361999 11.13522 0.4629651 0.8716569          fit_3
+15:     S9    320 4.441573 11.65219 0.4714107 0.8594631          fit_3
+16:    S10    320 4.065051 10.17639 0.4314482 0.8928079          fit_3
+17:    S11    320 4.221293 10.34289 0.4480311 0.8892717          fit_3
+
+Results: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/all_model_results_table.csv 

@@ -9,10 +9,10 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 R_M2 dataframe built
-Original rows: 76544 
-Model rows: 30761 
-Dropped missing model covariates: 2727 
-Municipios: 92 
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -71,35 +71,32 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=6396
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=18651
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
 
 R_M2 full-data fixed effects:
-                term        mean         sd  0.025quant   0.5quant 0.975quant
-              <char>       <num>      <num>       <num>      <num>      <num>
-1:       (Intercept) -0.12675429 0.37210186 -0.86815891 -0.1266917 0.61430837
-2:    rainfall_lag_z  0.24456297 0.03034675  0.18482494  0.2446482 0.30382094
-3:    humidity_lag_z  0.01857382 0.01768041 -0.01609731  0.0185745 0.05324105
-4: temperature_lag_z  0.10346710 0.02586991  0.05272263  0.1034753 0.15416514
-5:            idhm_z  0.97886575 0.14935378  0.68543705  0.9788255 1.27252347
-         mode          kld
-        <num>        <num>
-1: -0.1266921 1.457646e-08
-2:  0.2446502 2.178175e-09
-3:  0.0185745 6.332434e-11
-4:  0.1034754 2.193908e-10
-5:  0.9788257 1.007004e-08
+                term         mean         sd  0.025quant     0.5quant
+              <char>        <num>      <num>       <num>        <num>
+1:       (Intercept) -0.114099755 0.38379994 -0.87945301 -0.114039275
+2:    rainfall_lag_z  0.096225083 0.01479608  0.06721012  0.096225415
+3:    humidity_lag_z -0.007052935 0.01818702 -0.04272631 -0.007049344
+4: temperature_lag_z  0.137981599 0.02488840  0.08910836  0.138006705
+5:            idhm_z  0.992151866 0.15022328  0.69698963  0.992110989
+   0.975quant         mode          kld
+        <num>        <num>        <num>
+1: 0.65091885 -0.114040390 3.164113e-09
+2: 0.12523815  0.096225415 4.620446e-11
+3: 0.02860003 -0.007049315 6.043685e-11
+4: 0.18671319  0.138007190 3.305324e-10
+5: 1.28754575  0.992110790 1.031227e-08
 
 R_M2 full-data criteria:
     model                      description      dic     waic      lpml
    <char>                           <char>    <num>    <num>     <num>
-1:   R_M2 base + lagged weather covariates 100191.8 100284.9 -50143.56
+1:   R_M2 base + lagged weather covariates 101080.5 101172.3 -50587.13
    mean_log_cpo
           <num>
-1:    -1.630102
+1:    -1.637919
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -157,7 +154,6 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=8613
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -215,28 +211,31 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=4360
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=6113
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 26100 
-Test rows: 364 
+Train rows: 26273 
+Test rows: 360 
 Dropped test rows with lagged cases inside test period: 0 
 No-leakage policy: scaler fit on training data only.
 
 R_M2 train/test metrics:
 Index: <split>
-    model  split      mae     rmse      wape       r2
-   <char> <char>    <num>    <num>     <num>    <num>
-1:   R_M2  train 4.055705 22.62420 0.8794262 0.564739
-2:   R_M2   test 6.410602 18.90166 0.7403107 0.584088
+    model  split      mae     rmse      wape        r2
+   <char> <char>    <num>    <num>     <num>     <num>
+1:   R_M2  train 4.093535 22.26835 0.8781841 0.5777352
+2:   R_M2   test 6.370099 17.82846 0.7282425 0.6337383
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          26100   2017-02-27 2022-12-26
-2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
+1:                   training_fit          26273   2017-02-05 2022-12-25
+2: model_eligible_not_cross_model            360   2023-01-01 2023-01-22
                    sample_signature
                              <char>
-1: b4fa1b87e8b78ccb472eab22a9fc5d0e
-2: ff4218f100ee16c444fb76d928e075f7
+1: 8b311cd38a71f049fc8dd214bb140b4d
+2: 3278147755eab5be3af06e7b6235507c
 
 Saved outputs:
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/r_m2_model_criteria.csv 

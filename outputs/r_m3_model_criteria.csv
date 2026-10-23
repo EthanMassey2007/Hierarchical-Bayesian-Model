@@ -1,2 +1,2 @@
 model,description,dic,waic,lpml,mean_log_cpo
-R_M3,base + same-week covariates + humidity/temperature interpolation,105301.667270634,105394.968037108,-52698.422969859,-1.64113303758397
+R_M3,base + same-week covariates + humidity/temperature interpolation,104577.271913465,104670.201693093,-52336.0170995859,-1.64325464220497

@@ -1,8 +1,8 @@
 # Shared fixed-window evaluation contract for the manuscript's R-INLA ladder.
 # Full-data descriptive fits remain separate. Only held-out predictions are scored.
-EVALUATION_START <- as.Date("2023-01-02")
-EVALUATION_END <- as.Date("2023-01-23")
-EVALUATION_PROTOCOL <- "common_observations_2023_january_v1"
+EVALUATION_START <- as.Date("2023-01-01")
+EVALUATION_END <- as.Date("2023-01-22")
+EVALUATION_PROTOCOL <- "common_observations_2023_january_source_calendar_v2"
 
 restrict_evaluation_window <- function(dt) {
   result <- copy(dt)[as.Date(date) >= EVALUATION_START & as.Date(date) <= EVALUATION_END]

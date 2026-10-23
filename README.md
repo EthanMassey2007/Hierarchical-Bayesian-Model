@@ -1,3 +1,5 @@
+> **23 October 2026 data correction:** Old numerical results below are historical and superseded. Observed rainfall and verified Sunday reporting dates now replace climatological rainfall and ISO dates. Replacement lag selection and model fits must finish before using results in the paper. See [publication status](PUBLICATION_READINESS.md).
+
 # Hierarchical Bayesian Dengue Modeling in Rio de Janeiro
 
 M5 is the main non-spatial benchmark. S2 is the main fixed-rainfall spatial model. S6 and S8 test spatial rainfall variation, while S10 and S11 extend the rainfall effect across time and space-time.

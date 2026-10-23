@@ -13,19 +13,19 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 M5/S6 rainfall-region dataframe built
-Original rows: 76544 
-Model rows: 30761 
-Dropped missing S6 covariates: 2727 
-Municipios: 92 
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S6 covariates: 2695 
+Municipios: 91 
 Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
 Rainfall-region reference: Rio de Janeiro 
 Rainfall-region interaction columns: rainfall_lag_region_Campos.dos.Goytacazes, rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, rainfall_lag_region_Petrópolis, rainfall_lag_region_Volta.Redonda...Barra.Mansa 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
-Rows with at least one neighbor lag value: 29069 
-INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpIjov8A/rj_municipality_inla.graph 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpaW6yHd/rj_municipality_inla.graph 
 Connected graph nodes: 87 
 Connected graph edges: 511 
-Isolated municipalities: 5 
+Isolated municipalities: 4 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -893,65 +893,149 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=10658
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=5455
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
 
 S6 full-data fixed effects:
                                                               mean         sd
-(Intercept)                                            -0.24302869 0.14922477
-rainfall_lag_z                                          0.08030605 0.03276757
-humidity_lag_z                                         -0.04689275 0.01442997
-temperature_lag_z                                       0.04564486 0.02068682
-idhm_z                                                  0.52519396 0.09088249
-log_cases_lag_z                                         0.92694874 0.01046491
-neighbor_log_cases_lag_z                                0.27542176 0.02014377
-rainfall_lag_region_Campos.dos.Goytacazes               0.25380056 0.02883133
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.06425137 0.03526915
-rainfall_lag_region_Petrópolis                          0.10384920 0.02883038
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.14501788 0.02584097
+(Intercept)                                            -0.24784101 0.14827861
+rainfall_lag_z                                          0.03504953 0.01749184
+humidity_lag_z                                         -0.05406877 0.01497456
+temperature_lag_z                                       0.06311441 0.02086230
+idhm_z                                                  0.54285208 0.08620865
+log_cases_lag_z                                         0.93905032 0.01044722
+neighbor_log_cases_lag_z                                0.29647813 0.02003217
+rainfall_lag_region_Campos.dos.Goytacazes               0.15310092 0.02259850
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.04050946 0.03238189
+rainfall_lag_region_Petrópolis                          0.07068388 0.02874624
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.13000569 0.02410751
                                                          0.025quant    0.5quant
-(Intercept)                                            -0.536149989 -0.24342711
-rainfall_lag_z                                          0.015379098  0.08048028
-humidity_lag_z                                         -0.075212217 -0.04688481
-temperature_lag_z                                       0.004958124  0.04568314
-idhm_z                                                  0.346330943  0.52532964
-log_cases_lag_z                                         0.906428383  0.92694855
-neighbor_log_cases_lag_z                                0.235914393  0.27542435
-rainfall_lag_region_Campos.dos.Goytacazes               0.197267221  0.25379963
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.133408720 -0.06425234
-rainfall_lag_region_Petrópolis                          0.047330995  0.10384336
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.094363612  0.14501119
-                                                         0.975quant        mode
-(Intercept)                                             0.052358400 -0.24345237
-rainfall_lag_z                                          0.144226046  0.08047316
-humidity_lag_z                                         -0.018618735 -0.04688484
-temperature_lag_z                                       0.086111007  0.04568252
-idhm_z                                                  0.703378483  0.52535153
-log_cases_lag_z                                         0.947470220  0.92694855
-neighbor_log_cases_lag_z                                0.314914335  0.27542437
-rainfall_lag_region_Campos.dos.Goytacazes               0.310339146  0.25379963
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.004911472 -0.06425235
-rainfall_lag_region_Petrópolis                          0.160400837  0.10384337
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.195710320  0.14501120
+(Intercept)                                            -0.540612619 -0.24810139
+rainfall_lag_z                                          0.000748795  0.03504969
+humidity_lag_z                                         -0.083442976 -0.05406511
+temperature_lag_z                                       0.022164436  0.06313039
+idhm_z                                                  0.372724624  0.54307720
+log_cases_lag_z                                         0.918565626  0.93904977
+neighbor_log_cases_lag_z                                0.257209775  0.29647337
+rainfall_lag_region_Campos.dos.Goytacazes               0.108789850  0.15309987
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.104005240 -0.04051044
+rainfall_lag_region_Petrópolis                          0.014325390  0.07068014
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.082736841  0.13000418
+                                                        0.975quant        mode
+(Intercept)                                             0.04651953 -0.24809705
+rainfall_lag_z                                          0.06934941  0.03504970
+humidity_lag_z                                         -0.02471536 -0.05406506
+temperature_lag_z                                       0.10397982  0.06313204
+idhm_z                                                  0.71176435  0.54309226
+log_cases_lag_z                                         0.95953811  0.93904977
+neighbor_log_cases_lag_z                                0.33577354  0.29647332
+rainfall_lag_region_Campos.dos.Goytacazes               0.19741796  0.15309987
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.02299192 -0.04051045
+rainfall_lag_region_Petrópolis                          0.12706364  0.07068012
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.17728311  0.13000418
                                                                 kld
-(Intercept)                                            6.442459e-06
-rainfall_lag_z                                         1.478226e-08
-humidity_lag_z                                         1.115897e-10
-temperature_lag_z                                      9.446020e-10
-idhm_z                                                 6.772131e-09
-log_cases_lag_z                                        4.600861e-11
-neighbor_log_cases_lag_z                               5.916102e-11
-rainfall_lag_region_Campos.dos.Goytacazes              4.799650e-11
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.711323e-11
-rainfall_lag_region_Petrópolis                         4.900655e-11
-rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.970185e-11
+(Intercept)                                            1.524045e-07
+rainfall_lag_z                                         4.393113e-11
+humidity_lag_z                                         6.582735e-11
+temperature_lag_z                                      1.821299e-10
+idhm_z                                                 1.470300e-08
+log_cases_lag_z                                        4.631461e-11
+neighbor_log_cases_lag_z                               5.671389e-11
+rainfall_lag_region_Campos.dos.Goytacazes              4.533119e-11
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.528903e-11
+rainfall_lag_region_Petrópolis                         5.177916e-11
+rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.564776e-11
 
 S6 full-data model criteria:
-    model      dic     waic
-   <char>    <num>    <num>
-1:     S6 92912.36 93076.59
+    model     dic     waic
+   <char>   <num>    <num>
+1:     S6 93656.4 93817.44
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_model_criteria.csv 
 Fixed effects: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_fixed_effects.csv 
 Average rainfall effect: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_average_rainfall_effect.csv 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -1280,25 +1364,25 @@ sh: /bin/kstat: No such file or directory
 S6 full-data region-specific rainfall effects:
                                region rainfall_effect_mean rainfall_effect_sd
                                <char>                <num>              <num>
-1:              Campos dos Goytacazes           0.33410661         0.03524007
-2: Macaé - Rio das Ostras - Cabo Frio           0.01605468         0.04369061
-3:                         Petrópolis           0.18415526         0.03022872
-4:                     Rio de Janeiro           0.08030605         0.03249396
-5:        Volta Redonda - Barra Mansa           0.22532393         0.02736010
+1:              Campos dos Goytacazes          0.188150455         0.01836629
+2: Macaé - Rio das Ostras - Cabo Frio         -0.005459926         0.03028080
+3:                         Petrópolis          0.105733411         0.02629703
+4:                     Rio de Janeiro          0.035049534         0.01803567
+5:        Volta Redonda - Barra Mansa          0.165055223         0.02105509
    rainfall_effect_q025 rainfall_effect_q975 rainfall_relative_risk
                   <num>                <num>                  <num>
-1:           0.26458544            0.4026495               1.396692
-2:          -0.06920640            0.1017409               1.016184
-3:           0.12551067            0.2454467               1.202202
-4:           0.01665743            0.1447236               1.083619
-5:           0.17159844            0.2798619               1.252728
+1:          0.152504661           0.22351824               1.207015
+2:         -0.064481075           0.05409457               0.994555
+3:          0.054448304           0.15831741               1.111526
+4:         -0.001119637           0.06916753               1.035671
+5:          0.123182929           0.20618138               1.179458
    rainfall_relative_risk_q025 rainfall_relative_risk_q975
                          <num>                       <num>
-1:                   1.3028907                    1.495783
-2:                   0.9331341                    1.107097
-3:                   1.1337273                    1.278192
-4:                   1.0167969                    1.155720
-5:                   1.1872010                    1.322947
+1:                   1.1647479                    1.250468
+2:                   0.9375539                    1.055584
+3:                   1.0559579                    1.171538
+4:                   0.9988810                    1.071616
+5:                   1.1310913                    1.228976
 Full-data fitted predictions: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/spatial_inla_s6_rainfall_region_full_predictions.csv 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -2167,6 +2251,8 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=1161
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -3034,16 +3120,16 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9643
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 3 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=1551
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 26100 
-Test rows: 364 
-Dropped test rows with own/neighbor lagged cases inside test period: 4297 
+Train rows: 26273 
+Test rows: 360 
+Dropped test rows with own/neighbor lagged cases inside test period: 4252 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test own-case and neighbor-case lags must come from before test start.
 
@@ -3051,75 +3137,66 @@ S6 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:     S6  train 3.024800 18.42544 0.6558881 0.7113050
-2:     S6   test 4.170382 11.37111 0.4816050 0.8494755
+1:     S6  train 3.123575 20.13606 0.6700991 0.6547308
+2:     S6   test 4.009219 10.00448 0.4583419 0.8846671
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          26100   2017-02-27 2022-12-26
-2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
+1:                   training_fit          26273   2017-02-05 2022-12-25
+2: model_eligible_not_cross_model            360   2023-01-01 2023-01-22
                    sample_signature
                              <char>
-1: b4fa1b87e8b78ccb472eab22a9fc5d0e
-2: ff4218f100ee16c444fb76d928e075f7
+1: 8b311cd38a71f049fc8dd214bb140b4d
+2: 3278147755eab5be3af06e7b6235507c
 
 S6 train-fit fixed effects:
                                                               mean         sd
-(Intercept)                                            -0.61252075 0.13767692
-rainfall_lag_z                                          0.07946594 0.03782609
-humidity_lag_z                                         -0.06829882 0.01786059
-temperature_lag_z                                       0.06175200 0.02477173
-idhm_z                                                  0.59439756 0.09219654
-log_cases_lag_z                                         0.85867297 0.01150703
-neighbor_log_cases_lag_z                                0.24862777 0.02131846
-rainfall_lag_region_Campos.dos.Goytacazes               0.23593796 0.03463923
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.03444709 0.04159283
-rainfall_lag_region_Petrópolis                          0.14620378 0.03496018
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.18607164 0.02994426
+(Intercept)                                            -0.59934252 0.13165863
+rainfall_lag_z                                          0.04887265 0.02055949
+humidity_lag_z                                         -0.06081031 0.01852717
+temperature_lag_z                                       0.07895125 0.02458624
+idhm_z                                                  0.59988565 0.09012550
+log_cases_lag_z                                         0.86823951 0.01148855
+neighbor_log_cases_lag_z                                0.26615878 0.02109219
+rainfall_lag_region_Campos.dos.Goytacazes               0.13112681 0.02602258
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.03610752 0.03678863
+rainfall_lag_region_Petrópolis                          0.09820969 0.03460718
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.15449265 0.02857766
                                                          0.025quant    0.5quant
-(Intercept)                                            -0.883767684 -0.61322088
-rainfall_lag_z                                          0.004445915  0.07983035
-humidity_lag_z                                         -0.103377670 -0.06827901
-temperature_lag_z                                       0.012964994  0.06183052
-idhm_z                                                  0.413473423  0.59420299
-log_cases_lag_z                                         0.836110551  0.85867223
-neighbor_log_cases_lag_z                                0.206852626  0.24861768
-rainfall_lag_region_Campos.dos.Goytacazes               0.168015586  0.23593700
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.116005136 -0.03444805
-rainfall_lag_region_Petrópolis                          0.077678284  0.14619381
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.127375407  0.18606408
+(Intercept)                                            -0.858172694 -0.59978352
+rainfall_lag_z                                          0.008556442  0.04887275
+humidity_lag_z                                         -0.097150575 -0.06080718
+temperature_lag_z                                       0.030712053  0.07895556
+idhm_z                                                  0.423223678  0.59971058
+log_cases_lag_z                                         0.845714979  0.86823818
+neighbor_log_cases_lag_z                                0.224812139  0.26615375
+rainfall_lag_region_Campos.dos.Goytacazes               0.080100726  0.13112597
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio -0.108244494 -0.03610856
+rainfall_lag_region_Petrópolis                          0.030357235  0.09820634
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.098459727  0.15449058
                                                         0.975quant        mode
-(Intercept)                                            -0.33744821 -0.61324260
-rainfall_lag_z                                          0.15248308  0.07985391
-humidity_lag_z                                         -0.03333233 -0.06827880
-temperature_lag_z                                       0.11009550  0.06183184
-idhm_z                                                  0.77648843  0.59421840
-log_cases_lag_z                                         0.88123952  0.85867222
-neighbor_log_cases_lag_z                                0.29046025  0.24861760
-rainfall_lag_region_Campos.dos.Goytacazes               0.30386583  0.23593700
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.04711644 -0.03444806
-rainfall_lag_region_Petrópolis                          0.21478595  0.14619373
-rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.24481088  0.18606403
+(Intercept)                                            -0.33747421 -0.59969305
+rainfall_lag_z                                          0.08918827  0.04887277
+humidity_lag_z                                         -0.02448789 -0.06080718
+temperature_lag_z                                       0.12717215  0.07895710
+idhm_z                                                  0.77755677  0.59971567
+log_cases_lag_z                                         0.89077162  0.86823817
+neighbor_log_cases_lag_z                                0.30753421  0.26615376
+rainfall_lag_region_Campos.dos.Goytacazes               0.18215769  0.13112596
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio  0.03603541 -0.03610856
+rainfall_lag_region_Petrópolis                          0.16608124  0.09820632
+rainfall_lag_region_Volta.Redonda...Barra.Mansa         0.21053737  0.15449056
                                                                 kld
-(Intercept)                                            3.864648e-07
-rainfall_lag_z                                         2.814481e-08
-humidity_lag_z                                         3.708352e-10
-temperature_lag_z                                      2.781679e-09
-idhm_z                                                 2.803303e-08
-log_cases_lag_z                                        4.534930e-11
-neighbor_log_cases_lag_z                               1.056758e-10
-rainfall_lag_region_Campos.dos.Goytacazes              4.467054e-11
-rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.342458e-11
-rainfall_lag_region_Petrópolis                         7.171432e-11
-rainfall_lag_region_Volta.Redonda...Barra.Mansa        7.050947e-11
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
+(Intercept)                                            1.136307e-06
+rainfall_lag_z                                         4.139530e-11
+humidity_lag_z                                         3.749905e-11
+temperature_lag_z                                      1.635548e-10
+idhm_z                                                 1.322597e-08
+log_cases_lag_z                                        4.583866e-11
+neighbor_log_cases_lag_z                               4.916553e-11
+rainfall_lag_region_Campos.dos.Goytacazes              4.448637e-11
+rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio 4.451274e-11
+rainfall_lag_region_Petrópolis                         4.963568e-11
+rainfall_lag_region_Volta.Redonda...Barra.Mansa        4.560449e-11
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -3520,22 +3597,22 @@ sh: /bin/kstat: No such file or directory
 S6 train-fit region-specific rainfall effects:
                                region rainfall_effect_mean rainfall_effect_sd
                                <char>                <num>              <num>
-1:              Campos dos Goytacazes           0.31540390         0.04170667
-2: Macaé - Rio das Ostras - Cabo Frio           0.04501885         0.05122742
-3:                         Petrópolis           0.22566972         0.03614484
-4:                     Rio de Janeiro           0.07946594         0.03768112
-5:        Volta Redonda - Barra Mansa           0.26553758         0.03206499
+1:              Campos dos Goytacazes           0.17999946         0.02043663
+2: Macaé - Rio das Ostras - Cabo Frio           0.01276513         0.03431148
+3:                         Petrópolis           0.14708234         0.03183365
+4:                     Rio de Janeiro           0.04887265         0.02061184
+5:        Volta Redonda - Barra Mansa           0.20336530         0.02559187
    rainfall_effect_q025 rainfall_effect_q975 rainfall_relative_risk
                   <num>                <num>                  <num>
-1:          0.234556473            0.3984276               1.370813
-2:         -0.057322282            0.1404668               1.046048
-3:          0.153711206            0.2965813               1.253162
-4:          0.002770094            0.1526231               1.082709
-5:          0.199530223            0.3268307               1.304132
+1:          0.139220012           0.21973667               1.197217
+2:         -0.055303054           0.08146584               1.012847
+3:          0.085553770           0.20902503               1.158449
+4:          0.008397203           0.08979741               1.050087
+5:          0.151679951           0.25271432               1.225520
    rainfall_relative_risk_q025 rainfall_relative_risk_q975
                          <num>                       <num>
-1:                   1.2643479                    1.489481
-2:                   0.9442897                    1.150811
-3:                   1.1661541                    1.345252
-4:                   1.0027739                    1.164886
-5:                   1.2208291                    1.386567
+1:                   1.1493769                    1.245749
+2:                   0.9461984                    1.084876
+3:                   1.0893201                    1.232476
+4:                   1.0084326                    1.093953
+5:                   1.1637877                    1.287515

@@ -1,0 +1,18 @@
+{
+  "scripts/forecast/diagnose_temporal.R": "24e94e01a38437a7ba2a686a832f659fe6c1fb965b4ee814f4f4d58a24dece88",
+  "scripts/forecast/helpers.R": "27442e8ae0a8a8bcd84568685513afd8d1f13096fc5b2537d78e7fa4e9def72d",
+  "scripts/forecast/protocol.csv": "ca58a4e53101aad201eab04e8c695db7a6c7f070af53de13b6046aa40cdc6aa6",
+  "data/complete_combined_datasets.csv": "391de25eb4849231e9658ecc933ac310154d9d56c0c1cb8854471aedd8a39fe9",
+  "config/manuscript_analysis.csv": "90a1ac820105809349cbaef3e5ff588cc72fe393e607af372a83b27ca0e9517a",
+  "models/r_inla/spatial/spatial_inla_model_s8_rainfall_municipality.R": "f999d72bce5ef3cc3dd8d1eb876f115235a1b77ace427f423e8c8277ff917c76",
+  "models/r_inla/spatial/spatial_inla_model_s2.R": "3e3396d4ce72c091f3301b0c19f0946f3f6d209ff1a5f6bf94cf78b95d5027c4",
+  "models/r_inla/spatial/spatial_inla_model_s11_rainfall_spacetime.R": "7565172cbfb4f694eb6183c70f73b75fc25ae5ef6544d6a87b63369403389db4",
+  "models/r_inla/spatial/spatial_inla_model_s4_road.R": "acda598878fc348e084aea7cec61bcff56f499728fe77409500795cfeacbb6ae",
+  "models/r_inla/spatial/spatial_inla_model_s6_rainfall_region.R": "d5128c88e4a7c6c5a9236843f2e760407162ceb32c789d86368637e3184f2ee0",
+  "models/r_inla/spatial/spatial_inla_model_s1.R": "cb64a8c5627ec9b8589ffb9c050065a7531069c6e915520f06846a6137c400a6",
+  "models/r_inla/spatial/spatial_inla_model_s7_temperature_region.R": "93ab0f537cffa9e896e4586f0a1126f9e4417b584575a3ff0221bf43566c7d8e",
+  "models/r_inla/spatial/spatial_inla_model_s9_temperature_municipality.R": "e7ea579fe8c3ab86e665aa3df827075c3d7a9e0fed7f5aa44fc70251d8f4f835",
+  "models/r_inla/spatial/spatial_inla_model_s10_rainfall_time.R": "632c396270bf04de0242b70dbb9d436014e0bf8dfbe897b5cc7005b9c5915dc3",
+  "models/r_inla/spatial/spatial_inla_model_s5_air.R": "62babcf2e9447355cbbe9bfd0f845cf3184752cc962bc810c677116f556c5f27",
+  "models/r_inla/spatial/spatial_inla_model_s3.R": "6a089d969beeec726dffcbbe5d3d2b751c445938cfe3d822ff589ca14c80649b"
+}

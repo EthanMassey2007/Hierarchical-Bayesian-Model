@@ -1,5 +1,5 @@
-# Full-year retrospective forecasts. Monday issue precedes the target week's
-# observations; the horizon is the coming Monday-Sunday week, not four weeks.
+# Full-year retrospective forecasts. Sunday issue precedes the target week's
+# observations; the horizon is the coming Sunday-Saturday week, not four weeks.
 suppressPackageStartupMessages(library(data.table))
 
 forecast_registry <- function(root) {
@@ -19,12 +19,12 @@ forecast_registry <- function(root) {
 
 read_forecast_protocol <- function(root) {
   p <- fread(file.path(root, 'scripts/forecast/protocol.csv'))
-  stopifnot(nrow(p) == 1L, p$protocol == 'weekly_2023_frozen_fit_v1',
-            p$target_start == '2023-01-02', p$target_end == '2023-12-25',
+  stopifnot(nrow(p) == 1L, p$protocol == 'weekly_2023_source_calendar_v2',
+            p$target_start == '2023-01-01', p$target_end == '2023-12-24',
             p$issue_offset_days == 0L, p$case_reporting_delay_days == 14L,
             p$weather_reporting_delay_days == 14L,
             p$training_policy == 'frozen_before_first_issue',
-            p$case_lag_weeks == 4L, p$weather_lag_weeks == 8L)
+            p$case_lag_weeks == 4L, p$weather_lag_weeks >= 4L, p$weather_lag_weeks <= 20L)
   p
 }
 
@@ -97,7 +97,7 @@ prepare_forecast_data <- function(e, model, p) {
     if (model == 'S9') df <- e$add_municipality_slope_index(df)$df
     if (model == 'S11') df <- e$add_spacetime_slope_indices(df)$df
     if (model %in% c('S10', 'S11'))
-      df[, rainfall_time_idx := as.integer(date - as.Date('2017-01-02')) %/% 7L + 1L]
+      df[, rainfall_time_idx := as.integer(date - as.Date('2017-01-01')) %/% 7L + 1L]
   }
   df[, issue_date := date - p$issue_offset_days]
   test <- df[date >= as.Date(p$target_start) & date <= as.Date(p$target_end)]
@@ -124,7 +124,7 @@ forecast_formula <- function(e, model) {
     text <- paste(deparse(f, width.cutoff = 500L), collapse = ' ')
     text <- gsub('seq_len(max(rainfall_time_idx))', 'forecast_time_values', text, fixed = TRUE)
     env <- new.env(parent = environment(f))
-    env$forecast_time_values <- seq_len(as.integer(as.Date('2023-12-25') - as.Date('2017-01-02')) %/% 7L + 1L)
+    env$forecast_time_values <- seq_len(as.integer(as.Date('2023-12-24') - as.Date('2017-01-01')) %/% 7L + 1L)
     f <- as.formula(text, env = env)
   }
   f

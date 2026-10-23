@@ -1,0 +1,8 @@
+"package","version"
+"INLA","25.10.19"
+"data.table","1.18.4"
+"arrow","24.0.0"
+"Matrix","1.7.5"
+"stringi","1.8.7"
+"sf","1.1.1"
+"ggplot2","4.0.3"

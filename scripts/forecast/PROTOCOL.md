@@ -6,25 +6,26 @@ external validation or a prospectively registered analysis.
 
 ## Forecast question
 
-At the beginning of each Monday from 2 January through 25 December 2023, predict
-the count in that coming Monday–Sunday week. The horizon is one weekly period.
+At the beginning of each Sunday from 1 January through 24 December 2023, predict
+the count in that coming Sunday–Saturday week. The horizon is one weekly period.
 It is **not** a four-week-ahead forecast and not a January-issued annual forecast.
 The four-week case lag is a predictor choice, not the forecasting horizon.
 
 Parameters, hyperparameters and standardization are fit once using only responses
 available before the first issue. We assume case and climate observations are
 available 14 days after their source week ends. Consequently, training responses
-end on the week beginning 12 December 2022. The model is frozen during 2023, while
-four-week case/spatial-case and eight-week climate inputs update every week. No
+end on the week beginning 11 December 2022. The model is frozen during 2023, while
+four-week case/spatial-case and selected-lag climate inputs update every week. No
 2023 outcome is a likelihood response; a prior 2023 case count may legitimately
 be a later forecast's lagged predictor once its assumed availability date passes.
 This frozen-fit policy isolates the model comparison without fitting 52 times per
 model or changing parameters after inspecting 2023 outcomes.
 
-The 8-week climate lag remains the choice from the completed 2020–2022 validation;
-it is not reselected on 2023. That earlier selection used preceding-year training
-with no extra reporting-delay embargo, unlike the more conservative 14-day delay
-assumed here. Its results do not establish the optimal lag under every delay policy.
+Climate lags of 4–20 weeks are compared on common observations in 2020–2022,
+without 2023 responses. Annual training ends before the first validation issue
+under the same assumed 14-day case delay. The winning pooled WAPE candidate
+(with RMSE and shorter lag as tie breakers) is recorded in the configuration.
+The old eight-week selection is superseded by the corrected-data rerun.
 
 ## Eligible models and information
 
@@ -45,7 +46,7 @@ Climate and case lags use exact calendar dates, never row offsets. Climate input
 receive no temporal interpolation in the eligible forecast models. Scaling uses
 only each model's training observations. Regional interactions use those scaled
 values. S10/S11 retain actual weekly spacing, with a predetermined RW1 state grid
-from 2017-01-02 to 2023-12-25, including weeks without observations. Appending masked
+from 2017-01-01 to 2023-12-24, including weeks without observations. Appending masked
 prediction rows is a batch computation of a frozen posterior; no future outcome
 is used to update a temporal state. The year-2023 random effect is also unobserved.
 
@@ -75,10 +76,16 @@ verified provider release schedule. Finalized/revised counts and weather may dif
 from what was actually available. Therefore **zero real-time data leakage cannot
 be certified from these files**. Report this as retrospective, conditional on the
 specified availability assumptions. Real-time validation requires archived data
-vintages and release dates, plus verification of the original week convention.
-The current model scripts map year/week to ISO Mondays; the raw extraction/join
-pipeline is not present to independently verify that every source used that same
-calendar. This is an outstanding source-provenance item for the author.
+vintages and release dates.
+
+The rebuilt panel retains API `data_iniSE` Sunday reporting dates, checked against
+all epidemiological keys. Observed final `rfh` dekadal totals are allocated
+uniformly over each actual dekad's days and summed over Sunday–Saturday weeks.
+This is an approximation, not observed daily rainfall. Missing records remain
+missing; Mesquita has no usable rainfall in the downloaded source. Raw source
+hashes and coverage are in `data_sources/rebuilt/manifest.json`. Final-product
+release timing and retrospective revisions are not represented by the assumed
+14-day delay; results remain conditional retrospective predictions.
 
 Forecast design follows the distinction between information available at forecast
 issue and ex-post predictors described in [Forecasting: Principles and Practice](https://otexts.com/fpp3/forecasting-regression.html).

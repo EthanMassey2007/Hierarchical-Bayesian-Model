@@ -4,6 +4,7 @@ import csv
 import sys
 from pathlib import Path
 from audit import ROOT, audit, completed_run, rows
+from audit_stability import main as audit_stability
 
 DESCRIPTIONS = {
     'M0':'Intercept and municipality/week/year effects',
@@ -18,8 +19,12 @@ DESCRIPTIONS = {
 
 def generate(plot=False):
     result = audit()
+    stability = audit_stability()
     folder = completed_run()
     metrics = rows(folder/'metrics.csv')
+    protocol = rows(folder/'protocol.csv')[0]
+    weather_lag = protocol['weather_lag_weeks']
+    training_end = max(r['training_end'] for r in rows(folder/'model_manifests.csv'))
     model_metrics = [r for r in metrics if r['model'] != 'Persistence4']
     wape_winner = min(model_metrics,key=lambda r:float(r['wape']))['model']
     rmse_winner = min(model_metrics,key=lambda r:float(r['rmse']))['model']
@@ -42,20 +47,25 @@ def generate(plot=False):
                   f"{float(r['rmse']):.4f} | {float(r['mae']):.4f} | {float(r['r2']):.4f} |")
     md += ['', 'Forecasts are issued at the beginning of each target week for its coming seven days. '
            'Parameters and scalers remain frozen; training responses end on the week beginning '
-           '12 December 2022 under the assumed 14-day reporting delay. Lagged inputs update weekly. '
-           'Climate and case lags remain eight and four weeks respectively.', '',
+           f'{training_end} under the assumed 14-day reporting delay. Lagged inputs update weekly. '
+           f'Climate and case lags are {weather_lag} and four weeks respectively.', '',
            'M1, M3 and M4 use contemporaneous weather and are excluded from forecast ranking. '
            'S5 is excluded because the release dates of monthly air passenger totals are unverified. '
            'Their full-data association analyses remain separate.', '',
            '**Limitations:** The input data were downloaded after 2023, without historical release '
            'vintages. The 14-day reporting delay and availability of static covariates are assumptions. '
            'This is retrospective validation, not proof of zero real-time leakage. The original source '
-           'week convention and raw-data construction also require provenance confirmation. '
+           'rainfall totals are allocated uniformly within dekads and aggregated to verified source reporting weeks. '
            '2023 had already been inspected before this expanded evaluation was specified.', '',
+           'The ranks describe observed errors in this evaluation; they do not establish statistically significant superiority. '
            'Full-data DIC/WAIC describe separate fits and are not forecast scores. Previously generated '
            'January-only rankings and figures must not be presented as these full-year results.', '',
            '[Quarterly metrics](quarterly_metrics.csv) · [Coverage audit](coverage.csv) · '
            '[Independent audit](independent_audit.json)']
+    if stability['flagged_models']:
+        md[2:2] = ['**FORECAST STABILITY REVIEW REQUIRED:** ' + ', '.join(stability['flagged_models']) +
+                   ' produced extreme predictions. The numerical audit verifies arithmetic, not forecast stability. '
+                   'Retain these failures in the primary comparison; do not interpret them as acceptable forecasts.', '']
     (folder/'report.md').write_text('\n'.join(md)+'\n')
     latex = [r'\begin{table}[htbp]',r'\centering',
       r'\caption{Retrospective forecasts across all 52 weeks of 2023, evaluated on '+f'{len(keys):,}'+r' shared municipality-week observations. Lower WAPE, RMSE and MAE indicate smaller errors.}',
@@ -72,6 +82,8 @@ def generate(plot=False):
       r'These models are excluded from forecast ranking. Retrospective data revisions and historical '
       r'availability are unverified. DIC/WAIC belong to a separate descriptive analysis.',
       r'\end{minipage}',r'\end{table}']
+    if stability['flagged_models']:
+        latex.insert(-2, r' S10 and S11 exhibit extreme extrapolation and require stability review; arithmetic verification does not establish forecast adequacy.')
     (folder/'forecast_table.tex').write_text('\n'.join(latex)+'\n')
     guide = ['# Minimal manuscript changes for the full-year evaluation','',
       'This supersedes the earlier January-only predictive wording and tables. The full-data '
@@ -81,7 +93,7 @@ def generate(plot=False):
       'was issued at the start of the target week to predict its coming seven days. A 14-day '
       'reporting delay after the end of each source week was assumed. Model parameters and '
       'standardization were estimated using eligible observations from 2017 through the week '
-      'beginning 12 December 2022 and remained fixed throughout 2023. Four-week case and eight-week '
+      f'beginning {training_end} and remained fixed throughout 2023. Four-week case and {weather_lag}-week '
       'climate predictors were updated as they became available under this assumption. No 2023 '
       'outcome was used as a model-fitting response.', '',
       '2. **Methods: explain excluded models:**','',
@@ -103,19 +115,22 @@ def generate(plot=False):
       '5. **Discussion, abstract and conclusion:** use the full-year rankings above rather than '
       'the earlier S6 or January S10 winner. Compare S2/S6/S8 and S10/S11 using these results '
       'before making spatial-versus-temporal claims. A lowest DIC/WAIC does not establish superior '
-      'inference or forecasting. The forecast ranking does not change the descriptive evidence '
-      'for conditional associations.', '',
+      'inference or forecasting. Reassess all spatial and temporal interpretations using the corrected '
+      'data and the newly fitted descriptive models; old coefficient maps and rankings are superseded.', '',
       '6. **Limitations: add:**','',
       '> This evaluation used retrospectively downloaded data rather than archived real-time '
       'vintages. The assumed reporting delay does not establish that final case counts or climate '
       'values were available at the corresponding issue dates; later revisions may affect '
-      'performance. Static covariate availability and consistency of source week definitions '
+      'performance. Static covariate availability and original provenance '
       'also require confirmation. The full-year evaluation was specified after earlier 2023 '
       'results had been inspected and should not be considered an untouched external test.', '',
-      '7. **Unchanged:** the eight-week climate lag selected using pre-2023 validation, four-week '
-      'case lag, corrected joint-posterior effect intervals, and cautions about untested mechanisms. '
-      'The earlier lag-selection validation did not impose this additional reporting-delay embargo; '
-      'do not claim it selected the optimal lag specifically under the new delay assumption.']
+      '7. **Data correction:** rainfall now uses observed rfh totals rather than climatology. '
+      'Weekly values assume uniform rainfall within each dekad. Missing source observations remain missing. '
+      'Calendar alignment uses API reporting dates. Lag selection must be repeated on these inputs.']
+    if stability['flagged_models']:
+        guide[2:2] = ['**Review required:** ' + ', '.join(stability['flagged_models']) +
+                      ' exhibit extreme extrapolation. Diagnose posterior uncertainty before finalizing their interpretation. '
+                      'Any modified forecast rule assessed after seeing 2023 is a post-hoc sensitivity analysis.', '']
     (folder/'manuscript_changes.md').write_text('\n'.join(guide)+'\n')
     if plot:
         import matplotlib

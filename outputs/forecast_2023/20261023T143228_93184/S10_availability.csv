@@ -1,0 +1,4 @@
+field,rows,min_days_available_before_issue
+cases_lag_source_date,4612,8
+neighbor_lag_source_date,4612,8
+weather_lag_source_date,4612,15

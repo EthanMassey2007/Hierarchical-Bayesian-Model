@@ -1,0 +1,26 @@
+R version 4.5.2 (2025-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.6.2
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] INLA_25.10.19     Matrix_1.7-5      data.table_1.18.4
+
+loaded via a namespace (and not attached):
+ [1] fmesher_0.7.0      lattice_0.22-7     e1071_1.7-17       splines_4.5.2     
+ [5] KernSmooth_2.23-26 lifecycle_1.0.5    classInt_0.4-11    sf_1.1-1          
+ [9] cli_3.6.6          grid_4.5.2         DBI_1.3.0          withr_3.0.2       
+[13] proxy_0.4-28       class_7.3-23       compiler_4.5.2     tools_4.5.2       
+[17] Rcpp_1.1.1-1.1     otel_0.2.0         rlang_1.2.0        units_1.0-1       

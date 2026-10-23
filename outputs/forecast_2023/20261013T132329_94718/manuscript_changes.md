@@ -16,7 +16,7 @@ This supersedes the earlier January-only predictive wording and tables. The full
 
 4. **Tables and figures:** use `forecast_table.tex` and `forecast_comparison.png` from this verified run for the predictive comparison. Remove January-only prediction columns from the earlier tables, or explicitly label them as a supplementary historical sensitivity analysis. Do not combine unavailable-predictor models with the forecast ranking. Keep descriptive DIC/WAIC in their own table with identical-response comparison groups.
 
-5. **Discussion, abstract and conclusion:** use the full-year rankings above rather than the earlier S6 or January S10 winner. Compare S2/S6/S8 and S10/S11 using these results before making spatial-versus-temporal claims. A lowest DIC/WAIC does not establish superior inference or forecasting. The forecast ranking does not change the descriptive evidence for conditional associations.
+5. **Discussion, abstract and conclusion:** use the full-year rankings above rather than the earlier S6 or January S10 winner. Compare S2/S6/S8 and S10/S11 using these results before making spatial-versus-temporal claims. A lowest DIC/WAIC does not establish superior inference or forecasting. The forecast ranking does not change the descriptive evidence for conditional associations. S9 is the municipal-temperature model; its WAPE advantage over M5 is small and should not be called statistically significant without a suitable uncertainty analysis. In this full-year comparison, S8 outperforms S6, and S6 outperforms S2, on both WAPE and RMSE. S10 and S11 perform worse than those rainfall-spatial models under the frozen-parameter protocol. These statements replace the corresponding January-only claims.
 
 6. **Limitations: add:**
 

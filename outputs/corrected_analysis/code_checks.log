@@ -1,0 +1,124 @@
+PYTHONPYCACHEPREFIX=/tmp/hbm_pycache_check python3 -m py_compile models/pymc/*.py scripts/analysis/*.py scripts/figures/*.py scripts/forecast/*.py scripts/data/*.py
+HBM_PROJECT_DIR="/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model" Rscript -e 'files <- c(list.files("scripts/forecast", pattern = "[.]R$", full.names = TRUE), list.files("scripts/analysis", pattern = "[.]R$", full.names = TRUE), list.files("models/r_inla/baseline", pattern = "[.]R$", full.names = TRUE), list.files("models/r_inla/spatial", pattern = "[.]R$", full.names = TRUE)); invisible(lapply(files, parse))'
+Rscript scripts/analysis/tests/test_calendar_time.R
+Calendar gaps and safe partial-refit dependency checks passed.
+python3 scripts/analysis/tests/test_evaluation_provenance.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+Rscript scripts/analysis/tests/test_posterior_effects.R
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+Joint-effect covariance and INLA sampling checks passed.
+Rscript scripts/analysis/tests/test_lag_selection.R
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+Lag-selection configuration and incomplete/comparable-fold guards passed.
+Rscript scripts/analysis/tests/test_common_evaluation.R
+Common-sample scoring, invalid input, provenance, and leakage checks passed.
+
+Common held-out observations: 2 
+    model eligible_test_n common_test_n excluded_from_common
+   <char>           <int>         <int>                <int>
+1:      A               3             2                    1
+2:      B               3             2                    1
+    model test_n   mae     rmse  wape    r2 criteria_group
+   <char>  <int> <num>    <num> <num> <num>         <char>
+1:      A      2   1.5 1.581139   0.5  -1.5          fit_1
+2:      B      2   0.0 0.000000   0.0   1.0          fit_1
+
+Results: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpaBo8E2/file1627f49e76004/results.csv 
+Collector integration and stale-output rejection checks passed.
+python3 scripts/analysis/tests/test_comparison_figures.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK
+python3 scripts/data/test_rebuild_panel.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

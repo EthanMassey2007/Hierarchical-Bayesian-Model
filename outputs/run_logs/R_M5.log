@@ -9,10 +9,10 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 R_M5 dataframe built
-Original rows: 76544 
-Model rows: 30761 
-Dropped missing model covariates: 2727 
-Municipios: 92 
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -71,37 +71,37 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=1052
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=15582
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
 
 R_M5 full-data fixed effects:
-                term        mean         sd   0.025quant    0.5quant
-              <char>       <num>      <num>        <num>       <num>
-1:       (Intercept) -0.21672836 0.19647199 -0.607795128 -0.21664492
-2:    rainfall_lag_z  0.23608679 0.02439424  0.187895392  0.23624885
-3:    humidity_lag_z -0.03054478 0.01442934 -0.058860063 -0.03053684
-4: temperature_lag_z  0.04292168 0.02109529  0.001525442  0.04294045
-5:            idhm_z  0.51249587 0.08703237  0.341713340  0.51239594
-6:   log_cases_lag_z  0.95324697 0.01037974  0.932894136  0.95324658
-     0.975quant        mode          kld
-          <num>       <num>        <num>
-1:  0.173869676 -0.21664674 2.291157e-08
-2:  0.283375985  0.23625667 1.834478e-08
-3: -0.002274578 -0.03053675 1.843613e-10
-4:  0.084209672  0.04294024 1.219584e-09
-5:  0.683848591  0.51239649 1.109452e-08
-6:  0.973602048  0.95324657 4.422960e-11
+                term        mean         sd  0.025quant    0.5quant  0.975quant
+              <char>       <num>      <num>       <num>       <num>       <num>
+1:       (Intercept) -0.20700753 0.19792865 -0.60057626 -0.20692077  0.18608639
+2:    rainfall_lag_z  0.10835578 0.01210727  0.08461194  0.10835667  0.13209453
+3:    humidity_lag_z -0.04962365 0.01493841 -0.07892904 -0.04961906 -0.02034436
+4: temperature_lag_z  0.05746457 0.02080035  0.01662523  0.05748697  0.09817825
+5:            idhm_z  0.52543360 0.08596128  0.35675649  0.52533124  0.69469341
+6:   log_cases_lag_z  0.96373456 0.01037583  0.94338977  0.96373403  0.98408237
+          mode          kld
+         <num>        <num>
+1: -0.20692032 4.737497e-09
+2:  0.10835668 5.235181e-11
+3: -0.04961901 8.963737e-11
+4:  0.05748760 6.786947e-10
+5:  0.52533146 1.117191e-08
+6:  0.96373403 4.468033e-11
 
 R_M5 full-data criteria:
     model                              description      dic     waic      lpml
    <char>                                   <char>    <num>    <num>     <num>
-1:   R_M5 base + lagged weather + log lagged cases 93221.27 93397.32 -46666.25
+1:   R_M5 base + lagged weather + log lagged cases 93932.39 94231.83 -47025.78
    mean_log_cpo
           <num>
-1:    -1.517059
+1:    -1.522609
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -159,9 +159,11 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=8076
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
- *** WARNING *** GMRFLib_2order_approx: reset counter for 5 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=2206
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -219,12 +221,12 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9868
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=4623
 
 Train/test evaluation split:
-Train rows: 26100 
-Test rows: 364 
-Dropped test rows with lagged cases inside test period: 4297 
+Train rows: 26273 
+Test rows: 360 
+Dropped test rows with lagged cases inside test period: 4252 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test case lags must come from before test start.
 
@@ -232,16 +234,16 @@ R_M5 train/test metrics:
 Index: <split>
     model  split      mae     rmse      wape        r2
    <char> <char>    <num>    <num>     <num>     <num>
-1:   R_M5  train 3.103887 19.84560 0.6730370 0.6650870
-2:   R_M5   test 4.285188 11.89631 0.4948631 0.8352496
+1:   R_M5  train 3.150658 20.08337 0.6759092 0.6565353
+2:   R_M5   test 4.065980 10.47815 0.4648310 0.8734877
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          26100   2017-02-27 2022-12-26
-2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
+1:                   training_fit          26273   2017-02-05 2022-12-25
+2: model_eligible_not_cross_model            360   2023-01-01 2023-01-22
                    sample_signature
                              <char>
-1: b4fa1b87e8b78ccb472eab22a9fc5d0e
-2: ff4218f100ee16c444fb76d928e075f7
+1: 8b311cd38a71f049fc8dd214bb140b4d
+2: 3278147755eab5be3af06e7b6235507c
 
 Saved outputs:
 Criteria: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/r_m5_model_criteria.csv 

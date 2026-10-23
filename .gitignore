@@ -15,3 +15,10 @@ outputs/**/*.tiff
 
 # Local recoverable snapshots of superseded generated outputs.
 outputs/archives/
+
+# Reproducibly downloaded raw sources and recoverable original inputs.
+data_sources/raw/
+data_sources/archives/
+
+# Diagnostic fitted objects; summaries are retained.
+outputs/temporal_forecast_diagnostic/*_fit.rds

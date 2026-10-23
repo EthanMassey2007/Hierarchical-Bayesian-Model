@@ -1,0 +1,429 @@
+HBM_PROJECT_DIR="/Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model" Rscript scripts/forecast/tests/test_leakage.R
+Leakage test: M0 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+R_M0 dataframe built
+Original rows: 67160 
+Model rows: 33580 
+Dropped missing model covariates: 0 
+Municipios: 92 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+R_M0 dataframe built
+Original rows: 67160 
+Model rows: 33580 
+Dropped missing model covariates: 0 
+Municipios: 92 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Leakage test: M2 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+R_M2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+R_M2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Leakage test: M5 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+R_M5 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+R_M5 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing model covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Leakage test: S1 
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Volumes/Temp/tmp/RtmpNlAxpv/R.INSTALL63086217f59c/arrow/tools/cpp/src/arrow/util/cpu_info.cc:242: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S1 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing M5 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S1 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing M5 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S2 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S3 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S3 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S3 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Distance decay km: 50 
+Distance cutoff km: 150 
+Rows with at least one distance-weighted lag value: 30885 
+Manual coordinate fallbacks used: 5 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S3 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S3 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Distance decay km: 50 
+Distance cutoff km: 150 
+Rows with at least one distance-weighted lag value: 30885 
+Manual coordinate fallbacks used: 5 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S4 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S4-road dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S4-road covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+Municipios with zero road connectivity: 4 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S4-road dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S4-road covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+Municipios with zero road connectivity: 4 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S6 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S6 rainfall-region dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S6 covariates: 2695 
+Municipios: 91 
+Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
+Rainfall-region reference: Rio de Janeiro 
+Rainfall-region interaction columns: rainfall_lag_region_Campos.dos.Goytacazes, rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, rainfall_lag_region_Petrópolis, rainfall_lag_region_Volta.Redonda...Barra.Mansa 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S6 rainfall-region dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S6 covariates: 2695 
+Municipios: 91 
+Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
+Rainfall-region reference: Rio de Janeiro 
+Rainfall-region interaction columns: rainfall_lag_region_Campos.dos.Goytacazes, rainfall_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, rainfall_lag_region_Petrópolis, rainfall_lag_region_Volta.Redonda...Barra.Mansa 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S7 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S7 temperature-region dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S7 covariates: 2695 
+Municipios: 91 
+Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
+Temperature-region reference: Rio de Janeiro 
+Temperature-region interaction columns: temperature_lag_region_Campos.dos.Goytacazes, temperature_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, temperature_lag_region_Petrópolis, temperature_lag_region_Volta.Redonda...Barra.Mansa 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S7 temperature-region dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S7 covariates: 2695 
+Municipios: 91 
+Regions: Campos dos Goytacazes, Macaé - Rio das Ostras - Cabo Frio, Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa 
+Temperature-region reference: Rio de Janeiro 
+Temperature-region interaction columns: temperature_lag_region_Campos.dos.Goytacazes, temperature_lag_region_Macaé...Rio.das.Ostras...Cabo.Frio, temperature_lag_region_Petrópolis, temperature_lag_region_Volta.Redonda...Barra.Mansa 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S8 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s8.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s8.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S9 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s9.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s9.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S10 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s10.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s10.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+Leakage test: S11 
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s11.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+M5/S2 dataframe built
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
+Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//Rtmp5ATMBo/rj_municipality_inla_s11.graph 
+Connected graph nodes: 87 
+Connected graph edges: 511 
+Isolated municipalities: 4 
+All 13 actual-data forecast leakage tests passed.
+python3 -m unittest discover -s scripts/forecast/tests -p 'test_*.py'
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

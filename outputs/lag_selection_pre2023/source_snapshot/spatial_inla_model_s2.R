@@ -36,7 +36,7 @@ TEST_START_YEAR <- 2023
 TEST_END_YEAR <- 2023
 
 CASE_LAG_WEEKS <- 4
-WEATHER_LAG_WEEKS <- 12
+# Weather lag is loaded from config/manuscript_analysis.csv below.
 
 RUN_TRAIN_TEST_EVALUATION <- TRUE
 SAVE_OUTPUTS <- TRUE
@@ -85,6 +85,7 @@ if (nzchar(PROJECT_DIR_OVERRIDE)) {
   BASE_DIR <- matches[1]
 }
 DATA_DIR <- file.path(BASE_DIR, "data")
+source(file.path(BASE_DIR, "scripts", "analysis", "model_config.R"))
 OUTPUT_DIR <- file.path(BASE_DIR, "outputs")
 
 COMBINED_FILE <- file.path(DATA_DIR, "complete_combined_datasets.csv")
@@ -113,11 +114,10 @@ normalize_name <- function(x) {
   trimws(x)
 }
 
-iso_week_to_date <- function(year, week) {
+epi_week_to_date <- function(year, week) {
   jan4 <- as.Date(sprintf("%d-01-04", year))
-  jan4_weekday <- as.integer(format(jan4, "%u"))
-  week1_monday <- jan4 - (jan4_weekday - 1)
-  week1_monday + (as.integer(week) - 1L) * 7L
+  week1_sunday <- jan4 - as.integer(format(jan4, "%w"))
+  week1_sunday + (as.integer(week) - 1L) * 7L
 }
 
 compute_metrics <- function(y_true, y_pred) {
@@ -292,7 +292,10 @@ build_model_dataframe <- function() {
   df[, year := as.integer(year)]
   df[, week := as.integer(week)]
   df <- df[year >= DATA_START_YEAR & year <= DATA_END_YEAR]
-  df[, date := iso_week_to_date(year, week)]
+  if (!"source_week_start" %in% names(df)) stop("Rebuild the source-aligned panel first.")
+  df[, date := as.Date(source_week_start)]
+  if (anyNA(df$date) || any(df$date != epi_week_to_date(df$year, df$week)))
+    stop("Source reporting dates disagree with epidemiological week keys.")
   df <- df[!is.na(date)]
 
   lookup <- build_municipio_lookup()

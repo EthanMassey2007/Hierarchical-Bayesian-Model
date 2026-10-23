@@ -45,12 +45,13 @@ def calculate(records):
 
 def audit(root=ROOT):
     folder = completed_run(root)
+    protocol = rows(folder / 'protocol.csv')[0]
     observed = rows(folder / 'common_observations.csv')
     keys = {(r['municipio'],r['date']):float(r['cases']) for r in observed}
     if len(keys) != len(observed):
         raise ValueError('Duplicate scoring keys')
     dates = {dt.date.fromisoformat(k[1]) for k in keys}
-    expected_dates = {dt.date(2023,1,2) + dt.timedelta(weeks=i) for i in range(52)}
+    expected_dates = {dt.date(2023,1,1) + dt.timedelta(weeks=i) for i in range(52)}
     if dates != expected_dates:
         raise ValueError('Not all 52 target weeks are represented')
     predictions = rows(folder / 'common_predictions.csv')
@@ -83,7 +84,7 @@ def audit(root=ROOT):
                 if not row.get(field):
                     continue
                 source = dt.date.fromisoformat(row[field])
-                lag = 8 if field == 'weather_lag_source_date' else 4
+                lag = int(protocol['weather_lag_weeks']) if field == 'weather_lag_source_date' else int(protocol['case_lag_weeks'])
                 if source != target-dt.timedelta(weeks=lag) or source+dt.timedelta(days=20) >= issue:
                     raise ValueError(f'Unavailable predictor: {model} {field}')
             if model == 'Persistence4' and float(row['predicted_cases']) != float(row['cases_lag']):

@@ -1,0 +1,44 @@
+{
+  "panel_rows": 76544,
+  "nearby_panel_rows": 76544,
+  "byte_identical_panels": true,
+  "columns": {
+    "cases": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    },
+    "rainfall": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    },
+    "temperature": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    },
+    "humidity": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    },
+    "idhm": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    },
+    "population": {
+      "matches": 76544,
+      "missing_keys": 0,
+      "mismatches": 0,
+      "examples": []
+    }
+  },
+  "geojson_identical": true
+}

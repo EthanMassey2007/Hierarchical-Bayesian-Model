@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/Users/ethanmassey/VS_Code_Test/fixing-data-files/api_calls_to_csv.py",
+    "sha256": "b175937cfab956bd902484ad856cc7d94c3d58f050fd385988ef18ad0b9c41e9"
+  },
+  {
+    "path": "/Users/ethanmassey/VS_Code_Test/fixing-data-files/combining_data_files.py",
+    "sha256": "49aa25a76b3d445da46dfac557dbd3c4d05e4149c9a5df8b3eb54d6fd330dcfb"
+  },
+  {
+    "path": "/Users/ethanmassey/VS_Code_Test/fixing-data-files/zero_temp_hum_to_NaN.py",
+    "sha256": "7c33df31fa6bb6a461f21c2c1d975a7a30fd4ffed09549b5d4eda44fc59f8224"
+  },
+  {
+    "path": "/Users/ethanmassey/VS_Code_Test/fixing-data-files/data/complete_combined_datasets.csv",
+    "sha256": "9c8192e8810eef5678502a6e7351ffe19ebe565089043ee8823df05964e5f681"
+  }
+]

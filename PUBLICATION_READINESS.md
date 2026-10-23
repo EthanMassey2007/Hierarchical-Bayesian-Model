@@ -1,3 +1,7 @@
+> **Correction in progress:** Source data and R-INLA calendars corrected; all 13 adversarial forecast tests pass. Corrected-data lag selection and model reruns are pending. See `data_sources/rebuilt/manifest.json`.
+
+> **Source audit update, 23 October 2026:** Nearby preparation scripts and matching source tables were located. The audit found use of long-term average rainfall (`rfh_avg`) and a case/rainfall week-calendar mismatch. Resolve these before publication. See [detailed findings](outputs/publication_audit/findings.md). Earlier statements below about missing preparation code are superseded in part; the full-history rainfall construction remains unverified.
+
 # Publication readiness and remaining evidence
 
 ## Implemented and testable
@@ -20,10 +24,11 @@
    an assumption, not a verified reporting schedule. Acquire historical vintages
    for an operational validation, or disclose this limitation and present the
    results as retrospective forecasts conditional on availability assumptions.
-2. **Source calendar and data construction.** Model code interprets year/week as
-   ISO Mondays. The raw extraction and climate/case merge pipeline is absent.
-   Confirm that the providers' epidemiological weeks were converted consistently;
-   if they were not, fix the input panel and rerun lag selection and all analyses.
+2. **Rainfall approximation.** Source calendar alignment and reconstruction have
+   been corrected. Rainfall is allocated uniformly within observed dekads, then
+   aggregated to case weeks. Disclose this approximation; daily observed data
+   would permit a stronger sensitivity analysis. Old model results are superseded
+   and replacement fits must finish and pass their audits before manuscript use.
 3. **Static inputs.** Confirm the source dates and historical applicability of
    IDHM, regions, geographic adjacency and road/fluvial connectivity. Treat S4 as
    a sensitivity analysis conditional on the supplied fixed network.

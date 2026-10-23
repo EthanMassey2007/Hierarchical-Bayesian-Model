@@ -1,0 +1,321 @@
+municipio,date,cases
+angra dos reis,2023-01-01,8
+angra dos reis,2023-01-08,7
+angra dos reis,2023-01-15,15
+angra dos reis,2023-01-22,8
+aperibe,2023-01-01,1
+aperibe,2023-01-08,1
+aperibe,2023-01-15,0
+aperibe,2023-01-22,2
+araruama,2023-01-01,1
+araruama,2023-01-08,0
+araruama,2023-01-15,0
+araruama,2023-01-22,0
+areal,2023-01-01,0
+areal,2023-01-08,0
+areal,2023-01-15,0
+areal,2023-01-22,0
+armacao dos buzios,2023-01-01,0
+armacao dos buzios,2023-01-08,2
+armacao dos buzios,2023-01-15,0
+armacao dos buzios,2023-01-22,3
+arraial do cabo,2023-01-01,0
+arraial do cabo,2023-01-08,0
+arraial do cabo,2023-01-15,0
+arraial do cabo,2023-01-22,2
+barra do pirai,2023-01-01,1
+barra do pirai,2023-01-08,0
+barra do pirai,2023-01-15,0
+barra do pirai,2023-01-22,0
+belford roxo,2023-01-01,26
+belford roxo,2023-01-08,20
+belford roxo,2023-01-15,32
+belford roxo,2023-01-22,38
+bom jardim,2023-01-01,0
+bom jardim,2023-01-08,0
+bom jardim,2023-01-15,0
+bom jardim,2023-01-22,0
+bom jesus do itabapoana,2023-01-01,0
+bom jesus do itabapoana,2023-01-08,1
+bom jesus do itabapoana,2023-01-15,3
+bom jesus do itabapoana,2023-01-22,7
+cabo frio,2023-01-01,8
+cabo frio,2023-01-08,4
+cabo frio,2023-01-15,11
+cabo frio,2023-01-22,20
+cachoeiras de macacu,2023-01-01,1
+cachoeiras de macacu,2023-01-08,3
+cachoeiras de macacu,2023-01-15,2
+cachoeiras de macacu,2023-01-22,9
+cambuci,2023-01-01,1
+cambuci,2023-01-08,0
+cambuci,2023-01-15,0
+cambuci,2023-01-22,1
+campos dos goytacazes,2023-01-01,78
+campos dos goytacazes,2023-01-08,92
+campos dos goytacazes,2023-01-15,79
+campos dos goytacazes,2023-01-22,117
+cantagalo,2023-01-01,1
+cantagalo,2023-01-08,0
+cantagalo,2023-01-15,0
+cantagalo,2023-01-22,2
+carapebus,2023-01-01,1
+carapebus,2023-01-08,3
+carapebus,2023-01-15,5
+carapebus,2023-01-22,8
+cardoso moreira,2023-01-01,0
+cardoso moreira,2023-01-08,0
+cardoso moreira,2023-01-15,1
+cardoso moreira,2023-01-22,0
+carmo,2023-01-01,0
+carmo,2023-01-08,1
+carmo,2023-01-15,1
+carmo,2023-01-22,0
+casimiro de abreu,2023-01-01,6
+casimiro de abreu,2023-01-08,7
+casimiro de abreu,2023-01-15,8
+casimiro de abreu,2023-01-22,8
+comendador levy gasparian,2023-01-01,0
+comendador levy gasparian,2023-01-08,0
+comendador levy gasparian,2023-01-15,0
+comendador levy gasparian,2023-01-22,0
+conceicao de macabu,2023-01-01,0
+conceicao de macabu,2023-01-08,0
+conceicao de macabu,2023-01-15,0
+conceicao de macabu,2023-01-22,1
+cordeiro,2023-01-01,2
+cordeiro,2023-01-08,0
+cordeiro,2023-01-15,1
+cordeiro,2023-01-22,0
+duas barras,2023-01-01,0
+duas barras,2023-01-08,0
+duas barras,2023-01-15,0
+duas barras,2023-01-22,0
+duque de caxias,2023-01-01,24
+duque de caxias,2023-01-08,23
+duque de caxias,2023-01-15,45
+duque de caxias,2023-01-22,44
+guapimirim,2023-01-01,0
+guapimirim,2023-01-08,0
+guapimirim,2023-01-15,3
+guapimirim,2023-01-22,2
+iguaba grande,2023-01-01,10
+iguaba grande,2023-01-08,8
+iguaba grande,2023-01-15,14
+iguaba grande,2023-01-22,7
+itaborai,2023-01-01,7
+itaborai,2023-01-08,8
+itaborai,2023-01-15,8
+itaborai,2023-01-22,9
+italva,2023-01-01,2
+italva,2023-01-08,4
+italva,2023-01-15,6
+italva,2023-01-22,8
+itaocara,2023-01-01,0
+itaocara,2023-01-08,0
+itaocara,2023-01-15,1
+itaocara,2023-01-22,0
+itaperuna,2023-01-01,33
+itaperuna,2023-01-08,60
+itaperuna,2023-01-15,83
+itaperuna,2023-01-22,73
+itatiaia,2023-01-01,0
+itatiaia,2023-01-08,0
+itatiaia,2023-01-15,0
+itatiaia,2023-01-22,0
+japeri,2023-01-01,0
+japeri,2023-01-08,1
+japeri,2023-01-15,1
+japeri,2023-01-22,0
+laje do muriae,2023-01-01,0
+laje do muriae,2023-01-08,0
+laje do muriae,2023-01-15,0
+laje do muriae,2023-01-22,0
+macae,2023-01-01,8
+macae,2023-01-08,16
+macae,2023-01-15,20
+macae,2023-01-22,17
+macuco,2023-01-01,0
+macuco,2023-01-08,0
+macuco,2023-01-15,0
+macuco,2023-01-22,0
+mage,2023-01-01,10
+mage,2023-01-08,6
+mage,2023-01-15,4
+mage,2023-01-22,9
+mangaratiba,2023-01-01,4
+mangaratiba,2023-01-08,0
+mangaratiba,2023-01-15,0
+mangaratiba,2023-01-22,2
+marica,2023-01-01,5
+marica,2023-01-08,1
+marica,2023-01-15,2
+marica,2023-01-22,3
+miguel pereira,2023-01-01,1
+miguel pereira,2023-01-08,0
+miguel pereira,2023-01-15,0
+miguel pereira,2023-01-22,0
+miracema,2023-01-01,1
+miracema,2023-01-08,0
+miracema,2023-01-15,2
+miracema,2023-01-22,0
+natividade,2023-01-01,0
+natividade,2023-01-08,0
+natividade,2023-01-15,1
+natividade,2023-01-22,3
+nilopolis,2023-01-01,0
+nilopolis,2023-01-08,0
+nilopolis,2023-01-15,0
+nilopolis,2023-01-22,0
+niteroi,2023-01-01,2
+niteroi,2023-01-08,1
+niteroi,2023-01-15,3
+niteroi,2023-01-22,1
+nova friburgo,2023-01-01,5
+nova friburgo,2023-01-08,12
+nova friburgo,2023-01-15,13
+nova friburgo,2023-01-22,17
+nova iguacu,2023-01-01,6
+nova iguacu,2023-01-08,3
+nova iguacu,2023-01-15,8
+nova iguacu,2023-01-22,8
+paraiba do sul,2023-01-01,0
+paraiba do sul,2023-01-08,0
+paraiba do sul,2023-01-15,1
+paraiba do sul,2023-01-22,0
+paraty,2023-01-01,31
+paraty,2023-01-08,27
+paraty,2023-01-15,29
+paraty,2023-01-22,60
+paty do alferes,2023-01-01,1
+paty do alferes,2023-01-08,1
+paty do alferes,2023-01-15,0
+paty do alferes,2023-01-22,0
+petropolis,2023-01-01,3
+petropolis,2023-01-08,2
+petropolis,2023-01-15,2
+petropolis,2023-01-22,4
+porciuncula,2023-01-01,5
+porciuncula,2023-01-08,10
+porciuncula,2023-01-15,20
+porciuncula,2023-01-22,17
+porto real,2023-01-01,0
+porto real,2023-01-08,0
+porto real,2023-01-15,0
+porto real,2023-01-22,0
+quatis,2023-01-01,0
+quatis,2023-01-08,1
+quatis,2023-01-15,0
+quatis,2023-01-22,0
+quissama,2023-01-01,15
+quissama,2023-01-08,17
+quissama,2023-01-15,18
+quissama,2023-01-22,25
+resende,2023-01-01,31
+resende,2023-01-08,40
+resende,2023-01-15,10
+resende,2023-01-22,25
+rio bonito,2023-01-01,0
+rio bonito,2023-01-08,0
+rio bonito,2023-01-15,0
+rio bonito,2023-01-22,1
+rio das flores,2023-01-01,0
+rio das flores,2023-01-08,0
+rio das flores,2023-01-15,0
+rio das flores,2023-01-22,0
+rio das ostras,2023-01-01,15
+rio das ostras,2023-01-08,16
+rio das ostras,2023-01-15,24
+rio das ostras,2023-01-22,18
+rio de janeiro,2023-01-01,230
+rio de janeiro,2023-01-08,218
+rio de janeiro,2023-01-15,246
+rio de janeiro,2023-01-22,312
+santa maria madalena,2023-01-01,0
+santa maria madalena,2023-01-08,0
+santa maria madalena,2023-01-15,0
+santa maria madalena,2023-01-22,0
+santo antonio de padua,2023-01-01,4
+santo antonio de padua,2023-01-08,12
+santo antonio de padua,2023-01-15,12
+santo antonio de padua,2023-01-22,13
+sao fidelis,2023-01-01,2
+sao fidelis,2023-01-08,0
+sao fidelis,2023-01-15,0
+sao fidelis,2023-01-22,1
+sao francisco de itabapoana,2023-01-01,0
+sao francisco de itabapoana,2023-01-08,2
+sao francisco de itabapoana,2023-01-15,0
+sao francisco de itabapoana,2023-01-22,1
+sao goncalo,2023-01-01,5
+sao goncalo,2023-01-08,8
+sao goncalo,2023-01-15,17
+sao goncalo,2023-01-22,15
+sao joao da barra,2023-01-01,0
+sao joao da barra,2023-01-08,1
+sao joao da barra,2023-01-15,0
+sao joao da barra,2023-01-22,2
+sao joao de meriti,2023-01-01,3
+sao joao de meriti,2023-01-08,3
+sao joao de meriti,2023-01-15,7
+sao joao de meriti,2023-01-22,12
+sao jose de uba,2023-01-01,0
+sao jose de uba,2023-01-08,4
+sao jose de uba,2023-01-15,2
+sao jose de uba,2023-01-22,1
+sao jose do vale do rio preto,2023-01-01,0
+sao jose do vale do rio preto,2023-01-08,0
+sao jose do vale do rio preto,2023-01-15,0
+sao jose do vale do rio preto,2023-01-22,0
+sao pedro da aldeia,2023-01-01,10
+sao pedro da aldeia,2023-01-08,6
+sao pedro da aldeia,2023-01-15,6
+sao pedro da aldeia,2023-01-22,9
+sao sebastiao do alto,2023-01-01,0
+sao sebastiao do alto,2023-01-08,0
+sao sebastiao do alto,2023-01-15,0
+sao sebastiao do alto,2023-01-22,0
+sapucaia,2023-01-01,0
+sapucaia,2023-01-08,0
+sapucaia,2023-01-15,0
+sapucaia,2023-01-22,1
+saquarema,2023-01-01,2
+saquarema,2023-01-08,1
+saquarema,2023-01-15,6
+saquarema,2023-01-22,4
+silva jardim,2023-01-01,0
+silva jardim,2023-01-08,0
+silva jardim,2023-01-15,0
+silva jardim,2023-01-22,0
+sumidouro,2023-01-01,0
+sumidouro,2023-01-08,0
+sumidouro,2023-01-15,0
+sumidouro,2023-01-22,0
+tangua,2023-01-01,0
+tangua,2023-01-08,0
+tangua,2023-01-15,0
+tangua,2023-01-22,1
+teresopolis,2023-01-01,0
+teresopolis,2023-01-08,0
+teresopolis,2023-01-15,0
+teresopolis,2023-01-22,0
+trajano de moraes,2023-01-01,0
+trajano de moraes,2023-01-08,0
+trajano de moraes,2023-01-15,0
+trajano de moraes,2023-01-22,3
+tres rios,2023-01-01,1
+tres rios,2023-01-08,5
+tres rios,2023-01-15,4
+tres rios,2023-01-22,2
+varre-sai,2023-01-01,0
+varre-sai,2023-01-08,0
+varre-sai,2023-01-15,2
+varre-sai,2023-01-22,1
+vassouras,2023-01-01,2
+vassouras,2023-01-08,4
+vassouras,2023-01-15,2
+vassouras,2023-01-22,0
+volta redonda,2023-01-01,0
+volta redonda,2023-01-08,2
+volta redonda,2023-01-15,0
+volta redonda,2023-01-22,1

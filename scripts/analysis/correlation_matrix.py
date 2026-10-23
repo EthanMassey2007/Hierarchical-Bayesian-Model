@@ -80,14 +80,16 @@ def normalize_name(value: object) -> str:
     return re.sub(r"\s+", " ", text)
 
 
-def iso_week_to_date(year: pd.Series, week: pd.Series) -> pd.Series:
-    iso = (
-        year.astype("Int64").astype(str)
-        + "-W"
-        + week.astype("Int64").astype(str).str.zfill(2)
-        + "-1"
-    )
-    return pd.to_datetime(iso, format="%G-W%V-%u", errors="coerce")
+def source_week_dates(df):
+    if "source_week_start" not in df:
+        raise ValueError("Rebuild the source-aligned panel first")
+    dates = pd.to_datetime(df["source_week_start"], errors="raise")
+    jan4 = pd.to_datetime(df["year"].astype(int).astype(str) + "-01-04")
+    expected = jan4 - pd.to_timedelta((jan4.dt.weekday + 1) % 7, unit="D")
+    expected += pd.to_timedelta((df["week"].astype(int) - 1) * 7, unit="D")
+    if dates.isna().any() or not dates.equals(expected):
+        raise ValueError("Source dates disagree with epidemiological week keys")
+    return dates
 
 
 def load_combined_data(data_dir: Path, start_year: int, end_year: int) -> pd.DataFrame:
@@ -107,7 +109,7 @@ def load_combined_data(data_dir: Path, start_year: int, end_year: int) -> pd.Dat
     df["year"] = df["year"].astype(int)
     df["week"] = df["week"].astype(int)
     df = df[(df["year"] >= start_year) & (df["year"] <= end_year)].copy()
-    df["date"] = iso_week_to_date(df["year"], df["week"])
+    df["date"] = source_week_dates(df)
     df = df.dropna(subset=["date"]).copy()
     return df
 

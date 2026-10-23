@@ -13,16 +13,16 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 M5/S2 dataframe built
-Original rows: 76544 
-Model rows: 30761 
-Dropped missing S2 covariates: 2727 
-Municipios: 92 
+Original rows: 67160 
+Model rows: 30885 
+Dropped missing S2 covariates: 2695 
+Municipios: 91 
 Years: 2017, 2018, 2019, 2020, 2021, 2022, 2023 
-Rows with at least one neighbor lag value: 29069 
-INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpEW3OLr/rj_municipality_inla_s11.graph 
+Rows with at least one neighbor lag value: 29509 
+INLA graph written: /var/folders/hf/rt97wjy964g2q1trd19ksx0r0000gn/T//RtmpCaJmP2/rj_municipality_inla_s11.graph 
 Connected graph nodes: 87 
 Connected graph edges: 511 
-Isolated municipalities: 5 
+Isolated municipalities: 4 
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -893,31 +893,31 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=2476
- *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=12616
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 2 NAN/INF values in logl
 
 S11 full-data fixed effects:
-                                mean         sd   0.025quant    0.5quant
-(Intercept)              -0.15963651 0.19590189 -0.547597815 -0.15961040
-rainfall_lag_z            0.37856600 0.04169741  0.296291332  0.37871675
-humidity_lag_z           -0.02206423 0.01573739 -0.052922249 -0.02206508
-temperature_lag_z         0.05408969 0.02255846  0.009798578  0.05410835
-idhm_z                    0.54668396 0.09128469  0.366607797  0.54690234
-log_cases_lag_z           0.90533693 0.01049272  0.884762854  0.90533644
-neighbor_log_cases_lag_z  0.20293350 0.02293038  0.157967079  0.20293432
+                                mean         sd  0.025quant    0.5quant
+(Intercept)              -0.19631753 0.17702696 -0.54507189 -0.19705681
+rainfall_lag_z            0.16730706 0.03468189  0.09921093  0.16732368
+humidity_lag_z           -0.06630737 0.01647805 -0.09862291 -0.06630690
+temperature_lag_z         0.02217779 0.02394993 -0.02473909  0.02215079
+idhm_z                    0.53588130 0.08731218  0.36299551  0.53636675
+log_cases_lag_z           0.93970011 0.01040595  0.91929664  0.93969945
+neighbor_log_cases_lag_z  0.27405749 0.02223365  0.23046764  0.27405457
                           0.975quant        mode          kld
-(Intercept)              0.229454914 -0.15949605 5.088968e-06
-rainfall_lag_z           0.459976742  0.37871527 4.860599e-09
-humidity_lag_z           0.008798674 -0.02206507 3.435682e-11
-temperature_lag_z        0.098274828  0.05410850 1.884083e-10
-idhm_z                   0.725477945  0.54689665 1.300113e-08
-log_cases_lag_z          0.925913803  0.90533643 4.551771e-11
-neighbor_log_cases_lag_z 0.247894929  0.20293426 5.932317e-11
+(Intercept)               0.15569237 -0.19733589 1.358983e-06
+rainfall_lag_z            0.23530810  0.16732354 6.214626e-10
+humidity_lag_z           -0.03399465 -0.06630695 1.520203e-11
+temperature_lag_z         0.06925849  0.02215287 1.176297e-09
+idhm_z                    0.70612444  0.53639527 1.426022e-08
+log_cases_lag_z           0.96010725  0.93969944 4.706932e-11
+neighbor_log_cases_lag_z  0.31766428  0.27405465 5.411303e-11
 
 S11 full-data model criteria:
     model                           rainfall_specification      dic     waic
    <char>                                           <char>    <num>    <num>
-1:    S11 additive municipality + RW1 time rainfall slopes 91791.88 92009.39
+1:    S11 additive municipality + RW1 time rainfall slopes 92542.71 93031.92
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
@@ -1323,6 +1323,286 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+Warning: GeoJSON contains municipalities outside the S11 model set: 1 
 
 S11 spatiotemporal rainfall outputs written:
 Municipality CSV: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_municipality_effects.csv 
@@ -2204,904 +2484,905 @@ sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
 sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=3890
- *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
-sh: /bin/kstat: No such file or directory
- *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=15612
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=9494
  *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
  *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
  *** WARNING *** GMRFLib_2order_approx: reset counter for 4 NAN/INF values in logl
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+sh: /bin/kstat: No such file or directory
+ *** WARNING *** GMRFLib_2order_approx: rescue NAN/INF values in logl for idx=2380
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
+ *** WARNING *** GMRFLib_2order_approx: reset counter for 6 NAN/INF values in logl
 
 Train/test evaluation split:
-Train rows: 26100 
-Test rows: 364 
-Dropped test rows with own/neighbor lagged cases inside test period: 4297 
+Train rows: 26273 
+Test rows: 360 
+Dropped test rows with own/neighbor lagged cases inside test period: 4252 
 No-leakage policy: scaler fit on training data only.
 No-leakage policy: test own-case and neighbor-case lags must come from before test start.
 
 S11 train/test metrics:
 Index: <split>
-    model  split      mae     rmse      wape        r2
-   <char> <char>    <num>    <num>     <num>     <num>
-1:    S11  train 2.962444 19.36458 0.6423669 0.6811258
-2:    S11   test 4.163833 10.75054 0.4808488 0.8654566
+    model  split      mae      rmse      wape        r2
+   <char> <char>    <num>     <num>     <num>     <num>
+1:    S11  train 3.063417 21.220896 0.6571933 0.6165256
+2:    S11   test 4.085761  9.940932 0.4670924 0.8861277
                  evaluation_scope n_observations sample_start sample_end
                            <char>          <int>       <char>     <char>
-1:                   training_fit          26100   2017-02-27 2022-12-26
-2: model_eligible_not_cross_model            364   2023-01-02 2023-01-23
+1:                   training_fit          26273   2017-02-05 2022-12-25
+2: model_eligible_not_cross_model            360   2023-01-01 2023-01-22
                    sample_signature
                              <char>
-1: b4fa1b87e8b78ccb472eab22a9fc5d0e
-2: ff4218f100ee16c444fb76d928e075f7
+1: 8b311cd38a71f049fc8dd214bb140b4d
+2: 3278147755eab5be3af06e7b6235507c
 Metrics: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_train_test_metrics.csv 
 Test predictions: /Users/ethanmassey/VS_Code_Test/Hierarchical-Bayesian-Model/outputs/s11_rainfall_spacetime_test_predictions.csv 
 
@@ -3151,395 +3432,391 @@ Key: <municipio, ibge_code>
 40:                   mangaratiba   3302601                              40
 41:                        marica   3302700                              41
 42:                        mendes   3302809                              42
-43:                      mesquita   3302858                              43
-44:                miguel pereira   3302908                              44
-45:                      miracema   3303005                              45
-46:                    natividade   3303104                              46
-47:                     nilopolis   3303203                              47
-48:                       niteroi   3303302                              48
-49:                 nova friburgo   3303401                              49
-50:                   nova iguacu   3303500                              50
-51:                     paracambi   3303609                              51
-52:                paraiba do sul   3303708                              52
-53:                        paraty   3303807                              53
-54:               paty do alferes   3303856                              54
-55:                    petropolis   3303906                              55
-56:                     pinheiral   3303955                              56
-57:                         pirai   3304003                              57
-58:                   porciuncula   3304102                              58
-59:                    porto real   3304110                              59
-60:                        quatis   3304128                              60
-61:                     queimados   3304144                              61
-62:                      quissama   3304151                              62
-63:                       resende   3304201                              63
-64:                    rio bonito   3304300                              64
-65:                     rio claro   3304409                              65
-66:                rio das flores   3304508                              66
-67:                rio das ostras   3304524                              67
-68:                rio de janeiro   3304557                              68
-69:          santa maria madalena   3304607                              69
-70:        santo antonio de padua   3304706                              70
-71:                   sao fidelis   3304805                              71
-72:   sao francisco de itabapoana   3304755                              72
-73:                   sao goncalo   3304904                              73
-74:             sao joao da barra   3305000                              74
-75:            sao joao de meriti   3305109                              75
-76:               sao jose de uba   3305133                              76
-77: sao jose do vale do rio preto   3305158                              77
-78:           sao pedro da aldeia   3305208                              78
-79:         sao sebastiao do alto   3305307                              79
-80:                      sapucaia   3305406                              80
-81:                     saquarema   3305505                              81
-82:                    seropedica   3305554                              82
-83:                  silva jardim   3305604                              83
-84:                     sumidouro   3305703                              84
-85:                        tangua   3305752                              85
-86:                   teresopolis   3305802                              86
-87:             trajano de moraes   3305901                              87
-88:                     tres rios   3306008                              88
-89:                       valenca   3306107                              89
-90:                     varre-sai   3306156                              90
-91:                     vassouras   3306206                              91
-92:                 volta redonda   3306305                              92
+43:                miguel pereira   3302908                              43
+44:                      miracema   3303005                              44
+45:                    natividade   3303104                              45
+46:                     nilopolis   3303203                              46
+47:                       niteroi   3303302                              47
+48:                 nova friburgo   3303401                              48
+49:                   nova iguacu   3303500                              49
+50:                     paracambi   3303609                              50
+51:                paraiba do sul   3303708                              51
+52:                        paraty   3303807                              52
+53:               paty do alferes   3303856                              53
+54:                    petropolis   3303906                              54
+55:                     pinheiral   3303955                              55
+56:                         pirai   3304003                              56
+57:                   porciuncula   3304102                              57
+58:                    porto real   3304110                              58
+59:                        quatis   3304128                              59
+60:                     queimados   3304144                              60
+61:                      quissama   3304151                              61
+62:                       resende   3304201                              62
+63:                    rio bonito   3304300                              63
+64:                     rio claro   3304409                              64
+65:                rio das flores   3304508                              65
+66:                rio das ostras   3304524                              66
+67:                rio de janeiro   3304557                              67
+68:          santa maria madalena   3304607                              68
+69:        santo antonio de padua   3304706                              69
+70:                   sao fidelis   3304805                              70
+71:   sao francisco de itabapoana   3304755                              71
+72:                   sao goncalo   3304904                              72
+73:             sao joao da barra   3305000                              73
+74:            sao joao de meriti   3305109                              74
+75:               sao jose de uba   3305133                              75
+76: sao jose do vale do rio preto   3305158                              76
+77:           sao pedro da aldeia   3305208                              77
+78:         sao sebastiao do alto   3305307                              78
+79:                      sapucaia   3305406                              79
+80:                     saquarema   3305505                              80
+81:                    seropedica   3305554                              81
+82:                  silva jardim   3305604                              82
+83:                     sumidouro   3305703                              83
+84:                        tangua   3305752                              84
+85:                   teresopolis   3305802                              85
+86:             trajano de moraes   3305901                              86
+87:                     tres rios   3306008                              87
+88:                       valenca   3306107                              88
+89:                     varre-sai   3306156                              89
+90:                     vassouras   3306206                              90
+91:                 volta redonda   3306305                              91
                         municipio ibge_code rainfall_municipality_slope_idx
                            <char>     <int>                           <int>
     rainfall_effect_mean rainfall_effect_sd rainfall_effect_q025
                    <num>              <num>                <num>
- 1:         0.3144893499         0.05917475          0.197208250
- 2:         0.7356853151         0.10559705          0.528472837
- 3:         0.1876374205         0.11076141         -0.036330370
- 4:         0.5570416705         0.12846541          0.301038504
- 5:         0.1257933478         0.15155997         -0.175022729
- 6:         0.0741250918         0.11795027         -0.163212440
- 7:         0.5580808855         0.06695931          0.429819574
- 8:         0.5135923232         0.06374905          0.387255109
- 9:         0.0822695923         0.08911083         -0.089115538
-10:         0.5608292651         0.13122469          0.307520737
-11:         0.4874066441         0.08144471          0.335313851
-12:         0.2343886556         0.10704086          0.026774532
-13:         0.2682056390         0.09009469          0.093279695
-14:         0.8383194952         0.12970640          0.581245552
-15:         0.1357778210         0.08940551         -0.038672506
-16:         0.3084924890         0.12589218          0.064393471
-17:         0.8052909787         0.13289141          0.541780975
-18:         0.1595824007         0.12452763         -0.082655405
-19:         0.1662892312         0.09561025         -0.021034711
-20:         0.2030426949         0.07772473          0.056654512
-21:         0.0654207695         0.15294157         -0.233483601
-22:         0.5247603737         0.13129306          0.270602000
-23:         0.5017868300         0.09165081          0.322445630
-24:         0.4700505842         0.16750971          0.145720886
-25:         0.1003502959         0.06716480         -0.037267252
-26:         0.4164740420         0.10886298          0.203051142
-27:         0.2295811462         0.08565803          0.063751181
-28:        -0.0003405852         0.10252715         -0.204485765
-29:         0.3868272673         0.08226399          0.225304561
-30:         0.2410906086         0.08658759          0.073425348
-31:         0.1302362564         0.09362311         -0.056499447
-32:         0.7109194510         0.09560199          0.528044282
-33:         0.1498909543         0.06708748          0.021005141
-34:         0.1654665725         0.05718785          0.054703395
-35:         0.3652105870         0.09142135          0.183476740
-36:         0.4103938100         0.12082583          0.172511279
-37:         0.0993936423         0.07248746         -0.038309330
-38:         0.7369000411         0.11365905          0.517860959
-39:         0.1793762733         0.07886464          0.029909189
-40:         0.4255713207         0.07712111          0.274292815
-41:         0.2661917184         0.09858813          0.070445806
-42:         0.8492591638         0.14258615          0.560189035
-43:         0.2593558243         0.26427261         -0.247020070
-44:         0.7076773997         0.10114197          0.508484087
-45:         0.5555048369         0.09352805          0.366771199
-46:         0.1667131022         0.08142316          0.008583321
-47:         0.3154622832         0.13938051          0.044988938
-48:         0.5022859015         0.08635595          0.331112730
-49:         0.1666334648         0.05030309          0.068333790
-50:         0.2164650236         0.07436712          0.074150751
-51:         0.3691200083         0.10174803          0.175794854
-52:         0.8272554318         0.10148526          0.627725337
-53:         0.2719265039         0.06019472          0.152229805
-54:         0.5274941669         0.08483967          0.359571302
-55:         0.2316689713         0.06171914          0.113633687
-56:         0.6117009185         0.08197379          0.453015645
-57:         0.1466557549         0.06562203          0.016414011
-58:         0.3513256439         0.06869853          0.217910377
-59:         0.1423410537         0.07898761         -0.018689852
-60:         0.2427342718         0.07707974          0.088250355
-61:         0.4384746825         0.11841316          0.201213256
-62:         0.3081992802         0.12916554          0.054253929
-63:         0.1300799534         0.04942362          0.036712086
-64:         0.2488096792         0.11023391          0.036455741
-65:         0.3135380825         0.13744886          0.051460676
-66:         0.6701569179         0.13515470          0.402049788
-67:         0.1878123426         0.08413588          0.022726890
-68:         0.1852791677         0.07797907          0.035597789
-69:         0.5011029682         0.21106338          0.076985241
-70:         0.6217275690         0.07756638          0.466081829
-71:         0.6039947525         0.12985840          0.346079323
-72:         1.2787449371         0.12904836          1.032758997
-73:         0.2768105362         0.09223345          0.092215347
-74:         0.5258088087         0.17841169          0.182260185
-75:         0.2271955039         0.08778287          0.052338454
-76:         0.0900601542         0.09686406         -0.096775056
-77:         0.4666417168         0.15529010          0.157412672
-78:         0.3172740388         0.11439788          0.090276292
-79:         0.1887663697         0.17183010         -0.145122011
-80:         0.5146682854         0.07877440          0.357822244
-81:        -0.0357981744         0.08899954         -0.208483437
-82:         0.3566737061         0.09851070          0.164474378
-83:         0.3324495797         0.17101291         -0.003737031
-84:         0.4977631831         0.10130797          0.295028536
-85:         0.8446552015         0.13242406          0.585336458
-86:         0.4384342682         0.08343483          0.275673915
-87:         0.5097540794         0.16597706          0.196080917
-88:         0.0682069377         0.07322904         -0.079845925
-89:         0.4180660546         0.15334788          0.121078893
-90:         0.8439008589         0.09256190          0.658268659
-91:         0.5828466777         0.07006245          0.446388752
-92:         0.4491620999         0.05924477          0.332042045
+ 1:          0.177473975         0.05196951          0.074391099
+ 2:          0.522607565         0.06919689          0.386462112
+ 3:          0.191886707         0.10237142         -0.008643990
+ 4:          0.443789667         0.11717946          0.219835679
+ 5:         -0.072279197         0.12490170         -0.310142450
+ 6:         -0.137144818         0.13035193         -0.390960854
+ 7:          0.342739989         0.07023584          0.203255951
+ 8:          0.348258679         0.06804171          0.215605277
+ 9:         -0.099989370         0.07557521         -0.248181433
+10:          0.214350005         0.12888629         -0.040139497
+11:          0.095737614         0.07134677         -0.043733651
+12:          0.237634233         0.10206238          0.038470453
+13:          0.266314147         0.09570192          0.078345859
+14:          0.399843344         0.07323690          0.255704938
+15:          0.168361004         0.05854748          0.049067273
+16:         -0.053926590         0.12267221         -0.303439456
+17:          0.302157700         0.09551011          0.115881446
+18:          0.227320928         0.07873869          0.074338288
+19:         -0.141276101         0.09272302         -0.321806142
+20:          0.044630456         0.08215963         -0.116273595
+21:          0.026785368         0.14509994         -0.261170506
+22:          0.375215308         0.08906729          0.200758257
+23:          0.224085096         0.09143486          0.032946346
+24:          0.205418865         0.15128452         -0.083939885
+25:          0.021043794         0.05959705         -0.096246176
+26:          0.261205808         0.09103607          0.081816376
+27:          0.166111248         0.08369883          0.008052478
+28:         -0.063709453         0.08583617         -0.234065119
+29:          0.151920340         0.07539919          0.005169197
+30:          0.125811684         0.07243673         -0.017912155
+31:         -0.012082151         0.08237940         -0.173630243
+32:          0.546537805         0.06720140          0.414854663
+33:          0.092494001         0.05923526         -0.025673502
+34:          0.029809126         0.06500280         -0.095940118
+35:          0.079880264         0.07879958         -0.074863260
+36:         -0.020588998         0.11489956         -0.251499853
+37:         -0.123612948         0.07053813         -0.261171221
+38:          0.202172900         0.11159408         -0.018127481
+39:          0.041596290         0.07135008         -0.096668395
+40:          0.233002417         0.06518194          0.103729633
+41:          0.044465028         0.06921131         -0.091137784
+42:          0.521501347         0.09998462          0.334706567
+43:          0.437105991         0.08308758          0.275375739
+44:          0.441549627         0.06597244          0.309563056
+45:          0.061134185         0.07191478         -0.075872915
+46:          0.091137461         0.11440387         -0.138908244
+47:          0.114364931         0.07230541         -0.025890979
+48:          0.055264908         0.05832713         -0.056903409
+49:         -0.008511278         0.06497755         -0.140051211
+50:          0.070958379         0.09925843         -0.124121449
+51:          0.574510301         0.09834923          0.379967944
+52:          0.140298561         0.05425808          0.036944840
+53:          0.409302412         0.07727500          0.256405069
+54:          0.067687228         0.06574053         -0.061447152
+55:          0.427231720         0.07355664          0.285482723
+56:          0.010612465         0.06406611         -0.114278387
+57:          0.160249786         0.06123485          0.039664294
+58:          0.097637442         0.08313296         -0.068873368
+59:          0.077111832         0.07644630         -0.071733692
+60:         -0.004619741         0.09961881         -0.196650372
+61:          0.151538506         0.08302920         -0.013241829
+62:          0.069044929         0.05140621         -0.031700144
+63:          0.131806862         0.10600954         -0.076354316
+64:          0.032012357         0.11830244         -0.207296130
+65:          0.278267424         0.12001585          0.034637646
+66:          0.072762200         0.07580950         -0.072961967
+67:          0.097649549         0.06301938         -0.027542060
+68:          0.231309615         0.16982104         -0.098717743
+69:          0.451308752         0.06430794          0.323810146
+70:          0.625003068         0.07808852          0.472446525
+71:          0.569782954         0.08256316          0.403609753
+72:          0.061159639         0.07093796         -0.074131840
+73:         -0.075343518         0.13169225         -0.332521913
+74:          0.228575705         0.07253452          0.087487211
+75:         -0.115551954         0.09104310         -0.295208889
+76:          0.398057825         0.14435388          0.111831557
+77:         -0.074202325         0.10232680         -0.272639088
+78:         -0.061498604         0.15596344         -0.362817078
+79:          0.232131638         0.08212615          0.067157085
+80:         -0.026505199         0.07480867         -0.173540114
+81:         -0.159972598         0.08928178         -0.339020147
+82:          0.155363070         0.15674453         -0.156621635
+83:          0.271583361         0.10105124          0.078161066
+84:          0.435250399         0.08843890          0.266116627
+85:          0.213239081         0.09492315          0.023313513
+86:          0.066766214         0.15898397         -0.238872966
+87:          0.006015975         0.07906566         -0.147621826
+88:          0.234280014         0.13990412         -0.041928196
+89:          0.328425268         0.07286100          0.189899047
+90:          0.275831841         0.07384765          0.127585498
+91:          0.308842969         0.06166110          0.190012211
     rainfall_effect_mean rainfall_effect_sd rainfall_effect_q025
                    <num>              <num>                <num>
     rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
                    <num>                  <num>                       <num>
- 1:            0.4320343              1.3695598                   1.2179977
- 2:            0.9396429              2.0869117                   1.6963397
- 3:            0.4006215              1.2063960                   0.9643217
- 4:            0.8089742              1.7455011                   1.3512614
- 5:            0.4220303              1.1340478                   0.8394379
- 6:            0.3116793              1.0769415                   0.8494107
- 7:            0.6939343              1.7473160                   1.5369802
- 8:            0.6415658              1.6712842                   1.4729322
- 9:            0.2608919              1.0857485                   0.9147399
-10:            0.8088126              1.7521249                   1.3600490
-11:            0.6501727              1.6280885                   1.3983792
-12:            0.4447172              1.2641357                   1.0271362
-13:            0.4430449              1.3076160                   1.0977687
-14:            1.0925724              2.3124776                   1.7882644
-15:            0.3078426              1.1454274                   0.9620657
-16:            0.5520183              1.3613713                   1.0665120
-17:            1.0664119              2.2373474                   1.7190658
-18:            0.4069889              1.1730209                   0.9206684
-19:            0.3478852              1.1809146                   0.9791850
-20:            0.3623289              1.2251248                   1.0582901
-21:            0.3654216              1.0676081                   0.7917706
-22:            0.7883377              1.6900538                   1.3107533
-23:            0.6774933              1.6516699                   1.3804998
-24:            0.7936280              1.6000751                   1.1568732
-25:            0.2279582              1.1055581                   0.9634186
-26:            0.6266007              1.5166046                   1.2251351
-27:            0.3938687              1.2580730                   1.0658272
-28:            0.1946972              0.9996595                   0.8150663
-29:            0.5459335              1.4723022                   1.2527042
-30:            0.4102661              1.2726363                   1.0761882
-31:            0.3091393              1.1390975                   0.9450670
-32:            0.8988546              2.0358623                   1.6956129
-33:            0.2819174              1.1617076                   1.0212273
-34:            0.2775030              1.1799435                   1.0562273
-35:            0.5459197              1.4408174                   1.2013870
-36:            0.6515859              1.5074113                   1.1882852
-37:            0.2414474              1.1045010                   0.9624152
-38:            0.9672965              2.0894483                   1.6784336
-39:            0.3335335              1.1964709                   1.0303610
-40:            0.5750338              1.5304646                   1.3156000
-41:            0.4554580              1.3049852                   1.0729864
-42:            1.1247792              2.3379142                   1.7510035
-43:            0.7820687              1.2960949                   0.7811250
-44:            0.9015127              2.0292726                   1.6627687
-45:            0.7347814              1.7428206                   1.4430677
-46:            0.3233447              1.1814153                   1.0086203
-47:            0.5903464              1.3708929                   1.0460163
-48:            0.6712830              1.6524944                   1.3925168
-49:            0.2622974              1.1813212                   1.0707226
-50:            0.3623501              1.2416797                   1.0769691
-51:            0.5723218              1.4464612                   1.1921935
-52:            1.0223646              2.2870332                   1.8733445
-53:            0.3909957              1.3124905                   1.1644278
-54:            0.6888368              1.6946804                   1.4327151
-55:            0.3551446              1.2607023                   1.1203417
-56:            0.7720485              1.8435645                   1.5730488
-57:            0.2723757              1.1579553                   1.0165495
-58:            0.4902581              1.4209500                   1.2434756
-59:            0.2976973              1.1529698                   0.9814837
-60:            0.3934624              1.2747298                   1.0922615
-61:            0.6641463              1.5503407                   1.2228855
-62:            0.5654946              1.3609722                   1.0557527
-63:            0.2302539              1.1389194                   1.0373943
-64:            0.4639546              1.2824979                   1.0371284
-65:            0.5851403              1.3682576                   1.0528078
-66:            0.9307456              1.9545440                   1.4948858
-67:            0.3524233              1.2066071                   1.0229871
-68:            0.3351940              1.2035544                   1.0362390
-69:            0.9137309              1.6505408                   1.0800261
-70:            0.7717876              1.8621422                   1.5937374
-71:            0.8584959              1.8294123                   1.4135147
-72:            1.5392281              3.5921285                   2.8088046
-73:            0.4542460              1.3189165                   1.0966009
-74:            0.8845896              1.6918267                   1.1999264
-75:            0.3964251              1.2550752                   1.0537323
-76:            0.2828535              1.0942401                   0.9077602
-77:            0.7784214              1.5946300                   1.1704785
-78:            0.5391368              1.3733789                   1.0944766
-79:            0.5172226              1.2077588                   0.8649168
-80:            0.6665285              1.6730834                   1.4302114
-81:            0.1410488              0.9648350                   0.8118145
-82:            0.5461893              1.4285697                   1.1787734
-83:            0.6670813              1.3943796                   0.9962699
-84:            0.6849401              1.6450375                   1.3431647
-85:            1.1008464              2.3271753                   1.7955950
-86:            0.6027311              1.5502780                   1.3174182
-87:            0.8323829              1.6648817                   1.2166253
-88:            0.2117971              1.0705868                   0.9232586
-89:            0.7088875              1.5190210                   1.1287140
-90:            1.0214245              2.3254204                   1.9314454
-91:            0.7205222              1.7911299                   1.5626588
-92:            0.5628704              1.5669986                   1.3938115
+ 1:           0.28184065              1.1941970                   1.0772280
+ 2:           0.65963355              1.6864194                   1.4717646
+ 3:           0.39372049              1.2115333                   0.9913933
+ 4:           0.68279702              1.5586026                   1.2458720
+ 5:           0.17360520              0.9302711                   0.7333425
+ 6:           0.11845163              0.8718440                   0.6764066
+ 7:           0.48203078              1.4088024                   1.2253861
+ 8:           0.48127742              1.4165986                   1.2406126
+ 9:           0.04593422              0.9048470                   0.7802184
+10:           0.46215203              1.2390563                   0.9606554
+11:           0.23634612              1.1004703                   0.9572089
+12:           0.43260587              1.2682452                   1.0392200
+13:           0.45594305              1.3051450                   1.0814966
+14:           0.54314250              1.4915910                   1.2913716
+15:           0.28089300              1.1833637                   1.0502910
+16:           0.18039247              0.9475017                   0.7382746
+17:           0.49479353              1.3527745                   1.1228627
+18:           0.38292449              1.2552326                   1.0771711
+19:           0.03388252              0.8682496                   0.7248387
+20:           0.20835733              1.0456414                   0.8902316
+21:           0.30990409              1.0271473                   0.7701496
+22:           0.54912061              1.4553047                   1.2223292
+23:           0.40111171              1.2511775                   1.0334951
+24:           0.51490991              1.2280393                   0.9194865
+25:           0.13935708              1.0212668                   0.9082404
+26:           0.43839600              1.2984949                   1.0852565
+27:           0.33271735              1.1807044                   1.0080850
+28:           0.10710992              0.9382776                   0.7913103
+29:           0.29812665              1.1640675                   1.0051826
+30:           0.26404525              1.1340686                   0.9822473
+31:           0.14981665              0.9879905                   0.8406077
+32:           0.68032867              1.7272625                   1.5141507
+33:           0.20780513              1.0969066                   0.9746533
+34:           0.15781854              1.0302579                   0.9085184
+35:           0.23727744              1.0831574                   0.9278704
+36:           0.20937406              0.9796215                   0.7776336
+37:           0.01625313              0.8837218                   0.7701490
+38:           0.42151813              1.2240596                   0.9820358
+39:           0.18284636              1.0424735                   0.9078570
+40:           0.35942174              1.2623845                   1.1093005
+41:           0.17613222              1.0454684                   0.9128919
+42:           0.72225964              1.6845549                   1.3975302
+43:           0.60410639              1.5482202                   1.3170254
+44:           0.56823138              1.5551152                   1.3628295
+45:           0.20065001              1.0630415                   0.9269340
+46:           0.31648846              1.0954196                   0.8703079
+47:           0.25649900              1.1211612                   0.9744413
+48:           0.17206882              1.0568205                   0.9446853
+49:           0.11519606              0.9915248                   0.8693137
+50:           0.25926669              1.0735365                   0.8832726
+51:           0.76516684              1.7762605                   1.4622377
+52:           0.24757700              1.1506173                   1.0376358
+53:           0.56076588              1.5057670                   1.2922761
+54:           0.19419332              1.0700306                   0.9404026
+55:           0.57092154              1.5330078                   1.3304041
+56:           0.13848133              1.0106690                   0.8920096
+57:           0.27928921              1.1738040                   1.0404614
+58:           0.25990164              1.1025630                   0.9334449
+59:           0.22701416              1.0801629                   0.9307787
+60:           0.19089471              0.9953909                   0.8214778
+61:           0.31540913              1.1636231                   0.9868455
+62:           0.16941163              1.0714843                   0.9687970
+63:           0.33774163              1.1408879                   0.9264879
+64:           0.26421928              1.0325303                   0.8127789
+65:           0.50843870              1.3208394                   1.0352445
+66:           0.21640865              1.0754748                   0.9296362
+67:           0.21740598              1.1025763                   0.9728338
+68:           0.56594850              1.2602494                   0.9059984
+69:           0.57359516              1.5703661                   1.3823848
+70:           0.78102819              1.8682517                   1.6039134
+71:           0.72831864              1.7678833                   1.4972195
+72:           0.20227541              1.0630686                   0.9285493
+73:           0.18317048              0.9274248                   0.7171130
+74:           0.36855544              1.2568087                   1.0914283
+75:           0.06169935              0.8908743                   0.7443761
+76:           0.67429985              1.4889301                   1.1183245
+77:           0.12555982              0.9284838                   0.7613675
+78:           0.24497110              0.9403543                   0.6957137
+79:           0.39400055              1.2612858                   1.0694635
+80:           0.11962426              0.9738430                   0.8406834
+81:           0.01201853              0.8521671                   0.7124681
+82:           0.46738973              1.1680820                   0.8550275
+83:           0.47330670              1.3120402                   1.0812968
+84:           0.61080898              1.5453500                   1.3048872
+85:           0.39671451              1.2376805                   1.0235874
+86:           0.38680962              1.0690455                   0.7875149
+87:           0.16234187              1.0060341                   0.8627573
+88:           0.50253345              1.2639984                   0.9589386
+89:           0.47234745              1.3887794                   1.2091275
+90:           0.41666272              1.3176263                   1.1360820
+91:           0.42954163              1.3618485                   1.2092644
     rainfall_effect_q975 rainfall_relative_risk rainfall_relative_risk_q025
                    <num>                  <num>                       <num>
     rainfall_relative_risk_q975
                           <num>
- 1:                    1.540388
- 2:                    2.559068
- 3:                    1.492752
- 4:                    2.245603
- 5:                    1.525055
- 6:                    1.365717
- 7:                    2.001575
- 8:                    1.899453
- 9:                    1.298087
-10:                    2.245240
-11:                    1.915872
-12:                    1.560049
-13:                    1.557442
-14:                    2.981935
-15:                    1.360487
-16:                    1.736755
-17:                    2.904938
-18:                    1.502287
-19:                    1.416070
-20:                    1.436671
-21:                    1.441121
-22:                    2.199737
-23:                    1.968936
-24:                    2.211405
-25:                    1.256033
-26:                    1.871239
-27:                    1.482706
-28:                    1.214943
-29:                    1.726219
-30:                    1.507219
-31:                    1.362252
-32:                    2.456787
-33:                    1.325669
-34:                    1.319830
-35:                    1.726195
-36:                    1.918581
-37:                    1.273091
-38:                    2.630822
-39:                    1.395892
-40:                    1.777191
-41:                    1.576895
-42:                    3.079537
-43:                    2.185990
-44:                    2.463326
-45:                    2.085026
-46:                    1.381742
-47:                    1.804613
-48:                    1.956746
-49:                    1.299913
-50:                    1.436702
-51:                    1.772377
-52:                    2.779760
-53:                    1.478452
-54:                    1.991398
-55:                    1.426387
-56:                    2.164195
-57:                    1.313080
-58:                    1.632738
-59:                    1.346754
-60:                    1.482104
-61:                    1.942831
-62:                    1.760318
-63:                    1.258920
-64:                    1.590351
-65:                    1.795243
-66:                    2.536400
-67:                    1.422511
-68:                    1.398212
-69:                    2.493609
-70:                    2.163631
-71:                    2.359609
-72:                    4.660991
-73:                    1.574985
-74:                    2.421990
-75:                    1.486501
-76:                    1.326911
-77:                    2.178031
-78:                    1.714526
-79:                    1.677362
-80:                    1.947465
-81:                    1.151481
-82:                    1.726661
-83:                    1.948542
-84:                    1.983653
-85:                    3.006710
-86:                    1.827102
-87:                    2.298790
-88:                    1.235897
-89:                    2.031730
-90:                    2.777148
-91:                    2.055506
-92:                    1.755705
+ 1:                    1.325567
+ 2:                    1.934083
+ 3:                    1.482486
+ 4:                    1.979406
+ 5:                    1.189586
+ 6:                    1.125752
+ 7:                    1.619360
+ 8:                    1.618140
+ 9:                    1.047006
+10:                    1.587487
+11:                    1.266613
+12:                    1.541269
+13:                    1.577660
+14:                    1.721408
+15:                    1.324312
+16:                    1.197687
+17:                    1.640160
+18:                    1.466567
+19:                    1.034463
+20:                    1.231653
+21:                    1.363294
+22:                    1.731729
+23:                    1.493484
+24:                    1.673488
+25:                    1.149535
+26:                    1.550219
+27:                    1.394753
+28:                    1.113057
+29:                    1.347332
+30:                    1.302187
+31:                    1.161621
+32:                    1.974527
+33:                    1.230973
+34:                    1.170954
+35:                    1.267793
+36:                    1.232906
+37:                    1.016386
+38:                    1.524274
+39:                    1.200630
+40:                    1.432501
+41:                    1.192596
+42:                    2.059081
+43:                    1.829617
+44:                    1.765142
+45:                    1.222197
+46:                    1.372300
+47:                    1.292397
+48:                    1.187760
+49:                    1.122093
+50:                    1.295979
+51:                    2.149353
+52:                    1.280918
+53:                    1.752014
+54:                    1.214331
+55:                    1.769897
+56:                    1.148528
+57:                    1.322190
+58:                    1.296803
+59:                    1.254848
+60:                    1.210332
+61:                    1.370820
+62:                    1.184608
+63:                    1.401778
+64:                    1.302414
+65:                    1.662693
+66:                    1.241610
+67:                    1.242849
+68:                    1.761117
+69:                    1.774636
+70:                    2.183716
+71:                    2.071595
+72:                    1.224185
+73:                    1.201019
+74:                    1.445645
+75:                    1.063643
+76:                    1.962658
+77:                    1.133783
+78:                    1.277584
+79:                    1.482901
+80:                    1.127073
+81:                    1.012091
+82:                    1.595823
+83:                    1.605294
+84:                    1.841921
+85:                    1.486931
+86:                    1.472276
+87:                    1.176262
+88:                    1.652904
+89:                    1.603755
+90:                    1.516891
+91:                    1.536553
     rainfall_relative_risk_q975
                           <num>
            date  year  week rainfall_time_idx rainfall_effect_mean
          <Date> <int> <int>             <int>                <num>
-  1: 2017-02-27  2017     9                 1            0.2413273
-  2: 2017-03-06  2017    10                 2            0.2525599
-  3: 2017-03-13  2017    11                 3            0.2017025
-  4: 2017-03-20  2017    12                 4            0.2120854
-  5: 2017-03-27  2017    13                 5            0.1149391
+  1: 2017-02-05  2017     6                 1          -0.17279780
+  2: 2017-02-12  2017     7                 2           0.07717720
+  3: 2017-02-19  2017     8                 3          -0.02820888
+  4: 2017-02-26  2017     9                 4          -0.07423886
+  5: 2017-03-05  2017    10                 5          -0.02019396
  ---                                                              
-338: 2023-11-27  2023    48               353            0.2921183
-339: 2023-12-04  2023    49               354            0.3561608
-340: 2023-12-11  2023    50               355            0.4592188
-341: 2023-12-18  2023    51               356            0.6046586
-342: 2023-12-25  2023    52               357            0.7025093
+343: 2023-11-26  2023    48               356           0.41948410
+344: 2023-12-03  2023    49               357           0.55678857
+345: 2023-12-10  2023    50               358           0.41195124
+346: 2023-12-17  2023    51               359           0.36427565
+347: 2023-12-24  2023    52               360           0.16646185
      rainfall_effect_sd rainfall_effect_q025 rainfall_effect_q975
                   <num>                <num>                <num>
-  1:         0.09362822           0.05863497            0.4249973
-  2:         0.08518884           0.08201282            0.4214914
-  3:         0.08288280           0.03464488            0.3601874
-  4:         0.08589944           0.04564458            0.3842088
-  5:         0.11364456          -0.10881654            0.3358359
+  1:         0.14968503          -0.46940120           0.11186328
+  2:         0.10441273          -0.12442603           0.27966269
+  3:         0.08788700          -0.19730022           0.14453736
+  4:         0.08607402          -0.24870807           0.09428157
+  5:         0.12689615          -0.26958338           0.22579310
  ---                                                             
-338:         0.15853419          -0.01806887            0.6053613
-339:         0.16120801           0.03357593            0.6648525
-340:         0.16450175           0.13129868            0.7810114
-341:         0.16604035           0.29165428            0.9334849
-342:         0.16737679           0.38028509            1.0342384
+343:         0.11874924           0.19271696           0.64817613
+344:         0.16392165           0.23245099           0.87964523
+345:         0.17006230           0.07343633           0.73783350
+346:         0.15478362           0.05965511           0.66077857
+347:         0.17278648          -0.18550645           0.48944007
      rainfall_relative_risk rainfall_relative_risk_q025
                       <num>                       <num>
-  1:               1.272938                   1.0603881
-  2:               1.287317                   1.0854697
-  3:               1.223484                   1.0352520
-  4:               1.236253                   1.0467023
-  5:               1.121805                   0.8968949
+  1:              0.8413077                   0.6253766
+  2:              1.0802335                   0.8830036
+  3:              0.9721853                   0.8209441
+  4:              0.9284499                   0.7798076
+  5:              0.9800086                   0.7636976
  ---                                                   
-338:               1.339261                   0.9820934
-339:               1.427837                   1.0341460
-340:               1.582837                   1.1403083
-341:               1.830627                   1.3386401
-342:               2.018812                   1.4627015
+343:              1.5211766                   1.2125396
+344:              1.7450594                   1.2616886
+345:              1.5097608                   1.0762000
+346:              1.4394709                   1.0614704
+347:              1.1811185                   0.8306835
      rainfall_relative_risk_q975
                            <num>
-  1:                    1.529586
-  2:                    1.524233
-  3:                    1.433598
-  4:                    1.468452
-  5:                    1.399109
+  1:                    1.118360
+  2:                    1.322684
+  3:                    1.155505
+  4:                    1.098869
+  5:                    1.253316
  ---                            
-338:                    1.831914
-339:                    1.944204
-340:                    2.183680
-341:                    2.543357
-342:                    2.812963
+343:                    1.912050
+344:                    2.410045
+345:                    2.091400
+346:                    1.936299
+347:                    1.631402

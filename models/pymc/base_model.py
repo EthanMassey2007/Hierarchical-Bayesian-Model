@@ -76,15 +76,16 @@ def normalize_name(name):
     return name
 
 
-def iso_week_to_date(year_series, week_series):
-    return pd.to_datetime(
-        year_series.astype(str)
-        + "-W"
-        + week_series.astype(int).astype(str).str.zfill(2)
-        + "-1",
-        format="%G-W%V-%u",
-        errors="coerce",
-    )
+def source_week_dates(df):
+    if "source_week_start" not in df:
+        raise ValueError("Rebuild the source-aligned panel first")
+    dates = pd.to_datetime(df["source_week_start"], errors="raise")
+    jan4 = pd.to_datetime(df["year"].astype(int).astype(str) + "-01-04")
+    expected = jan4 - pd.to_timedelta((jan4.dt.weekday + 1) % 7, unit="D")
+    expected += pd.to_timedelta((df["week"].astype(int) - 1) * 7, unit="D")
+    if dates.isna().any() or not dates.equals(expected):
+        raise ValueError("Source dates disagree with epidemiological week keys")
+    return dates
 
 
 def compute_metrics(y_true, y_pred):
@@ -154,7 +155,7 @@ def build_model_dataframe() -> pd.DataFrame:
     df = df[(df["year"] >= DATA_START_YEAR) & (df["year"] <= DATA_END_YEAR)].copy()
     year_filter_drop_count = rows_before_year_filter - len(df)
 
-    df["date"] = iso_week_to_date(df["year"], df["week"])
+    df["date"] = source_week_dates(df)
     rows_before_date_drop = len(df)
     df = df.dropna(subset=["date"]).copy()
     date_drop_count = rows_before_date_drop - len(df)
@@ -167,7 +168,7 @@ def build_model_dataframe() -> pd.DataFrame:
     print(f"Original rows: {original_rows}")
     print(f"Dropped missing municipio/year/week/cases: {core_drop_count}")
     print(f"Dropped outside {DATA_START_YEAR}-{DATA_END_YEAR}: {year_filter_drop_count}")
-    print(f"Dropped invalid ISO week dates: {date_drop_count}")
+    print(f"Dropped invalid source week dates: {date_drop_count}")
     print("Model rows:", len(df))
     print("Municipios:", df["municipio"].nunique())
     print("Years:", sorted(df["year"].unique().tolist()))

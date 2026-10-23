@@ -30,7 +30,7 @@ for (id in registry$model) {
   masked$test[, cases := cases + 99999]
   stopifnot(isTRUE(all.equal(original_inference, make_inference_data(masked,formula), tolerance = 0)))
   poisoned <- copy(raw)
-  dates <- e$iso_week_to_date(poisoned$year, poisoned$week)
+  dates <- e$epi_week_to_date(poisoned$year, poisoned$week)
   idx <- which(dates >= cutoff)
   for (col in c('cases','rainfall','humidity','temperature')) {
     poisoned[idx, (col) := fifelse(is.na(get(col)), NA_real_, get(col) + 99999)]
