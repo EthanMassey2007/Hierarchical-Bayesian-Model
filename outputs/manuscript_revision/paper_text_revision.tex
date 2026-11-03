@@ -1,0 +1,605 @@
+% TEXT REVISION ONLY: figures, bibliography, and abstract still need the checks in necessary_changes.md.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\title{Paper Title}
+\author{Author}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% Background
+% Objective
+% Methods
+% Results
+% Conclusions
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+
+\section{Introduction}
+Dengue is a viral vector borne disease spread through mosquito contact, and is a major health concern in tropical and subtropical regions, including the state of Rio de Janeiro, Brazil. A modelling study estimated roughly 390 million dengue infections in 2010, including 96 million clinically apparent infections \cite{Bhatt2013}. In surveillance and prevention practices, information on the location and timing of dengue transmission dramatically increases effectiveness. This task becomes increasingly complicated as you introduce unique climatic conditions such as those seen in Brazil, in addition to the environmental and social characteristics that change certain transmission dynamics. \\\\
+Climatic conditions play a pivotal role in the development of the virus, as well as variations in mosquito populations, which both influence the transmission of dengue. Temperature affects the development, survival, biting rates, and transmission rates of the vector borne mosquitos \cite{Mordecai2017}. In addition to this, rainfall can affect the availability of mosquito breeding locations, but its relationship with dengue specific dynamics is not immediate or uniform. In a Brazilian national study, the authors found that dengue risk increased after both extremely wet conditions and drought, with the timing and associations depending on urbanization and local water supply \cite{Bhatt2013}. This suggests that the association between dengue risk and rainfall is context-dependent, and that having a statewide uniform rainfall coefficient may obscure meaningful variation. \\\\
+In studying this, Bayesian hierarchical models provide a framework to examine these relationships while still accounting for temporal variation and spatial dependence. In Brazil, previous studies have incorporated climatic data with Bayesian spatiotemporal modeling in hope to estimate delayed associations between dengue risk and various hydrometeorological conditions \cite{Lowe2021}. Additional spatial modelling components, such as the Besag-York-Mollié 2 (BYM2) formulation, used in this study, can further separate spatially structured variation from otherwise unstructured difference between areas \cite{Riebler2016}. However, adjusting for a spatial variation in the underlying dengue incidence does not necessarily correlate to an adjustment for rainfall-associated spatial variation. A model can allow municipalities to have different baseline case counts and still assume rainfall has a spatially uniform association with dengue. This difference motivates the testing of whether rainfall coefficients should vary across space and time as well. \\\\
+This study builds and evaluates a hierarchical Bayesian modeling framework for weekly dengue incidence across 92 municipalities in the state of Rio de Janeiro, Brazil, during epidemiological years 2017--2023. Using a negative-binomial likelihood, a comparison is made between candidate models incorporating various climatic and socioeconomic covariates, lagged local and neighboring dengue cases, spatial random effects, and alternative rainfall and temperature effect specifications. The main objective is to provide an assessment of whether allowing rainfall to vary across regions, municipalities, and time will improve model fit and held-out predictive accuracy relative to a common, uniform rainfall coefficient. Due to the inclusion of lagged dengue cases, the estimated rainfall association interpretations are conditional on the recently reported dengue transmissions, rather than as causal effects of rainfall. Through the separation of the model fit and predictive performance evaluations, this study examines both the geographic  and temporal variation in rainfall associations, and if this additional model complexity substantially improves predictive performance for observations withheld from training. 
+
+
+
+\section*{Feature Development}
+This study develops a hierarchical Bayesian machine learning model to investigate the relationship between dengue incidence and climatic, socioeconomic, and spatial information at the weekly municipal level in the state of Rio de Janeiro, Brazil. The following sections describe the study area, data sources, and methodology behind the developed statistical model. We collected multi-source data at the municipal level on a weekly basis from 2017 to 2023 as follows. Figure~\ref{fig:workflow} summarizes the study workflow, from data integration and feature construction to Bayesian model development, evaluation, and rainfall-effect inference. Candidate models were organized into non-spatial benchmarks, spatial benchmarks, and alternative extensions assessing mobility and climatic-effect heterogeneity. 
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.8\linewidth]{workflow_final.pdf}
+    \caption{
+        Methodological workflow for Bayesian model
+    }
+    \label{fig:workflow}
+\end{figure}
+The study area consisted of the 92 municipalities of Rio de Janeiro state, grouped into five IBGE intermediate geographic regions: Rio de Janeiro, Volta Redonda--Barra Mansa, Petrópolis, Campos dos Goytacazes, and Macaé--Rio das Ostras--Cabo Frio (Figure~\ref{fig:rj_regions_map}). These regions were used to summarize spatial variation and to define region-level rainfall and temperature heterogeneity in later candidate models.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.85\textwidth]{rj_intermediate_regions_journal_map.png}
+    \caption{IBGE intermediate geographic regions of Rio de Janeiro state. Municipality boundaries are shown in light lines, with darker boundaries separating the five intermediate regions used in the spatial heterogeneity analyses.}
+    \label{fig:rj_regions_map}
+\end{figure}
+\subsection*{Dengue Cases}
+Raw dengue cases were obtained at a weekly, municipal level through Info Dengue, which is a real-time monitoring system for various mosquito-borne diseases in Brazil \cite{ReviewTwelve}. API calls retrieved weekly municipal records for epidemiological years 2010--2023 on October 23, 2026. The analysis used observations from 2017--2023, retaining the source reporting dates for Sunday--Saturday epidemiological weeks. Forecast performance was evaluated across all 52 weeks of 2023 using 4,612 municipality-week observations shared by all eligible forecasting models. Model parameters and standardization were estimated using training observations available before the first forecast under an assumed 14-day reporting delay after each source week ended, and remained fixed throughout 2023. Lagged predictors were updated for each forecast using observations available under that assumption. No 2023 outcome was used as a model-fitting response.
+
+Due to dengue incidence being observed as nonnegative count data, cases were modeled using a count likelihood. A Poisson likelihood would be restrictive due to the overdispersion produced by dengue outbreaks, where the variance would exceed the mean. Therefore, a negative-binomial likelihood was used to model weekly case counts, given as follows:
+
+\begin{equation}
+Y_{i,t} \sim \text{Negative Binomial}(\mu_{i,t}, \alpha),
+\end{equation}
+
+where $Y_{i,t}$ is the observed dengue case count in municipality $i$ during week $t$, 
+$\mu_{i,t}$ is the expected number of cases, and $\alpha$ is the dispersion parameter. 
+Here, $i$ indexes municipalities and $t$ indexes epidemiological weeks.
+\subsection*{Rainfall}
+We obtained municipal rainfall data from Humanitarian Data Exchange (HDX) \cite{ReviewThirteen}. Observed rainfall totals were provided for dekadal periods, covering days 1--10, 11--20, and 21 through the end of each month. Each total was distributed uniformly across the actual number of days in its period and then aggregated to the Sunday--Saturday dengue reporting weeks. These weekly rainfall values are therefore approximations derived from dekadal totals. Missing rainfall observations were retained as missing rather than replaced with zeros. Mesquita lacked usable rainfall observations in the downloaded source and was excluded from rainfall-dependent models, leaving 91 municipalities.
+
+We used same-week rainfall as a covariate in earlier models and lagged rainfall in later models. To select a shared climatic lag, we compared S2 across lags of 4--20 weeks using annual validation periods in 2020--2022, while holding the dengue case lag at four weeks. Candidate lags were evaluated on shared observations, with training restricted to observations available before each validation period under the assumed reporting delay. The five-week lag had the lowest pooled validation WAPE and was selected for subsequent lagged-climate models. The six-week lag had slightly lower RMSE; the selection was based on WAPE. Outcomes from 2023 were excluded from lag selection. Results are provided in Table~\ref{tab:climate lag comparison}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Climate lag sensitivity analysis using annual validation in 2020--2022.}
+\label{tab:climate lag comparison}
+\begin{tabular}{crrrr}
+\hline
+Climate lag (weeks) & CV WAPE & CV RMSE & WAIC & DIC \\
+\hline
+4 & 0.7709 & 8.03 & 56754.25 & 56625.89 \\
+5 & 0.7584 & 7.71 & 56750.74 & 56628.38 \\
+6 & 0.7693 & 7.71 & 56733.29 & 56626.74 \\
+7 & 0.7731 & 8.03 & 56738.34 & 56638.47 \\
+8 & 0.7757 & 8.08 & 56766.91 & 56640.00 \\
+9 & 0.7751 & 7.97 & 56725.70 & 56592.95 \\
+10 & 0.7740 & 8.04 & 56722.22 & 56595.19 \\
+11 & 0.7787 & 8.23 & 56719.82 & 56607.86 \\
+12 & 0.7847 & 8.49 & 56744.98 & 56633.06 \\
+13 & 0.7897 & 8.69 & 56777.85 & 56668.63 \\
+14 & 0.8070 & 9.13 & 56783.52 & 56663.03 \\
+15 & 0.8151 & 9.25 & 56779.67 & 56664.84 \\
+16 & 0.8129 & 9.15 & 56799.48 & 56678.81 \\
+17 & 0.8032 & 8.85 & 56802.98 & 56682.96 \\
+18 & 0.7955 & 8.72 & 56810.28 & 56685.98 \\
+19 & 0.7893 & 8.65 & 56813.26 & 56685.25 \\
+20 & 0.7778 & 8.46 & 56806.42 & 56678.93 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+CV = cross-validation; WAPE = weighted absolute percentage error; RMSE = root mean squared error. WAPE and RMSE pool errors across the three validation years on 12,330 shared validation observations. DIC and WAIC describe separate fits to the same 21,651 pre-2023 observations. Five weeks was selected by lowest pooled WAPE; six weeks had the lowest RMSE.
+\end{minipage}
+\end{table}
+
+\begin{align}
+R^*(B_i,t-5)=
+\frac{R(B_i,t-5)-\mu_R}
+{\sigma_R}
+\end{align}
+
+\noindent where \(R^*(B_i,t-5)\) is the standardized lagged rainfall for municipality \(B_i\) at week \(t\), \(R(B_i,t-5)\) is the raw rainfall lagged by five weeks, \(\mu_R\) is the mean lagged rainfall, and \(\sigma_R\) is the standard deviation of the lagged rainfall. This allows for covariate comparability, as each covariate has different units. The rainfall coefficient then describes the multiplicative change in expected dengue cases for a one-standard-deviation increase in lagged rainfall. Because rainfall is included as a predictor in a count model, its effect is estimated on the log scale of expected dengue cases. The log link ensures that the expected case count is positive and allows the rainfall coefficient to be interpreted multiplicatively after exponentiation. 
+\subsection*{Temperature and Humidity}
+Temperature and humidity were both obtained through Info Dengue \cite{ReviewTwelve}, similar to cases, at a weekly, municipal level, for epidemiological years 2010--2023, retrieved on October 23, 2026. They were then standardized and lagged similarly to rainfall before inclusion in the model. The lag similarity to rainfall is to reduce instability arising from highly correlated lagged climatic covariates by creating a streamlined climate specification. This shared lag was interpreted as an overall delayed climatic signal affecting dengue incidence.  Due to the log link used in the negative-binomial model, their effects were estimated on the log scale of expected dengue cases and can be interpreted multiplicatively after exponentiation. The inclusion of both temperature and humidity may introduce some redundancy due to the meteorological similarities, but both were still included in the model development, as they serve separate purposes in mosquito development and dengue transmission. Due to small gaps in temperature and humidity data in certain municipalities and time periods, certain methods of interpolation were used. In model M3, municipality-level linear temporal interpolation was used for internal gaps of up to eight weeks, given by: 
+
+\begin{equation}
+x_{i,t}
+=
+x_{i,t_1}
++
+\frac{t - t_1}{t_2 - t_1}
+\left(
+x_{i,t_2} - x_{i,t_1}
+\right)
+\end{equation}
+where \(x_{i,t}\) is the interpolated temperature or humidity value for municipality \(i\) at week \(t\), \(x_{i,t_1}\) is the nearest observed value before the missing week, \(x_{i,t_2}\) is the nearest observed value after the missing week, \(t_1\) and \(t_2\) are the corresponding observed weeks surrounding the missing value, and \(\frac{t - t_1}{t_2 - t_1}\) is the relative position of week \(t\) between the two observed weeks.
+In all non-interpolation models, observations with missing required covariates were excluded from the model input. For forecasting, standardization used means and standard deviations estimated from the training observations only.  
+
+\subsection*{Other covariates}
+Log-transformed lagged cases were introduced in M4 and used thereafter. The four-week lag was retained as an epidemiologically interpretable measure of recent municipal transmission activity that also preceded the forecast issue under the assumed reporting delay. Introducing a lagged case feature affects the interpretation of climatic effects. In models including a lagged dengue incidence feature, climate coefficients represent associations with incidence conditional on recent transmission activity, provided by the lagged feature, rather than the total climate--dengue association.
+
+Municipal Human Development Index (IDHM) was retrieved through the Synapse repository \cite {ReviewFifteen}, and is a time-invariant municipality-level covariate using 2010 values. A static value was used to represent between-municipality socioeconomic differences, although it does not capture socioeconomic changes over the study period. IDHM was included in all models from M1 onward after standardization. Mobility covariates were included to evaluate if human connectivity would improve the model fit beyond climatic, socioeconomic, and spatial random effects. Road/fluvial connectivity represented local movement patterns, while air mobility represented regional movement. All mobility datasets, and municipal adjacency matrix were retrieved through a previous study \cite{ReviewTwentyOne}. These mobility covariates were treated as sensitivity analyses. Their incremental contribution was evaluated separately from the climatic-effect heterogeneity models.
+
+A correlation matrix of the final model covariates is shown in Figure~\ref{fig:correlation_matrix}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{correlation_matrix}
+    \caption{Correlation matrix of the predictor variables.}
+    \label{fig:correlation_matrix}
+\end{figure}
+
+
+\subsection*{Candidate model ladder and linear predictor specification}
+
+The modelling strategy begins with a base model, M0, consisting of an intercept, municipality random effects, and temporal random effects. The baseline linear predictor was given by
+
+\begin{equation}
+\eta^{M0}_{i,t}
+=
+\beta_0
++
+u_i
++
+\gamma_{w(t)}
++
+\delta_{a(t)},
+\end{equation}
+
+where \(\beta_0\) is the intercept, \(u_i\) is the municipality-specific random effect, \(\gamma_{w(t)}\) is the week-of-year random effect capturing recurring seasonality, and \(\delta_{a(t)}\) is the year random effect capturing annual variation in dengue incidence and reporting.
+
+The study then sequentially adds covariates and features in each subsequent model, M1-M5, and S1-S11. M1 explores same-week climatic and socioeconomic covariates as a descriptive association model. Because these contemporaneous weather observations are unavailable at the start of the target week, M1 was excluded from the forecasting comparison. M1 was specified as
+
+\begin{equation}
+\eta^{M1}_{i,t}
+=
+\eta^{M0}_{i,t}
++
+\beta_R R^*_{i,t}
++
+\beta_H H^*_{i,t}
++
+\beta_T T^*_{i,t}
++
+\beta_I IDHM^*_i,
+\end{equation}
+
+where \(R^*_{i,t}\), \(H^*_{i,t}\), and \(T^*_{i,t}\) denote standardized rainfall, humidity, and temperature in municipality \(i\) during week \(t\), respectively, and \(IDHM^*_i\) denotes standardized municipal Human Development Index. The superscript \(^*\) indicates standardization before model fitting.
+
+M2 investigates lagged climatic features using the five-week lag selected in pre-2023 validation. M2 replaced same-week climate variables with lagged climate variables:
+
+\begin{equation}
+\eta^{M2}_{i,t}
+=
+\eta^{M0}_{i,t}
++
+\beta_R R^*_{i,t-5}
++
+\beta_H H^*_{i,t-5}
++
+\beta_T T^*_{i,t-5}
++
+\beta_I IDHM^*_i.
+\end{equation}
+
+Through evaluation of the climatic dataset, gaps in weekly humidity and temperature recordings motivated the use of interpolation, incorporated in M3. M3 used the same linear predictor structure as M1, with same-week climate covariates and interpolated humidity and temperature inputs where needed. M3 was retained as a descriptive missing-data sensitivity analysis and excluded from forecasting.
+
+To account for recent transmission activity, M4 adds a four-week lagged dengue case feature to M1. Like M1, M4 uses contemporaneous climate covariates and was therefore excluded from forecasting. M4 was specified as
+
+\begin{equation}
+\eta^{M4}_{i,t}
+=
+\eta^{M1}_{i,t}
++
+\beta_C \log\{1+Y_{i,t-4}\},
+\end{equation}
+
+where \(Y_{i,t-4}\) is the observed dengue case count in municipality \(i\) lagged by four weeks. The \(\log(1+\cdot)\) transformation retains zero-count observations while smoothing the influence of large outbreak counts.
+
+M5 combines lagged climate, IDHM, and lagged own-case incidence, without interpolation. M5 was specified as
+
+\begin{equation}
+\eta^{M5}_{i,t}
+=
+\eta^{M0}_{i,t}
++
+\beta_R R^*_{i,t-5}
++
+\beta_H H^*_{i,t-5}
++
+\beta_T T^*_{i,t-5}
++
+\beta_I IDHM^*_i
++
+\beta_C \log\{1+Y_{i,t-4}\}.
+\end{equation}
+
+Building on M5, the spatial modeling workflow begins with S1, replacing the municipality IID random effect with a BYM2 spatial effect for connected municipalities and an IID effect for isolated municipalities. S1 acted as a benchmark for subsequent spatial models. The S1 linear predictor was specified as
+
+\begin{equation}
+\eta^{S1}_{i,t}
+=
+\eta^{M5}_{i,t}
+-
+u_i
++
+U_i,
+\end{equation}
+
+where \(U_i\) replaces the municipality effect \(u_i\) in M5. For municipalities connected in the adjacency graph, it captures residual spatial structure. The spatial component was represented by a BYM2 municipality-level random effect,
+
+\begin{equation}
+U_i = 
+\frac{1}{\sqrt{\tau_u}}
+\left(
+\sqrt{1-\phi}\,v_i
++
+\sqrt{\phi}\,s_i
+\right),
+\end{equation}
+
+where \(v_i\) is an unstructured random effect, \(s_i\) is a spatially structured effect given by the municipal adjacency graph, \(\tau_u\) controls the precision of the spatial effect, and \(\phi \in [0,1]\) controls the proportion of spatial variance attributed to the structured component. The BYM2 separates unexplained residual spatial variation into two parts: an unstructured, municipal-specific categorization, and a structured component that captures the more local, municipal spatial clustering in a regional lens.
+
+S2 then introduces an adjacency-based lagged neighboring cases feature, reflecting that dengue incidence may be influenced by not only local features, but recent dengue activity in adjacent municipalities through cross-border human mobility and interaction. S2 was specified as
+
+\begin{equation}
+\eta^{S2}_{i,t}
+=
+\eta^{S1}_{i,t}
++
+\beta_N \log\{1+\bar{Y}_{\mathcal{N}(i),t-4}\},
+\end{equation}
+
+where \(\bar{Y}_{\mathcal{N}(i),t-4}\) is the mean dengue case count among municipalities adjacent to \(i\), also lagged by four weeks.
+
+S3 replaces the adjacency-based neighboring-case feature with a distance-weighted neighboring-case feature, as nearby municipalities may influence each other based on distance rather than a shared border. S4 then introduces the first explicit mobility feature, road and fluvial connectivity, as this provides information on the transmission of the disease as viremic individuals move between municipalities, introducing dengue to a new mosquito population. S5 separately adds a previous-month air-passenger mobility term to S2, providing a longer-distance mobility feature. It was excluded from forecasting because historical release dates for the passenger data were unverified. These models were treated as additive extensions of the spatial benchmark structure, with the specific model components summarized in Table~\ref{tab:model_ladder}.
+
+S6 then incorporates a spatial term centered on a regional varying rainfall effect, as climate, urbanization, drainage, elevation, vegetation, mosquito habitat, infrastructure, and reporting patterns differ regionally. Similarly, in S7, a varying temperature by region feature is introduced. S8 provides a more granular look at S6, looking at individual municipalities. Similarly, S9 provides a more granular look to S7. S10 then provides a temporal rainfall feature, allowing the rainfall association to vary over time. S11 then combines the municipality-specific rainfall feature from S8 and the time-varying rainfall feature from S10, capturing combined spatial and temporal rainfall heterogeneity rather than a municipality-specific space-time interaction.
+
+The rainfall-effect heterogeneity specifications were not applied to all candidate models. They were introduced only in the later spatial models, using the S2 spatial benchmark as the reference structure. Specifically, S6, S8, S10, and S11 replaced or extended the fixed rainfall coefficient in S2 with region-specific, municipality-specific, time-varying, or combined municipality- and time-varying rainfall effects. Let \(\eta^{S2 \setminus R}_{i,t}\) denote the S2 linear predictor excluding the fixed rainfall term. The rainfall component is then expressed as
+
+\begin{equation}
+\eta_{i,t}
+=
+\eta^{S2 \setminus R}_{i,t}
++
+\theta_R(i,t)R^*_{i,t-5},
+\end{equation}
+
+where \(\theta_R(i,t)\) is the rainfall effect. The candidate rainfall specifications were
+
+\begin{equation}
+\theta_R(i,t)
+=
+\begin{cases}
+\beta_R, & \text{fixed rainfall effect (S2)}, \\
+\beta_R + \beta_{R,g(i)}, & \text{IBGE-intermediate-region-specific fixed rainfall interaction (S6)}, \\
+\beta_R + b_i, & \text{municipality-specific rainfall random slope (S8)}, \\
+\beta_R + f_t, & \text{time-varying rainfall random slope (S10)}, \\
+\beta_R + b_i + f_t, & \text{municipality and time-varying rainfall random slopes (S11)}.
+\end{cases}
+\end{equation}
+
+For S6, \(\beta_{R,g(i)}\) is a fixed rainfall-by-IBGE-intermediate-region interaction term, so the region-specific rainfall relative risk is
+
+\begin{equation}
+RR_g = \exp\left(\beta_R + \beta_{R,g}\right).
+\end{equation}
+
+For S8 and S11, \(b_i\) represents a municipality-specific rainfall deviation from the overall rainfall effect. These deviations were modeled as independent and identically distributed (IID) Gaussian random effects, and the corresponding municipality-specific rainfall relative risk is
+
+\begin{equation}
+RR_i = \exp\left(\beta_R + b_i\right).
+\end{equation}
+
+For S10 and S11, \(f_t\) represents the time-specific deviation in the rainfall effect, with temporal smoothing imposed through the first-order random-walk prior described below. For the time-varying rainfall models, \(f_t\) was modeled as a first-order random walk,
+
+\begin{equation}
+f_t - f_{t-1} \sim \text{Normal}(0,\sigma_f^2),
+\end{equation}
+
+so the rainfall effects were smoothed across multiple consecutive weeks.
+
+Similarly, the temperature-effect heterogeneity specifications were introduced only in the later spatial models S7 and S9. S7 used IBGE-intermediate-region-specific temperature interactions, while S9 used municipality-specific temperature random slopes. These models were used to evaluate whether the temperature association also varied spatially.
+
+Using the negative-binomial likelihood defined above, the Bayesian hierarchy was completed by assigning priors to the fixed effects, random effects, and hyperparameters. All models were fit using R-INLA version 25.10.19. Fixed-effect coefficients were assigned the default R-INLA Gaussian priors: the intercept used a flat prior, and non-intercept fixed effects used
+
+\begin{equation}
+\beta_j \sim \mathrm{Normal}(0,1000),
+\end{equation}
+
+where the second Normal parameter is the variance, corresponding to precision \(0.001\). Week-of-year, year, isolated-municipality, and IID varying-slope random effects used the default R-INLA log-gamma prior on precision,
+
+\begin{equation}
+\log(\tau) \sim \mathrm{LogGamma}(1,5\times10^{-5}).
+\end{equation}
+
+
+For the BYM2 spatial effect, the precision parameter used the default R-INLA penalized-complexity prior,
+
+\begin{equation}
+\tau_u \sim \mathrm{PC.prec}(1,0.01),
+\end{equation}
+
+
+and the BYM2 mixing parameter used the default prior
+
+\begin{equation}
+\phi \sim \mathrm{PC}(0.5,0.5).
+\end{equation}
+
+
+The negative-binomial size parameter, corresponding to inverse overdispersion, used the default R-INLA prior
+
+\begin{equation}
+\mathrm{size} \sim \mathrm{PC.mgamma}(7).
+\end{equation}
+
+
+In S6, rainfall differences were modeled as fixed rainfall-by-region interaction terms. In S8 and S11, municipality-specific rainfall deviations were modeled as IID varying-slope random effects. Municipality-specific rainfall effects were summarized using joint posterior draws of the overall rainfall coefficient and municipality deviations. In S10 and S11, the time-varying rainfall effect was modeled using the first-order random-walk structure given above, with its precision assigned the default R-INLA log-gamma prior.
+
+R-INLA approximates posterior marginal distributions using integrated nested Laplace approximations. Model fit was assessed using DIC and WAIC, compared only between fits using identical response observations. Climate-lag selection used annual validation in 2020--2022. Forecast performance was evaluated separately across all 52 weeks of 2023. The model ladder is shown in Table~\ref{tab:model_ladder}.
+
+
+\begin{table}[ht]
+\centering
+\caption{Model ladder used to evaluate temporal, spatial, mobility, and rainfall-effect structure.}
+\label{tab:model_ladder}
+\begin{tabular}{lll}
+\hline
+Model & Added structure & Role in analysis \\
+\hline
+M0 & Municipality, week, and year effects only & Null non-spatial baseline \\
+M1 & Same-week climate covariates and IDHM & Basic covariate benchmark \\
+M2 & Five-week lagged climate covariates & Lagged climate benchmark \\
+M3 & Same-week climate; interpolated humidity and temperature & Descriptive missing-data sensitivity \\
+M4 & Four-week lagged own dengue cases & Temporal-persistence benchmark \\
+M5 & Lagged climate, IDHM, and lagged own cases & Main non-spatial benchmark \\
+S1 & BYM2 replaces municipality IID effect; isolated IID retained & Spatial random-effect benchmark \\
+S2 & Adjacency-based lagged neighboring cases & Main fixed-rainfall spatial model \\
+S3 & Distance-weighted neighboring cases & Spatial sensitivity model \\
+S4 & Road/fluvial connectivity term & Mobility sensitivity model \\
+S5 & Lagged air-passenger mobility term & Mobility sensitivity model \\
+S6 & Rainfall effect varies by IBGE intermediate geographic region & Regional rainfall heterogeneity \\
+S7 & Temperature effect varies by IBGE intermediate geographic region & Regional temperature sensitivity \\
+S8 & Rainfall effect varies by municipality & Local rainfall heterogeneity \\
+S9 & Temperature effect varies by municipality & Local temperature sensitivity \\
+S10 & Rainfall effect varies over time & Temporal rainfall heterogeneity \\
+S11 & Additive municipality and time-varying rainfall effects & spatial and temporal rainfall heterogeneity \\
+\hline
+\end{tabular}
+\end{table}
+The final model evaluation compares spatially and temporally varying rainfall effects with a conventional fixed rainfall effect. Full-data association estimates and DIC and WAIC were obtained from separate fits using available observations from 2017--2023. The forecast comparison included M0, M2, M5, S1--S4, and S6--S11, together with a four-week persistence benchmark. M1, M3, and M4 were excluded because they require contemporaneous weather; S5 was excluded because historical release dates for monthly air-passenger totals were unverified.
+
+Forecasts were issued at the start of each Sunday--Saturday reporting week, from January 1 through December 24, 2023, to predict that week's case count. Training responses ended with the week beginning December 11, 2022, under the assumed 14-day reporting delay. Parameters and training-derived standardization remained fixed, while lagged inputs were updated weekly. Predictions were posterior means of expected case counts. WAPE, RMSE, MAE, and $R^2$ were calculated on 4,612 shared municipality-week observations. The persistence benchmark used the observed count from four weeks earlier. Full-data fit criteria and held-out prediction metrics therefore refer to separate fits.
+
+After extreme forecasts were identified for S10 and S11, a post-hoc sensitivity analysis held the temporal rainfall coefficient at its last training-period state throughout 2023, retaining uncertainty about that state but adding no future random-walk innovations. These sensitivity results were scored on the same observations and reported separately from the original forecasts. The forecast rule was developed after examining 2023 and was not treated as independent confirmatory validation.
+
+\section*{Results}
+The final model ladder can be broken into 5 distinctive groups: M0-M3, M4-M5, S1-S3, S4-S5, and S6-S11. These groups correspond to baseline climatic/socioeconomic model development, temporal-dependence models, spatial-structure models, mobility sensitivity models, and climate-effect heterogeneity models, respectively.
+Weekly dengue incidence showed strong epidemic peaks, particularly in 2019 and 2023, motivating the use of temporal random effects and lagged dengue incidence terms, as shown in Figure~\ref{fig:weekly_dengue_incidence}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{weekly_dengue_incidence_rj_state.png}
+    \caption{Weekly dengue incidence in Rio de Janeiro state from 2017 to 2023.}
+    \label{fig:weekly_dengue_incidence}
+\end{figure}
+
+\subsection*{Baseline climatic and socioeconomic models: M0--M3}
+This group begins with M0, a baseline hierarchical model composed of an intercept, municipality-level random effects, week-of-year random effects, and year random effects. Replacing the absence of climatic predictors in M0 with five-week lagged climate and IDHM in M2 produced little improvement in full-year predictive performance: WAPE was 0.8568 for M0 and 0.8563 for M2, while RMSE was 95.56 and 95.47, respectively. M1 and M3 were retained as descriptive models because they used contemporaneous weather. Their DIC and WAIC cannot be compared directly with those of M0 or M2 because the fits used different observations. Model comparison metrics are shown in Table~\ref{tab:nonspatial_baseline_results}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Performance of baseline climatic and socioeconomic models}
+\label{tab:nonspatial_baseline_results}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & DIC & WAIC & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+M0 & 109114.00 & 109208.99 & 18.98 & 95.56 & 0.8568 & 0.235 \\
+M1 & 103438.15 & 103530.35 & -- & -- & -- & -- \\
+M2 & 101080.48 & 101172.29 & 18.97 & 95.47 & 0.8563 & 0.237 \\
+M3 & 104577.27 & 104670.20 & -- & -- & -- & -- \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note.} DIC and WAIC describe separate full-data fits. Forecast metrics use the same 4,612 observations across all 52 weeks of 2023. WAPE is a proportion, not accuracy. These four full-data fits used different response samples; their DIC and WAIC must not be ranked against one another. Dashes indicate models excluded from forecasting because they require contemporaneous weather.
+\end{minipage}
+\end{table}
+\subsection*{Temporal-dependence models: M4--M5}
+This group introduces four-week lagged dengue cases to account for temporal dependence in weekly dengue incidence. M5, which combines lagged climatic variables and recent dengue incidence, substantially improved forecasting relative to M2: WAPE decreased from 0.8563 to 0.4338 and RMSE from 95.47 to 42.27. M4 remained a descriptive model because it included contemporaneous weather. Results are shown in Table~\ref{tab:nonspatial_lagged_dengue_results}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Performance of temporal-dependence models}
+\label{tab:nonspatial_lagged_dengue_results}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & DIC & WAIC & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+M4 & 94770.36 & 94936.95 & -- & -- & -- & -- \\
+M5 & 93932.39 & 94231.83 & 9.61 & 42.27 & 0.4338 & 0.850 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note.} DIC and WAIC describe separate full-data fits. Forecast metrics use the same 4,612 observations across all 52 weeks of 2023. WAPE is a proportion, not accuracy. M4 and M5 used different full-data response samples; their DIC and WAIC must not be compared directly. Dashes indicate models excluded from forecasting because they require contemporaneous weather.
+\end{minipage}
+\end{table}
+
+\subsection*{Spatial-structure models}
+This group first introduces a BYM2 spatial random effect in S1. S1 had the lowest full-year WAPE and RMSE, but its performance was nearly identical to M5: WAPE was 0.4335 versus 0.4338 and RMSE was 42.18 versus 42.27. Adding adjacency-based lagged neighboring cases in S2 did not improve full-year forecasting relative to S1. S3, using distance-weighted neighboring cases, performed better than S2 on WAPE and RMSE but remained worse than S1. These comparisons do not establish a causal role for cross-boundary movement or shared environmental conditions. Model comparison metrics are shown in Table~\ref{tab:spatial_neighboring_case_results}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Performance of spatial-structure models}
+\label{tab:spatial_neighboring_case_results}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & DIC & WAIC & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+S1 & 93929.84 & 94275.95 & 9.60 & 42.18 & 0.4335 & 0.851 \\
+S2 & 93722.29 & 93883.21 & 10.65 & 55.81 & 0.4806 & 0.739 \\
+S3 & 93769.25 & 93936.54 & 10.55 & 47.92 & 0.4761 & 0.808 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note.} DIC and WAIC describe separate full-data fits. Forecast metrics use the same 4,612 observations across all 52 weeks of 2023. WAPE is a proportion, not accuracy. DIC and WAIC use the same 30,885 response observations and are comparable within this table.
+\end{minipage}
+\end{table}
+
+\subsection*{Mobility sensitivity models}
+This group introduces road/fluvial connectivity in S4 and previous-month air-passenger information in S5. Their full-data DIC and WAIC were close to those of S2. S4 did not improve full-year predictive performance relative to S2. S5 was excluded from forecasting because historical air-data release dates could not be verified. These models were retained as mobility sensitivity analyses. Model comparison metrics are shown in Table~\ref{tab:mobility_spatial_results}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Performance of mobility sensitivity models}
+\label{tab:mobility_spatial_results}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & DIC & WAIC & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+S4 & 93722.46 & 93882.49 & 10.77 & 57.68 & 0.4862 & 0.721 \\
+S5 & 93721.86 & 93882.81 & -- & -- & -- & -- \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note.} DIC and WAIC describe separate full-data fits. Forecast metrics use the same 4,612 observations across all 52 weeks of 2023. WAPE is a proportion, not accuracy. DIC and WAIC use the same 30,885 response observations as S2. S5 has no forecast score because historical air-data release dates were unverified.
+\end{minipage}
+\end{table}
+
+\subsection*{Climate-effect heterogeneity models }
+The climate effect heterogeneity models evaluated whether the association between lagged climatic conditions and dengue incidence varies across regions, municipalities, and time, or instead is spatially or temporally constant. The primary focus was on rainfall, as rainfall is the main climate variable extended through spatial, temporal, and heterogeneity structures.\\
+In the combined rainfall heterogeneity model, S11, the overall rainfall coefficient was positive. A one-standard-deviation increase in five-week lagged rainfall corresponded to a relative risk of 1.18 (95\% CrI: 1.10, 1.27) for the overall coefficient, conditional on recent dengue activity, other climatic and socioeconomic covariates, temporal effects, and spatial structure. This coefficient represents the overall component of the rainfall association; municipality-specific and time-specific deviations modify it. Because these models included four-week lagged dengue incidence, this association should be interpreted conditional on recent transmission activity rather than as the total or causal effect of rainfall.
+
+The municipality-specific rainfall effects showed geographic heterogeneity. Municipality-level rainfall relative risks ranged from 0.85 to 1.87. Evidence for a positive rainfall association was observed in 39 of 91 municipalities, while 52 municipalities had credible intervals that included the null value of 1. No municipality showed clear evidence of a negative rainfall association. These summaries combine the overall coefficient and municipality deviation; they do not include the additional time-specific deviation.
+
+Rainfall sensitivity also varied over time. Across 347 modeled weeks, 104 weeks showed a positive rainfall association, 20 weeks showed a negative association, and 223 weeks were not clearly different from the null. Time-specific rainfall relative risks ranged from 0.60 to 2.99. These summaries combine the overall coefficient and temporal deviation, without the municipality deviation. This suggests temporal variation in the fitted rainfall association, but does not establish a repeating seasonal pattern or stable extrapolation to future periods.
+
+To visualize the spatial and temporal structure captured by S11, Figure~\ref{fig:s11_rainfall_effect_heterogeneity} shows the municipality-specific rainfall relative risks, time-varying rainfall effects, and combined rainfall-effect heterogeneity across regions and years.
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{s11_rainfall_effect_heterogeneity_2024_spaced.png}
+    \caption{Spatial and temporal heterogeneity in the S11 rainfall effect. Relative risks above 1 indicate higher expected dengue incidence associated with a one-standard-deviation increase in five-week lagged rainfall, while values below 1 indicate lower expected incidence.}
+    \label{fig:s11_rainfall_effect_heterogeneity}
+\end{figure}
+\\
+The combined model, S11, incorporated both municipality-specific rainfall deviations and a time-varying rainfall effect. This model therefore captured additive spatial and temporal heterogeneity in rainfall sensitivity, but did not include a municipality-specific space--time interaction. Compared with the municipality-only rainfall model, S8, and the time-varying rainfall model, S10, S11 had lower DIC and WAIC, but its original held-out forecasts were unstable and had larger errors than both S8 and S10, as shown in Table~\ref{tab:climate_heterogeneity_results}. 
+\begin{table}[htbp]
+\centering
+\small
+\caption{Performance of climate-effect heterogeneity models}
+\label{tab:climate_heterogeneity_results}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & DIC & WAIC & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+S6 & 93656.40 & 93817.44 & 10.48 & 50.69 & 0.4730 & 0.785 \\
+S7 & 93562.21 & 93852.32 & 10.30 & 47.03 & 0.4648 & 0.815 \\
+S8 & 93292.26 & 93506.86 & 10.37 & 48.69 & 0.4683 & 0.801 \\
+S9 & 93140.58 & 93422.96 & 9.76 & 43.56 & 0.4407 & 0.841 \\
+S10 & 92996.89 & 93463.33 & 440.76 & 23294.65 & 19.8966 & -45433.477 \\
+S11 & 92542.71 & 93031.92 & 498.53 & 24786.42 & 22.5045 & -51438.979 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note.} DIC and WAIC describe separate full-data fits. Forecast metrics use the same 4,612 observations across all 52 weeks of 2023. WAPE is a proportion, not accuracy. DIC and WAIC use the same 30,885 response observations. Original S10 and S11 forecasts exhibit extreme extrapolation; their large errors are retained, not clipped or replaced by sensitivity results.
+\end{minipage}
+\end{table}
+The four-week persistence benchmark had WAPE 0.4470, RMSE 43.33, MAE 9.90, and $R^2$ 0.843. S1 and M5 outperformed this benchmark on both WAPE and RMSE. S9 outperformed it on WAPE but had slightly higher RMSE. Differences in the reported point scores do not establish statistically significant superiority.
+
+The original S10 and S11 forecasts produced extreme posterior means, consistent with wide uncertainty when the temporal rainfall coefficient was extrapolated beyond training. A separate post-hoc sensitivity analysis held that coefficient at its last training-period state. This removed the extreme forecasts, but both sensitivity models remained worse than S1 and M5 (Table~\ref{tab:temporal_sensitivity}).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Post-hoc temporal forecast sensitivity using a coefficient held at its last training-period state.}
+\label{tab:temporal_sensitivity}
+\begin{tabular}{lrrrr}
+\hline
+Model & MAE & RMSE & WAPE & $R^2$ \\
+\hline
+S10 & 10.57 & 54.36 & 0.4772 & 0.753 \\
+S11 & 10.63 & 54.84 & 0.4797 & 0.748 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+The sensitivity uses the same 4,612 scoring observations. The revised forecast rule was developed after inspecting 2023. These results supplement, rather than replace, the original random-walk forecast results.
+\end{minipage}
+\end{table}
+
+The combined held-out predictive performance results are shown in Figure~\ref{fig:model_comparison_heldout_metrics}. 
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{model_comparison_heldout_metrics.png}
+    \caption{Held-out predictive performance across the candidate model ladder. Points are colored by model group, and the circled point indicates the best-performing model for each metric.}
+    \label{fig:model_comparison_heldout_metrics}
+\end{figure}
+Observed and predicted incidence patterns for S6 and S11 are compared in Figure~\ref{fig:observed_predicted_s6_s11}.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{observed_predicted_s6_s11.png}
+    \caption{Observed and predicted dengue incidence for S6 and S11. The statewide time series compares observed incidence with fitted model predictions, while the lower panels show representative municipality-level fits.}
+    \label{fig:observed_predicted_s6_s11}
+\end{figure}
+
+Thus, the model comparisons supported spatial variation in fitted rainfall associations, while S6 and S8 did not outperform the simpler S1 and M5 models in full-year forecasting. S11 had the lowest DIC and WAIC among models fitted to the same observations, but its original temporal extrapolation was unstable. Geographic and temporal variation in fitted associations therefore did not translate into superior forecasting performance.
+
+\section*{Discussion}
+
+\subsection*{Principal findings}
+This study developed and evaluated a Bayesian hierarchical model ladder for weekly municipal-level dengue incidence in Rio de Janeiro state from 2017 to 2023. Introducing recent dengue incidence substantially improved predictive performance. S1 and M5 achieved nearly identical, best full-year predictive performance, while adding adjacency-based lagged neighboring cases did not provide further improvement.
+
+Rainfall had a positive overall coefficient in S11, and its fitted association was spatially nonuniform. The climate-effect heterogeneity models described geographic differences in rainfall associations. However, allowing rainfall effects to vary did not improve forecasting over the simpler S1 and M5 benchmarks.
+
+\subsection*{Interpretation of rainfall heterogeneity}
+The spatial variation in rainfall sensitivity suggests that there is a local dependence of rainfall-influenced conditions on dengue incidence. Although rainfall can create or replenish mosquito breeding habitats, the fitted associations suggest that its relationship with dengue incidence differs across municipalities. Differences in local drainage infrastructure, housing conditions, vegetation, elevation, water storage, and population density may help explain why the same increase in lagged rainfall is associated with different dengue risks across municipalities. However, these mechanisms were not directly tested in this study. The municipality-specific rainfall terms describe these spatial deviations, but do not establish which mechanisms produced them. 
+
+
+\subsection*{Predictive performance versus inferential fit}
+The comparison between S1/M5 and S11 highlights a distinction between held-out predictive performance and information-criterion support. S1 and M5 provided nearly identical, best predictive performance, whereas S11 achieved the lowest DIC and WAIC among models fitted to the same observations. S11 therefore described aspects of the full fitted data more closely, but its lower information criteria do not establish superior inference or forecasting.
+
+The original S10 and S11 forecasts were unstable when their time-varying rainfall coefficients were extrapolated beyond the training period. Wide uncertainty in these coefficients was amplified by the exponential link, producing extreme posterior mean counts. Holding the temporal coefficient at its last training-period state removed these extreme forecasts in a post-hoc sensitivity analysis, but did not improve performance beyond S1 or M5. This modified forecast rule was developed after examining 2023 and should not be treated as independent validation.
+
+S8 slightly outperformed S6 on full-year WAPE and RMSE, so the corrected comparison does not support the earlier claim that regional rainfall effects were more stable predictively than municipality-specific slopes. The models differed in both spatial scale and coefficient specification: S6 used fixed regional interactions, whereas S8 used municipality-specific random slopes. Their comparison therefore does not isolate spatial scale alone.
+
+The time-varying rainfall coefficient may also capture unmeasured epidemic context, including epidemic phase, serotype changes, interventions, reporting changes, or nonlinear climatic relationships. Its temporal variation should not be interpreted solely as a change in biological rainfall sensitivity.
+
+\subsection*{Limitations}
+This study consists of several limitations. The municipal-level design supports estimating certain associations rather than causal effects, and focusing on aggregated data may obscure intra-municipal variation in climatic exposure and transmission dynamics within certain populations. Various surveillance counts also may cause discrepancies in reporting, access to healthcare systems, and incidence detection. Missing rainfall, humidity, and temperature observations restricted the common evaluation sample and may affect representativeness. Mesquita was excluded from rainfall-dependent models because usable rainfall observations were absent. Additionally, the use of a static 2010 IDHM value may not accurately reflect socioeconomic changes during 2017-2023. These limitations leave potential for measurement error, which spatiotemporal effects cannot fully model. 
+
+The findings also depend on model choice, specification, and evaluation design, which may differ from other studies. A shared lag between climatic features may not capture differences in delays or nonlinear climate-dengue relationships. Also, due to the inclusion of lagged dengue cases, climate coefficient associations are conditional on recent reported dengue transmission, rather than the total association. S11 also assumes additive spatial and temporal rainfall effects, without municipality-specific temporal trajectories. Held-out evaluation covered all 52 weeks of 2023, but performance in other years and geographic settings remains uncertain. Predictive performance also relies on lagged dengue case observations, which may be unavailable if predicting many weeks in advance. 
+Weekly rainfall was approximated by distributing dekadal totals uniformly across their actual days. This does not capture the timing of individual rainfall events within each dekad. The analysis also used retrospectively downloaded observations rather than archived real-time releases. The assumed 14-day reporting delay does not establish when finalized case counts or climate values were actually available, and later revisions may affect performance. Historical availability and original provenance of static inputs also remain incompletely verified.
+
+The full-year evaluation was specified after earlier 2023 results had been inspected, and the frozen-coefficient sensitivity was developed after the temporal forecast instability was observed. The analysis should therefore not be described as an untouched external test or as prospectively validated. Predictive-interval coverage and calibration were not established by the point-prediction comparison.
+
+\subsection*{Future work}
+Future work could incorporate an evaluation of whether distributed-lag and nonlinear climatic effects improve the predictive accuracy and provide more information on the magnitude and timing of rainfall-dengue associations. Including vector abundance measurements, circulating serotypes, water storage, and vector-control policies could also provide more information for the factors underlying the observed municipal differences. The contrast between the simpler forecasting benchmarks and S11 motivates evaluating alternative temporal structures that retain interpretable rainfall heterogeneity while providing stable forecasts. Such alternatives should be assessed using additional validation periods. Expanding to additional years and states for external validation would also be useful. Both predictive-interval coverage and calibration, as well as point-prediction errors, should be assessed together to judge the reliability of uncertainty estimates during both routine transmission and epidemic periods. 
+
+\section*{Conclusion}
+This study developed a hierarchical Bayesian modeling framework for weekly municipal dengue incidence in the state of Rio de Janeiro. Lagged local incidence substantially improved predictive performance. S1 and M5 achieved nearly identical, best full-year predictive performance, while S11 produced the lowest DIC and WAIC among models fitted to the same observations. Rainfall associations showed spatial variation in the fitted data, but additional rainfall heterogeneity did not outperform the simpler forecasting benchmarks. The temporal rainfall models exhibited unstable extrapolation; a post-hoc frozen-coefficient sensitivity reduced this instability without outperforming S1 or M5. These findings illustrate the importance of separating fitted associations from forecasting performance, with further temporal and geographic validation needed before operational use.
+
+\small
+\bibliographystyle{IEEEtranN}
+\bibliography{references}
+\end{document}

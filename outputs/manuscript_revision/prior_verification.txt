@@ -1,0 +1,99 @@
+Loading required package: Matrix
+This is INLA_25.10.19 built 2025-10-19 19:16:33 UTC.
+ - See www.r-inla.org/contact-us for how to get help.
+ - List available models/likelihoods/etc with inla.list.models()
+ - Use inla.doc(<NAME>) to access documentation
+MODEL iid 
+$theta
+$theta$name
+[1] "log precision"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$prior
+[1] "loggamma"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$param
+[1] 1e+00 5e-05
+attr(,"inla.read.only")
+[1] FALSE
+
+
+MODEL rw1 
+$theta
+$theta$name
+[1] "log precision"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$prior
+[1] "loggamma"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$param
+[1] 1e+00 5e-05
+attr(,"inla.read.only")
+[1] FALSE
+
+
+MODEL bym2 
+$theta1
+$theta1$name
+[1] "log precision"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta1$prior
+[1] "pc.prec"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta1$param
+[1] 1.00 0.01
+attr(,"inla.read.only")
+[1] FALSE
+
+
+$theta2
+$theta2$name
+[1] "logit phi"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta2$prior
+[1] "pc"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta2$param
+[1] 0.5 0.5
+attr(,"inla.read.only")
+[1] FALSE
+
+
+$theta
+$theta$name
+[1] "size"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$prior
+[1] "pc.mgamma"
+attr(,"inla.read.only")
+[1] FALSE
+
+$theta$param
+[1] 7
+attr(,"inla.read.only")
+[1] FALSE
+
+
+$prec
+[1] 0.001
+
+$prec.intercept
+[1] 0
+
