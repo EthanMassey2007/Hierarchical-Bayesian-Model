@@ -1,0 +1,7 @@
+# Exclude local working artifacts from source archives (not from Git history).
+.DS_Store export-ignore
+output/ export-ignore
+tmp/ export-ignore
+local_only/ export-ignore
+outputs/misc/ export-ignore
+outputs/archives/ export-ignore

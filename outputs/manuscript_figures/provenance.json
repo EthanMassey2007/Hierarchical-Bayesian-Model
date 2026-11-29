@@ -1,0 +1,20 @@
+{
+  "full_data_run": "20261023T143743_64879",
+  "forecast_run": "20261023T143228_93184",
+  "figure_files": {
+    "workflow_final.pdf": "2ffd598422c4c4e9f7cb9c789e02539dbfa416ed5d999ecae9230cafea11065c",
+    "rj_intermediate_regions_journal_map.png": "cfdeac7a49957b2968622b0cf2f04587c180841f317aa0bedcab31b06997ac48",
+    "correlation_matrix.png": "8fe8f5526286817092dee9783ad5783211ea2613214166eabb5c7ab3afd8df18",
+    "weekly_dengue_incidence_rj_state.png": "7a6e98cf088f840f12b95c9700e641936f211b590a45d13290dea6d99d315486",
+    "s11_rainfall_effect_heterogeneity_2024_spaced.png": "ca6449a1ea0e579831ca9eebe1e1e5b0b752381d35e4bbda3e66b4495ec199e3",
+    "model_comparison_heldout_metrics.png": "74db7ae4930d4839ea902e6a9b23319a8b1e6e7d4fa5b88504fec4b70cb0a042",
+    "observed_predicted_s6_s11.png": "ee70dc1e5f1aa61e07b60407c2e3afa2ab163981514472d5569cbc64365233f2"
+  },
+  "checks": {
+    "fitted_rows_per_model": 30885,
+    "correlation_rows": 30885,
+    "weekly_incidence_weeks": 365,
+    "rainfall_weeks": 347,
+    "rainfall_municipalities": 91
+  }
+}

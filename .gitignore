@@ -22,3 +22,12 @@ data_sources/archives/
 
 # Diagnostic fitted objects; summaries are retained.
 outputs/temporal_forecast_diagnostic/*_fit.rds
+
+# Local document builds and personal working files.
+/output/
+/tmp/
+/local_only/
+
+# Personal media do not belong in research outputs.
+/outputs/misc/
+outputs/**/.mpl-cache/

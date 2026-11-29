@@ -291,7 +291,7 @@ def style_rr_colorbar(cbar, label: str, fontsize: int = 8, tick_fontsize: int = 
     cbar.set_ticks(ticks)
     cbar.set_ticklabels(
         [
-            f"{cbar.norm.vmin:.1f}\nLower",
+            f"{cbar.norm.vmin:.2g}\nLower",
             "1.0\nNo change",
             f"{cbar.norm.vmax:.1f}\nHigher",
         ]
@@ -339,10 +339,10 @@ def plot_figure(
         ],
         ignore_index=True,
     ).dropna()
-    lower = float(max(0.2, np.nanquantile(rr_values, 0.01)))
-    upper = float(np.nanquantile(rr_values, 0.99))
-    span = max(upper - 1.0, 1.0 - lower)
-    norm = TwoSlopeNorm(vmin=max(0.05, 1.0 - span), vcenter=1.0, vmax=1.0 + span)
+    lower = float(rr_values.min())
+    upper = float(rr_values.max())
+    # Cover the full plotted range rather than saturating its outer percentiles.
+    norm = TwoSlopeNorm(vmin=min(lower, 0.99), vcenter=1.0, vmax=max(upper, 1.01))
     cmap = "RdBu_r"
     heat_cmap = plt.get_cmap(cmap).copy()
     heat_cmap.set_bad("#ffffff")
@@ -392,7 +392,7 @@ def plot_figure(
     )
     ax_time.plot(temporal_plot["date"], temporal_plot["rainfall_relative_risk"], color="#2b5c7c", linewidth=1.35)
     ax_time.axhline(1, color="#4a4a4a", linewidth=0.85, linestyle="--")
-    ax_time.set_title("(b) Temporal rainfall RR (municipal deviation = 0)", loc="left", pad=5)
+    ax_time.set_title("(b) Temporal rainfall RR\n(municipal deviation = 0)", loc="left", pad=5)
     ax_time.set_ylabel("RR per 1-SD rainfall increase")
     ax_time.set_xlabel("Year")
     time_axis_end = time_effects["date"].max()

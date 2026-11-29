@@ -1,4 +1,4 @@
-> **23 October 2026 correction:** The panel has been rebuilt from observed HDX rainfall and InfoDengue source reporting dates. See [reconstruction methods](data_sources/README.md) and [manifest](data_sources/rebuilt/manifest.json). Old model outputs require replacement fits.
+> **23 October 2026 correction:** The panel has been rebuilt from observed HDX rainfall and InfoDengue source reporting dates. See [reconstruction methods](data_sources/README.md) and [manifest](data_sources/rebuilt/manifest.json). Corrected forecast and descriptive fits are recorded; see [review status](docs/review_status.md).
 
 # Data Availability
 
@@ -54,6 +54,7 @@ BibTeX entries for the data sources are provided in `references.bib`.
 The panel is a retrospective download and does not contain archived weekly
 publication vintages or revision histories. The full-year forecasting protocol
 assumes a 14-day delay after each source week ends; this is not a verified release
-schedule. Source week definitions and the original extraction/merge process must
-also be confirmed: the model code currently interprets year/week as ISO Mondays.
-See `PUBLICATION_READINESS.md` for the remaining author-supplied provenance items.
+schedule. The rebuilt panel uses verified InfoDengue Sunday reporting dates, retained as
+`source_week_start`; rainfall is allocated to those source weeks. Original static
+covariate provenance and historical release timing remain unresolved. See
+[review status](docs/review_status.md) for the outstanding items.
